@@ -35,3 +35,8 @@
 - 実際に渡した見積入力：[BOM](inputs/bom.csv)・[CPL](inputs/cpl.csv)。変更行はQ301だけ。現行CAD側の部品表・座標は比較基準として維持。
 
 一次資料：[HUASHUO HSCB20N06 Ver.3.0](https://atta.szlcsc.com/upload/public/pdf/source/20260204/BD9964B39AAE8701A5AED70EC777FEF2.pdf) ／ [Diodes DMT6012LFDF](https://www.diodes.com/datasheet/download/DMT6012LFDF.pdf)
+
+## 追加確認：手実装ステンシルの正式見積とCPL改訂
+
+- 切断費のUS$4.00と合計のUS$258.59は予算目安であり、発注前の正式額として使用しない。JLCPCBの公式公開案内では、個別追加加工は審査対象。ライブチャットの開始とWeb問い合わせフォームはいずれも403で、8.8×6.8mmの切欠きなし4片、端面仕上げ・梱包込みの見積依頼は未送信。上記とは別に、旧切欠き図は今回の矩形見積対象外。加工可否・基板への現物フィットとも未承認。
+- 次回の実装プレビュー確認には[回転・回転中心を見直した75行の実装用CSV](inputs/cpl_rotation_checked_NOT_FOR_FAB.csv)を使用。角度9行、うちJ4/J5の回転中心も各0.10mm補正。内訳・根拠は[軸の確認表](../verification/preflight/rotation_axis_review_ja.md)。表示見積US$251.49を取得した際の旧入力は変更しておらず、この新CSVではまだ再見積もり・工場プレビューを実施していない。
