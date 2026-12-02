@@ -1,0 +1,18 @@
+--- a/design/kicad/TMC6460_R2_01.kicad_pcb
++++ b/design/kicad/TMC6460_R2_01.kicad_pcb
+@@ -28441,4 +28441,15 @@
+ 		)
+ 	)
+ 	(embedded_fonts no)
++
++	(gr_circle (center 17.125 19.650) (end 17.285 19.650) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "b736475c-36b1-5074-ade1-15726e1e181c"))
++	(gr_circle (center 10.475 5.350) (end 10.635 5.350) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "30d45704-d566-5ed7-ba22-afa6b04bac24"))
++	(gr_circle (center 6.250 15.225) (end 6.410 15.225) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "4b043289-e169-5729-a7ff-c4cd8f9491fe"))
++	(gr_circle (center 2.050 17.325) (end 2.210 17.325) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "63b87cbe-5b36-57f0-ab5f-2b9bf3c42284"))
++	(gr_circle (center 19.775 27.175) (end 19.935 27.175) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "d34cd05a-2e56-5a04-82dd-09c22695c5da"))
++	(gr_circle (center 18.950 15.075) (end 19.110 15.075) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "27caa181-b3a3-58aa-a388-5aaa9b25e07e"))
++	(gr_circle (center 0.400 14.525) (end 0.560 14.525) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "fbbef608-77c0-581d-9c48-6a927801d5cc"))
++	(gr_circle (center 16.825 26.925) (end 16.985 26.925) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "716b775a-7a54-5d13-b99e-f3f4009e5d81"))
++	(gr_circle (center 6.925 16.100) (end 7.085 16.100) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "2bd2934c-a38e-519a-8714-40ba9d925996"))
++	(gr_circle (center 9.725 27.775) (end 9.885 27.775) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "ae3afe98-e268-53a1-9afd-ececa236c328"))
+ )

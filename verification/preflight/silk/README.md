@@ -9,3 +9,12 @@
 - CPLを推測で上書きせず、角度・中心合わせで解決できる不一致と、フットプリントのランド寸法・間隔でしか解決できない不一致を見分ける。本候補での再見積・発注は未実施。
 
 EasyEDA登録座標の出典：嘉立创EDA/EasyEDA官方库（JLCEDA/EasyEDA Official Library） [JLCEDA](https://lceda.cn/) ／ [EasyEDA](https://easyeda.com/)。
+
+## 追試：推奨0.25 mmを設計条件にする
+
+[JLCPCBのシルク仕様](https://jlcpcb.com/blog/character-design-specifications)では、パッドから0.15 mmが下限、0.25 mm以上が推奨。先の14箇所は下限以上だが、11箇所が推奨未満だった。そのため、銅・実装を変えずに直径0.32 mmと同じ探索範囲/条件で、保守的な開口距離0.25 mm以上だけを再探索した。
+
+- [0.25 mm以上の候補表](candidate_025.csv)と[別パッチ](surface_silk_025_review.patch)。18部品中10点が条件内、最小0.25076 mm（U1）。D101、J1、J4、J5、U3、U5、U7、Y101の8点は同じ制約で点を置けず、無理に追加しない。基板上で見つからない部品は上面照合図で確認し、実装済み後の視認性や工場CAMは未確認。以前の14点案は比較のみで、今回の推奨案は二重に重ねない。
+- 元版と0.25 mm案を同一のKiCad 10.0.8環境・プロジェクト設定で照合。DRC項目集合は同一（既存のコートヤード重なり・銅スリバーと隔離検証環境のライブラリ警告を含む201件）、未結線0。同一項目という結果は製造承認ではない。
+- U7 LM74700QDBVRQ1：KiCadのDBV0006Aランドの列間2.60 mm、同列0.95 mmピッチ、1.10×0.60 mmランドと番号配置は[TIの例図](https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf#page=34)に一致する。下左原点のパッド1は(3.35, 14.30) mm。EasyEDA登録ランド中心差0.150904 mmだけを根拠にCPLを移動しない。マウンタ中心と実部品のモデル向きは別途必要。
+- 再現：KiCad pcbnew と NumPy がある環境で `python verification/preflight/silk/search_silk_025.py /tmp/silk-review-output`。本案は設計・製造・発注用データに取り込まず、再見積もりもまだ行っていない。
