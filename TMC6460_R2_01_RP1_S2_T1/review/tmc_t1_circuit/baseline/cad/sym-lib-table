@@ -1,1 +1,0 @@
-(sym_lib_table (version 7) (lib (name "R2_Schematic") (type "KiCad") (uri "${KIPRJMOD}/R2_Schematic.kicad_sym") (options "") (descr "Functionally grouped verified pins; explicit physical wires")))
