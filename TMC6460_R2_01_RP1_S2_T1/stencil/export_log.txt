@@ -1,0 +1,3 @@
+Plotted to '/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/stencil/gerbers/TMC6460_R2_01_manual_stencil-F_Paste.gtp'.
+Plotted to '/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/stencil/gerbers/TMC6460_R2_01_manual_stencil-User_Drawings.gbr'.
+Plotted to '/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/stencil/gerbers/TMC6460_R2_01_manual_stencil-Edge_Cuts.gm1'.

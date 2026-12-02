@@ -1,0 +1,72 @@
+{
+  "status": "PASS_WITH_TERMINOLOGY_NOTE",
+  "revision": "R2-01 RP1 S2 T1 / fit-review supplement",
+  "source_package_zip_sha256": "35766af3f18d10339131ddd6ea3583de5b2b0ed3826e5129e664a1deb30c0c45",
+  "source_manifest_sha256": "c1ee0cfb9f6f92931204fa61081ba2678fe3555e4ac12c9e122c60fa95f2ea5e",
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "previous_C2_compatible": false,
+  "previous_C2_note": "T1 uses three notches, fourteen vertices and rounded EP windows; do not mix with C2 geometry or paste files.",
+  "changes": "Preserved the T1 design and manufacturing deliverables; added fit drawings and independent review, appended two report pages, and updated current references and hashes.",
+  "protected_directories": {
+    "cad": {
+      "byte_identical": true,
+      "file_count": 179
+    },
+    "stencil": {
+      "byte_identical": true,
+      "file_count": 48
+    },
+    "assembly": {
+      "byte_identical": true,
+      "file_count": 5
+    },
+    "manufacturing": {
+      "byte_identical": true,
+      "file_count": 20
+    }
+  },
+  "workbook_byte_identical_to_T1_source": true,
+  "workbook_sha256": "b2baab4a6d57f84a7c1cccafd251f0c9afd1355a25345fd94ce848f281309047",
+  "original_T1_stencil_validation_checks": 287,
+  "original_T1_stencil_validator_rerun": false,
+  "additional_readonly_review_checks": 20,
+  "additional_readonly_review_passed": 20,
+  "additional_review": "review/stencil_t1_fit_audit.json",
+  "additional_review_sha256": "df367c635462d2c2fc6df599ba99b7471225a590cc76163af3d141b5249730cf",
+  "factory_assembled_component_count": 75,
+  "obstacle_reference_count": 76,
+  "additional_reference": "JBOOT is a PCB contact; it is not an additional assembled component. The existing T1 geometry keys and files remain unchanged.",
+  "contour_vertices": 14,
+  "notches": 3,
+  "minimum_metal_border_mm": 0.18,
+  "patterns": 4,
+  "apertures_per_pattern": 47,
+  "total_apertures": 188,
+  "ep_window_corner_radius_mm": 0.05,
+  "ep_coverage_percent": 64.74841195253939,
+  "original_review_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "original_review_text_preserved": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "supplemental_review_pages": [
+    5,
+    6
+  ],
+  "report_page_count": 6,
+  "imported_files_sha256": {
+    "TMC6460_R2_01_RP1_S2_T1_review.pdf": "fed0b2895af22dcb20a14590ddddc6d8da7277a8f49b96ca5780e39791cd22d6",
+    "TMC6460_R2_01_stencil_fit_review.pdf": "c25aea2a3f7f90be4df27282f4165c743961e3189a8d56ec563e58b7a9056489",
+    "TMC6460_R2_01_stencil_fit.png": "332a28e044d9871670223115afdd5a30183e1c8f91bd946a527ffd8a577022ab"
+  },
+  "process_fit_qualified": false,
+  "manufacturing_release": false,
+  "order_placed": false
+}

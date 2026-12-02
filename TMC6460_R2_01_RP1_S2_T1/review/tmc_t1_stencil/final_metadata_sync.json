@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "copied_visual_review": {
+    "status": "PASS",
+    "pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "method": "Final three-page PDF rendered with Poppler at 1800 pixels; each page visually inspected for geometry, current source hash, rounded EP windows, updated C202 and whole-contour clearances, readable notes and clipping.",
+    "pdf_sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976",
+    "rendered_page_sha256": {
+      "1": "0d86296b21660e455c5ff40358c30aaf948c9547373afa63d3007e82c234db43",
+      "2": "345c1a825acee3b6305c0642a81cde585a2c12e06802b4fb44faba8dc57c1ece",
+      "3": "7fac7d6930269ea67f85438e2b051b3a2eeb7d80a00bd6221db0bd87d8cf6fef"
+    }
+  },
+  "protected_artifact_count": 24,
+  "all_protected_geometry_PCB_PDF_hashes_unchanged": true,
+  "validation_sha256": "21ec3ae98493918200e4b8dd87ca47ab7dd394d253867bc81b0d7054fd1f8b3a",
+  "quote_zip_sha256": "9b8444556849b561e0e3238991094cd185491da318ba1ec40bede6846a6648a0",
+  "quote_manifest_sha256": "dfdfa4132fcaacfa9938795b8347c91e990376aa9b7049f39f86af6d8b6c535f",
+  "quote_verification_sha256": "5fcdd8ded7ba6d8fa05e04c2313896fcaa0fb0c837339dac85ff295cc3a95e74",
+  "delivery_manifest_sha256": "0b5e570d1766483b1495311596c57a42e927ae7860fece79c130fae92234eda3",
+  "change_and_validation_report_sha256": "182d09b547273045114bdcd569b27e4f114a6812ce27a7800fed8d2fa9e6962d",
+  "check_count_unchanged": 287,
+  "order_placed": false
+}

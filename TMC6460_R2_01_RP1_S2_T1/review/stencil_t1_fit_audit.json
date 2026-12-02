@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "review_utc": "2026-11-30T04:26:54.974521+00:00",
+  "reviewer": "independent child agent /root/stencil_cut_review",
+  "source_root": "/workspace/scratch/bce0fe18e1b2/tmc6460_stencil_t1_merge/source/TMC6460_R2_01_RP1_S2_T1",
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "status": "PASS_WITH_TERMINOLOGY_NOTE",
+  "scope": "Read-only review of current T1 geometry, main PCB linkage, complete factory-component coverage, cut-delivery representations and C2-to-T1 changes. Existing 287-check validator results inspected, not rerun.",
+  "input_file_sha256": {
+    "cad/TMC6460_R2_01.kicad_pcb": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+    "stencil/source_snapshot.kicad_pcb": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+    "stencil/TMC6460_R2_01_manual_stencil_geometry.json": "6637214a128770ddefa594c2cfa646856e2071956c3e3c3338f5f2782c403d7f",
+    "stencil/stencil_handoff.json": "8e34ef8fb6acc70456f74dd0457a75ab157c6aa558aea826aaba687d3f0e9e96",
+    "stencil/validation.json": "21ec3ae98493918200e4b8dd87ca47ab7dd394d253867bc81b0d7054fd1f8b3a",
+    "review/components.json": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5",
+    "stencil/TMC6460_R2_01_manual_stencil.kicad_pcb": "582bcbb9162ff874ae60286da69941c726f5096907a897fdaa50d37c82690c11",
+    "stencil/local_cut_review/TMC6460_R2_01_LOCAL_NOTCHED_CUT_REVIEW.kicad_pcb": "a15885e3e6a14de442bac37ecf45024127701d801a150e81f33f77231023314b",
+    "stencil/TMC6460_R2_01_CUT-QUOTE-T1_FINISHED_CUT_CONTOURS.dxf": "152de3b8e82e32c2021552048f90c33e6724b5810edbc654c220ff31704b68b2",
+    "stencil/local_cut_review/TMC6460_R2_01_LOCAL_NOTCHED_CUT_REVIEW_vertices.csv": "f73c22464eb73a2a1a96fea65c62c86e3bc262ecfb7f0b4befb92d4dde0e1a50",
+    "stencil/TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip": "9b8444556849b561e0e3238991094cd185491da318ba1ec40bede6846a6648a0",
+    "stencil/TMC6460_R2_01_LOCAL_NOTCHED_CUT_REVIEW.zip": "57e60d1afa637dfabdb8be3b734963605858dd1d5e09c2790d8bd320f2d247da",
+    "stencil/gerbers/TMC6460_R2_01_manual_stencil-F_Paste.gtp": "c9692e3b1b05760b4fe49bee1973f05647a388aacd2bd158ed1d005f27d9ea54",
+    "stencil/gerbers/TMC6460_R2_01_manual_stencil-Edge_Cuts.gm1": "c27a2e5eeab0483c27fcf509f084ff7eca5d8ab50b329d531350ef9b29c69ea6",
+    "stencil/TMC6460_R2_01_manual_stencil_README.txt": "373d6ee0b967b0f827f9cfc2bdd1cc520116e3ebe731041cab8d32eb1311cf31",
+    "stencil/delivery_manifest.json": "0b5e570d1766483b1495311596c57a42e927ae7860fece79c130fae92234eda3",
+    "review/tmc_t1_stencil/change_and_validation.json": "182d09b547273045114bdcd569b27e4f114a6812ce27a7800fed8d2fa9e6962d",
+    "review/tmc_t1_stencil/drive_0410_attachment_review.json": "9ded3ac10d745d084145ff92950710aecd1408670b23c50a2e3cf9556f998c61",
+    "stencil/TMC6460_R2_01_manual_stencil_review_drawing.pdf": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976"
+  },
+  "C2_baseline": {
+    "root": "/workspace/scratch/bce0fe18e1b2/tmc6460_stencil_integration/design/TMC6460_R2_01_RP1_S2",
+    "geometry_sha256": "93fc99bc51d71951b222fce7edaacd515f71a112bfbdfc0052b12e355d8a6a4c",
+    "source_pcb_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643"
+  },
+  "checks": [
+    {
+      "item": "source_identity",
+      "result": "PASS",
+      "evidence": {
+        "expected_source_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+        "main_and_snapshot_hashes_match": true
+      }
+    },
+    {
+      "item": "main_PCB_14_edge_guide_matches_geometry",
+      "result": "PASS",
+      "evidence": {
+        "vertex_count": 14,
+        "contour_board_mm": [
+          [
+            6.8,
+            9.8
+          ],
+          [
+            15.2,
+            9.8
+          ],
+          [
+            15.2,
+            15.53
+          ],
+          [
+            14.52,
+            15.53
+          ],
+          [
+            14.52,
+            16.2
+          ],
+          [
+            11.25,
+            16.2
+          ],
+          [
+            11.25,
+            16.0
+          ],
+          [
+            9.85,
+            16.0
+          ],
+          [
+            9.85,
+            16.2
+          ],
+          [
+            6.8,
+            16.2
+          ],
+          [
+            6.8,
+            14.45
+          ],
+          [
+            7.025,
+            14.45
+          ],
+          [
+            7.025,
+            12.45
+          ],
+          [
+            6.8,
+            12.45
+          ]
+        ]
+      }
+    },
+    {
+      "item": "main_board_22x32_outline_preserved",
+      "result": "PASS",
+      "evidence": {
+        "outline_mm": [
+          22,
+          32
+        ]
+      }
+    },
+    {
+      "item": "native_sheet_stock_is_100x100_and_separate_from_cut_pieces",
+      "result": "PASS",
+      "evidence": {
+        "stock_mm": [
+          100,
+          100
+        ],
+        "piece_bounding_span_mm": [
+          8.4,
+          6.4
+        ],
+        "cut_pieces_are_not_rectangles": true
+      }
+    },
+    {
+      "item": "native_sheet_four_14_edge_guides_match_geometry",
+      "result": "PASS",
+      "evidence": {
+        "pattern_count": 4,
+        "total_outline_segments": 56
+      }
+    },
+    {
+      "item": "native_local_review_14_edge_contour_matches_main",
+      "result": "PASS",
+      "evidence": {
+        "segments": 14
+      }
+    },
+    {
+      "item": "paste_aperture_counts",
+      "result": "PASS",
+      "evidence": {
+        "native_sheet": 188,
+        "native_local": 47,
+        "paste_Gerber_flashes": 188,
+        "per_piece": {
+          "peripheral": 38,
+          "ep": 9
+        },
+        "piece_count": 4
+      }
+    },
+    {
+      "item": "four_finished_cut_DXF_paths_match_native_and_geometry",
+      "result": "PASS",
+      "evidence": {
+        "closed_contours": 4,
+        "vertices_each": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "coordinate_conversion": "X unchanged, DXF Y = 100 - native sheet Y; this coordinate-axis conversion is not a requested mirror operation."
+      }
+    },
+    {
+      "item": "local_vertex_CSV_matches_contour",
+      "result": "PASS",
+      "evidence": {
+        "vertex_count": 14,
+        "local_DXF_origin": "X=PCB X-6.8; Y=16.2-PCB Y"
+      }
+    },
+    {
+      "item": "all_75_factory_components_in_76_reference_fit_model",
+      "result": "PASS",
+      "evidence": {
+        "factory_component_count": 75,
+        "fit_reference_count": 76,
+        "additional_reference": "JBOOT is a PCB contact, not a fitted component",
+        "missing_factory_refs": []
+      }
+    },
+    {
+      "item": "fit_obstacle_placements_match_current_native_PCB",
+      "result": "PASS",
+      "evidence": {
+        "reference_count": 76,
+        "mismatches": []
+      }
+    },
+    {
+      "item": "recorded_fit_results_cover_all_refs_and_report_no_nominal_intersection",
+      "result": "PASS",
+      "evidence": {
+        "scope": "Existing recorded geometric results inspected; full intersection validator not rerun.",
+        "intersection_refs": {
+          "body_intersection": [],
+          "pad_intersection": [],
+          "assumed_fillet_intersection": []
+        }
+      }
+    },
+    {
+      "item": "minimum_clearance_reference_identity",
+      "result": "PASS",
+      "evidence": {
+        "body_mm": {
+          "distance_mm": 0.095,
+          "references": [
+            "C204"
+          ],
+          "body_model_basis": {
+            "C204": "Conservative native F.CrtYd axis-aligned envelope, not a manufacturer body dimension."
+          }
+        },
+        "minimum_pad_mm": {
+          "distance_mm": 0.15,
+          "references": [
+            "R205"
+          ],
+          "body_model_basis": {
+            "R205": "Conservative engineering 0402 body envelope; individual part tolerances are not asserted as manufacturer verified."
+          }
+        },
+        "minimum_assumed_fillet_mm": {
+          "distance_mm": 0.05,
+          "references": [
+            "R205"
+          ],
+          "body_model_basis": {
+            "R205": "Conservative engineering 0402 body envelope; individual part tolerances are not asserted as manufacturer verified."
+          }
+        }
+      }
+    },
+    {
+      "item": "metal_border_minimum_identified_independently",
+      "result": "PASS",
+      "evidence": {
+        "distance_mm": 0.18,
+        "U2_aperture_numbers": [
+          "34",
+          "35",
+          "36",
+          "37",
+          "38"
+        ],
+        "method": "Independent rectangular aperture-envelope boundary distance for 47 apertures; controlling distance is on a flat west-facing side, so R0.05 corner rounding does not alter this minimum.",
+        "full_validator_rerun": false
+      }
+    },
+    {
+      "item": "C2_to_T1_aperture_changes_identified",
+      "result": "PASS",
+      "evidence": {
+        "unchanged_peripheral_per_pattern": 38,
+        "unchanged_peripheral_total": 152,
+        "EP_windows_changed_per_pattern": 9,
+        "EP_windows_changed_total": 36,
+        "EP_center_size_orientation_unchanged": true,
+        "EP_radius_mm": 0.05,
+        "C2_EP_coverage_percent": 64.84291387721655,
+        "T1_EP_coverage_percent": 64.74841195253939
+      }
+    },
+    {
+      "item": "quote_ZIP_hash_manifest_and_current_contour_consistency",
+      "result": "PASS",
+      "evidence": {
+        "files": [
+          "TMC6460_R2_01_CUT-QUOTE-T1_FINISHED_CUT_CONTOURS.dxf",
+          "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_100x100_SHEET_Edge_Cuts.gm1",
+          "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_F_Paste.gtp",
+          "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_README.txt",
+          "TMC6460_R2_01_manual_stencil_review_drawing.pdf",
+          "manifest.json",
+          "verification.json"
+        ],
+        "mismatches": [],
+        "four_piece_Edge_Cuts_Gerber_note": "Not included in T1 by an explicit recorded supersession decision; four closed current DXF cut contours are included. The stock gm1 is not the finished cut geometry."
+      }
+    },
+    {
+      "item": "local_review_ZIP_matches_current_local_files",
+      "result": "PASS",
+      "evidence": {
+        "mismatches": []
+      }
+    },
+    {
+      "item": "existing_validator_evidence_preserved_without_rerun",
+      "result": "PASS",
+      "evidence": {
+        "stored_check_count": 287,
+        "stored_result": "PASS",
+        "validator_rerun": false,
+        "validation_sha256": "21ec3ae98493918200e4b8dd87ca47ab7dd394d253867bc81b0d7054fd1f8b3a"
+      }
+    },
+    {
+      "item": "delivery_quote_scope_preserved",
+      "result": "PASS",
+      "evidence": {
+        "stock": "One 100 x 100 x 0.10 mm frameless SUS sheet",
+        "finished_delivery": "Four identical 14-vertex, three-notch separated pieces: one use and three spares",
+        "included_quote_work": [
+          "aperture cutting",
+          "precision finished-outline cutting",
+          "edge finishing/deburring",
+          "protective packing"
+        ],
+        "supplier_to_confirm": [
+          "finished-outline tolerance",
+          "kerf compensation",
+          "edge quality and flatness",
+          "minimum piece acceptance",
+          "complete cutting/shipping/tax price and lead time"
+        ],
+        "supplier_accepted": false,
+        "order_placed": false
+      }
+    },
+    {
+      "item": "audit_inputs_unchanged",
+      "result": "PASS",
+      "evidence": {
+        "hashed_input_files": 19,
+        "input_mutation_performed": false
+      }
+    }
+  ],
+  "check_count": 20,
+  "pass_count": 20,
+  "C2_to_T1_changes": {
+    "vertices": [
+      10,
+      14
+    ],
+    "notches": [
+      2,
+      3
+    ],
+    "bounding_span_mm": [
+      8.4,
+      6.4
+    ],
+    "old_southeast_notch_mm": {
+      "x": [
+        14.52,
+        15.2
+      ],
+      "y": [
+        14.78,
+        16.2
+      ]
+    },
+    "new_southeast_notch_mm": {
+      "x": [
+        14.52,
+        15.2
+      ],
+      "y": [
+        15.53,
+        16.2
+      ]
+    },
+    "new_south_C202_notch_mm": {
+      "x": [
+        9.85,
+        11.25
+      ],
+      "y": [
+        16.0,
+        16.2
+      ]
+    },
+    "unchanged_west_D303_notch_mm": {
+      "x": [
+        6.8,
+        7.025
+      ],
+      "y": [
+        12.45,
+        14.45
+      ]
+    },
+    "minimum_metal_border_mm": {
+      "C2": 0.15499999999999936,
+      "T1": 0.17999999999999972
+    },
+    "placement_changes": [
+      {
+        "reference": "R201",
+        "C2_xy_rotation": [
+          15.45,
+          15.2,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          8.6,
+          16.7,
+          180.0
+        ]
+      },
+      {
+        "reference": "C201",
+        "C2_xy_rotation": [
+          9.6,
+          17.3,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          8.7,
+          17.65,
+          180.0
+        ]
+      },
+      {
+        "reference": "C202",
+        "C2_xy_rotation": [
+          9.4,
+          18.45,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          10.55,
+          17.45,
+          -90.0
+        ]
+      },
+      {
+        "reference": "C203",
+        "C2_xy_rotation": [
+          14.73,
+          9.0,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          14.78,
+          9.0,
+          0.0
+        ]
+      },
+      {
+        "reference": "C204",
+        "C2_xy_rotation": [
+          12.55,
+          8.95,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          12.65,
+          8.95,
+          0.0
+        ]
+      },
+      {
+        "reference": "C205",
+        "C2_xy_rotation": [
+          9.925,
+          8.925,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          10.025,
+          8.925,
+          0.0
+        ]
+      },
+      {
+        "reference": "C206",
+        "C2_xy_rotation": [
+          9.75,
+          7.4,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          9.75,
+          7.3,
+          0.0
+        ]
+      },
+      {
+        "reference": "C208",
+        "C2_xy_rotation": [
+          7.0,
+          6.9,
+          90.0
+        ],
+        "T1_xy_rotation": [
+          7.0,
+          7.125,
+          90.0
+        ]
+      },
+      {
+        "reference": "C209",
+        "C2_xy_rotation": [
+          7.325,
+          8.95,
+          0.0
+        ],
+        "T1_xy_rotation": [
+          7.375,
+          8.975,
+          180.0
+        ]
+      }
+    ],
+    "ep_change": "Nine EP windows per pattern changed from rectangular to R0.05 mm rounded rectangles, preserving their size, center, orientation and 0.30 mm webs. All 38 peripheral apertures per pattern remain unchanged."
+  },
+  "current_minimum_clearances": {
+    "body_mm": {
+      "distance_mm": 0.095,
+      "references": [
+        "C204"
+      ],
+      "body_model_basis": {
+        "C204": "Conservative native F.CrtYd axis-aligned envelope, not a manufacturer body dimension."
+      }
+    },
+    "minimum_pad_mm": {
+      "distance_mm": 0.15,
+      "references": [
+        "R205"
+      ],
+      "body_model_basis": {
+        "R205": "Conservative engineering 0402 body envelope; individual part tolerances are not asserted as manufacturer verified."
+      }
+    },
+    "minimum_assumed_fillet_mm": {
+      "distance_mm": 0.05,
+      "references": [
+        "R205"
+      ],
+      "body_model_basis": {
+        "R205": "Conservative engineering 0402 body envelope; individual part tolerances are not asserted as manufacturer verified."
+      }
+    }
+  },
+  "current_minimum_metal_border": {
+    "distance_mm": 0.18,
+    "U2_aperture_numbers": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ]
+  },
+  "remaining_issues": [
+    {
+      "severity": "terminology_only",
+      "description": "Three inherited T1 records describe 76 fitted parts. The geometric model covers all 75 factory-mounted components plus the JBOOT PCB contact, totaling 76 references. There is no missing factory component.",
+      "files": [
+        "stencil/stencil_handoff.json:provided_changes",
+        "review/tmc_t1_stencil/change_and_validation.json:provided_changes",
+        "review/tmc_t1_stencil/change_and_validation.txt"
+      ],
+      "disposition": "Root advised; latest integration README and new fit note add the 75 components / 76 references clarification while preserving the validated T1 snapshot."
+    }
+  ],
+  "no_material_geometry_or_cut_scope_omission_found": true,
+  "limitations": [
+    "Only nominal geometric fit is supported. Actual board, placement, cutting, registration and solder fillet variability has not been qualified.",
+    "C204 0.095 mm is clearance to its conservative native F.CrtYd envelope, not a manufacturer-confirmed maximum package body.",
+    "The minimum 0.050 mm R205 fillet clearance uses a hypothetical 0.10 mm pad expansion, not measured solder.",
+    "The 0.180 mm metal border and 0.10 mm foil do not establish handling stiffness, holder feasibility, repeatable alignment or successful print quality.",
+    "No supplier acceptance, formal complete quote, physical stencil-fit test or assembly test was obtained in this audit.",
+    "The existing validator was inspected rather than reexecuted. Full body/pad/fillet distance values are attributed to that preserved validation; independent checks here tie geometry, coverage and source placements to the main PCB and identify the controlling aperture margin."
+  ]
+}

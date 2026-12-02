@@ -1,0 +1,91 @@
+(footprint "L301_Sunltech_SLW4020P_4x4mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Sunltech SLW4020P Rev01 p1 recommended land pattern rotated90deg: a1.90 b1.10 c3.70mm. Nonpolarized.")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c69d6b2f-b123-45ca-ba02-43afea28bd53")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "6.8uH"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7076ae8c-1f26-4f1f-b869-915ceb0678ea")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f12c6c7c-4393-48f5-a335-8907258127d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "174c6280-555a-432e-bdf8-f51dfcdcf578")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.3 -2.3)
+		(end 2.3 2.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "10a28646-264b-41f4-bad7-2b5469fb1be2")
+	)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e5d1be0b-5647-439c-bfe7-99e76d5bef6e")
+	)
+	(pad "1" smd rect
+		(at -1.3 0)
+		(size 1.1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b17ab1bc-1410-45d2-b3be-4a78eae8f861")
+	)
+	(pad "2" smd rect
+		(at 1.3 0)
+		(size 1.1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "86614f90-d649-46aa-a86b-d5b83722130f")
+	)
+	(embedded_fonts no)
+)

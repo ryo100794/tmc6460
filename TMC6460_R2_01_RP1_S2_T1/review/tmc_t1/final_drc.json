@@ -1,0 +1,2685 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T13:03:52+0900",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "TMC6460_R2_01.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C119",
+                    "pos": {
+                        "x": 17.3,
+                        "y": 20.91
+                    },
+                    "uuid": "01c07383-92a0-4cbb-853f-08e3dbb4daa1"
+                },
+                {
+                    "description": "Footprint C116",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 22.6
+                    },
+                    "uuid": "0cca392c-3acf-4644-9144-56518ab97999"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C119",
+                    "pos": {
+                        "x": 17.3,
+                        "y": 20.91
+                    },
+                    "uuid": "01c07383-92a0-4cbb-853f-08e3dbb4daa1"
+                },
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 17.9,
+                        "y": 18.95
+                    },
+                    "uuid": "1114cfc0-5e0e-5852-8924-8757975f22da"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C119",
+                    "pos": {
+                        "x": 17.3,
+                        "y": 20.91
+                    },
+                    "uuid": "01c07383-92a0-4cbb-853f-08e3dbb4daa1"
+                },
+                {
+                    "description": "Footprint R121",
+                    "pos": {
+                        "x": 18.1,
+                        "y": 20.9
+                    },
+                    "uuid": "140fde19-4292-41eb-ad46-5cb42d12dd21"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C119",
+                    "pos": {
+                        "x": 17.3,
+                        "y": 20.91
+                    },
+                    "uuid": "01c07383-92a0-4cbb-853f-08e3dbb4daa1"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C304",
+                    "pos": {
+                        "x": 6.05,
+                        "y": 10.34
+                    },
+                    "uuid": "056e4526-6654-4fcf-97fa-7ae423da4e6b"
+                },
+                {
+                    "description": "Footprint C209",
+                    "pos": {
+                        "x": 7.375,
+                        "y": 8.975
+                    },
+                    "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C304",
+                    "pos": {
+                        "x": 6.05,
+                        "y": 10.34
+                    },
+                    "uuid": "056e4526-6654-4fcf-97fa-7ae423da4e6b"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 3.7,
+                        "y": 10.85
+                    },
+                    "uuid": "68b3d469-a631-48db-9f90-5251055f0e5f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C304",
+                    "pos": {
+                        "x": 6.05,
+                        "y": 10.34
+                    },
+                    "uuid": "056e4526-6654-4fcf-97fa-7ae423da4e6b"
+                },
+                {
+                    "description": "Footprint L301",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 7.15
+                    },
+                    "uuid": "8051192f-3cbf-42a7-a5f1-1acf721fec9c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C116",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 22.6
+                    },
+                    "uuid": "0cca392c-3acf-4644-9144-56518ab97999"
+                },
+                {
+                    "description": "Footprint R121",
+                    "pos": {
+                        "x": 18.1,
+                        "y": 20.9
+                    },
+                    "uuid": "140fde19-4292-41eb-ad46-5cb42d12dd21"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C116",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 22.6
+                    },
+                    "uuid": "0cca392c-3acf-4644-9144-56518ab97999"
+                },
+                {
+                    "description": "Footprint C110",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 24.4
+                    },
+                    "uuid": "1fb691b2-b014-4654-8236-bdd242e2983a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R403",
+                    "pos": {
+                        "x": 17.8,
+                        "y": 27.75
+                    },
+                    "uuid": "0e9c8680-f06a-4b9a-8767-c2cd02a55750"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R403",
+                    "pos": {
+                        "x": 17.8,
+                        "y": 27.75
+                    },
+                    "uuid": "0e9c8680-f06a-4b9a-8767-c2cd02a55750"
+                },
+                {
+                    "description": "Footprint C114",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 26.4
+                    },
+                    "uuid": "b11081ea-c828-4b5f-b866-37d008690d4a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R403",
+                    "pos": {
+                        "x": 17.8,
+                        "y": 27.75
+                    },
+                    "uuid": "0e9c8680-f06a-4b9a-8767-c2cd02a55750"
+                },
+                {
+                    "description": "Footprint D401",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 26.2
+                    },
+                    "uuid": "d2e2e675-2cf1-477c-b4d6-cac1573f73ce"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 17.9,
+                        "y": 18.95
+                    },
+                    "uuid": "1114cfc0-5e0e-5852-8924-8757975f22da"
+                },
+                {
+                    "description": "Footprint R121",
+                    "pos": {
+                        "x": 18.1,
+                        "y": 20.9
+                    },
+                    "uuid": "140fde19-4292-41eb-ad46-5cb42d12dd21"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 17.9,
+                        "y": 18.95
+                    },
+                    "uuid": "1114cfc0-5e0e-5852-8924-8757975f22da"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    "uuid": "390dc5ff-9bdd-4743-9ed5-b2405f226b78"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 17.9,
+                        "y": 18.95
+                    },
+                    "uuid": "1114cfc0-5e0e-5852-8924-8757975f22da"
+                },
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 17.65,
+                        "y": 16.149999
+                    },
+                    "uuid": "3da695ed-3a06-5f36-8b78-6444d0db4e10"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 17.9,
+                        "y": 18.95
+                    },
+                    "uuid": "1114cfc0-5e0e-5852-8924-8757975f22da"
+                },
+                {
+                    "description": "Footprint R120",
+                    "pos": {
+                        "x": 16.95,
+                        "y": 18.0
+                    },
+                    "uuid": "f2ff9378-d592-4768-b4b3-30d9439c79c6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R106",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 13.75
+                    },
+                    "uuid": "1369b93e-5092-4198-8deb-f00fe678ab76"
+                },
+                {
+                    "description": "Footprint R204",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 12.0
+                    },
+                    "uuid": "9dbf7606-a981-464d-878d-396996217a59"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R106",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 13.75
+                    },
+                    "uuid": "1369b93e-5092-4198-8deb-f00fe678ab76"
+                },
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 18.4,
+                        "y": 13.75
+                    },
+                    "uuid": "b45a635c-7912-45ed-b391-42220dade4a5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R121",
+                    "pos": {
+                        "x": 18.1,
+                        "y": 20.9
+                    },
+                    "uuid": "140fde19-4292-41eb-ad46-5cb42d12dd21"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    "uuid": "390dc5ff-9bdd-4743-9ed5-b2405f226b78"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 23.93
+                    },
+                    "uuid": "1592202f-5dd1-48c1-a0c7-94438cbfdd6f"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 23.93
+                    },
+                    "uuid": "1592202f-5dd1-48c1-a0c7-94438cbfdd6f"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 23.93
+                    },
+                    "uuid": "1592202f-5dd1-48c1-a0c7-94438cbfdd6f"
+                },
+                {
+                    "description": "Footprint C115",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 22.2
+                    },
+                    "uuid": "84abd6f1-e3f0-433c-9e2e-6e544b01e446"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 23.93
+                    },
+                    "uuid": "1592202f-5dd1-48c1-a0c7-94438cbfdd6f"
+                },
+                {
+                    "description": "Footprint C118",
+                    "pos": {
+                        "x": 8.78,
+                        "y": 25.55
+                    },
+                    "uuid": "a06d31fa-810f-4041-a9f0-4d11f269e0ed"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C209",
+                    "pos": {
+                        "x": 7.375,
+                        "y": 8.975
+                    },
+                    "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9"
+                },
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 9.75,
+                        "y": 7.3
+                    },
+                    "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C209",
+                    "pos": {
+                        "x": 7.375,
+                        "y": 8.975
+                    },
+                    "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9"
+                },
+                {
+                    "description": "Footprint L301",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 7.15
+                    },
+                    "uuid": "8051192f-3cbf-42a7-a5f1-1acf721fec9c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C209",
+                    "pos": {
+                        "x": 7.375,
+                        "y": 8.975
+                    },
+                    "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9"
+                },
+                {
+                    "description": "Footprint C208",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 7.125
+                    },
+                    "uuid": "be6f2116-cb34-46e6-b9dc-7a43c60fab1f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C209",
+                    "pos": {
+                        "x": 7.375,
+                        "y": 8.975
+                    },
+                    "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9"
+                },
+                {
+                    "description": "Footprint C205",
+                    "pos": {
+                        "x": 10.025,
+                        "y": 8.925
+                    },
+                    "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D304",
+                    "pos": {
+                        "x": 2.4,
+                        "y": 18.0
+                    },
+                    "uuid": "22d9287f-98af-5b93-aebe-a3006bc6ae70"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D304",
+                    "pos": {
+                        "x": 2.4,
+                        "y": 18.0
+                    },
+                    "uuid": "22d9287f-98af-5b93-aebe-a3006bc6ae70"
+                },
+                {
+                    "description": "Footprint C309",
+                    "pos": {
+                        "x": 1.1,
+                        "y": 18.8
+                    },
+                    "uuid": "46fbc9cc-76a0-51ef-8483-3518d5989466"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D304",
+                    "pos": {
+                        "x": 2.4,
+                        "y": 18.0
+                    },
+                    "uuid": "22d9287f-98af-5b93-aebe-a3006bc6ae70"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 16.399999
+                    },
+                    "uuid": "f739e923-2822-5d02-840a-548c9898d803"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R112",
+                    "pos": {
+                        "x": 2.5,
+                        "y": 31.4
+                    },
+                    "uuid": "2425b7d8-34f3-4445-9964-a9cc5e794c35"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D303",
+                    "pos": {
+                        "x": 6.25,
+                        "y": 13.45
+                    },
+                    "uuid": "25f113eb-9a24-474a-9744-b74545ab43f7"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 3.7,
+                        "y": 10.85
+                    },
+                    "uuid": "68b3d469-a631-48db-9f90-5251055f0e5f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D303",
+                    "pos": {
+                        "x": 6.25,
+                        "y": 13.45
+                    },
+                    "uuid": "25f113eb-9a24-474a-9744-b74545ab43f7"
+                },
+                {
+                    "description": "Footprint C301",
+                    "pos": {
+                        "x": 3.1,
+                        "y": 13.35
+                    },
+                    "uuid": "f683a02a-03b9-4ca3-bb66-42cf87d47e94"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D303",
+                    "pos": {
+                        "x": 6.25,
+                        "y": 13.45
+                    },
+                    "uuid": "25f113eb-9a24-474a-9744-b74545ab43f7"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 16.399999
+                    },
+                    "uuid": "f739e923-2822-5d02-840a-548c9898d803"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R301",
+                    "pos": {
+                        "x": 0.58,
+                        "y": 10.35
+                    },
+                    "uuid": "29dd5492-c44b-40d9-9177-f733737b2dc0"
+                },
+                {
+                    "description": "Footprint C307",
+                    "pos": {
+                        "x": 1.4,
+                        "y": 10.35
+                    },
+                    "uuid": "815139ff-9d38-4773-b546-28c6bcbb166d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R301",
+                    "pos": {
+                        "x": 0.58,
+                        "y": 10.35
+                    },
+                    "uuid": "29dd5492-c44b-40d9-9177-f733737b2dc0"
+                },
+                {
+                    "description": "Footprint R302",
+                    "pos": {
+                        "x": 0.58,
+                        "y": 12.07
+                    },
+                    "uuid": "ac7fe3e6-270e-4e18-bf4d-24cca08e3046"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R201",
+                    "pos": {
+                        "x": 8.6,
+                        "y": 16.7
+                    },
+                    "uuid": "2d6e549d-7c9d-4a08-84bf-fbedfb8cc045"
+                },
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 17.65
+                    },
+                    "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint C309",
+                    "pos": {
+                        "x": 1.1,
+                        "y": 18.8
+                    },
+                    "uuid": "46fbc9cc-76a0-51ef-8483-3518d5989466"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint C117",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 20.3
+                    },
+                    "uuid": "51c55a73-351b-4eb2-b05e-616f92f6fad5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint R108",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 30.3
+                    },
+                    "uuid": "56a0be4d-c1a1-45f4-9e25-8c342f1e2fb0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 8.6,
+                        "y": 27.45
+                    },
+                    "uuid": "6f63c54a-cd5f-4d5e-8590-ed0441d04b49"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint C115",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 22.2
+                    },
+                    "uuid": "84abd6f1-e3f0-433c-9e2e-6e544b01e446"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint C118",
+                    "pos": {
+                        "x": 8.78,
+                        "y": 25.55
+                    },
+                    "uuid": "a06d31fa-810f-4041-a9f0-4d11f269e0ed"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint R202",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 17.3
+                    },
+                    "uuid": "a0f07fb7-ecc8-4aed-b1c4-4c01712f0c24"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint C308",
+                    "pos": {
+                        "x": 4.7,
+                        "y": 18.85
+                    },
+                    "uuid": "a9b75abd-365b-554e-aff9-823eb1f16f78"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint R203",
+                    "pos": {
+                        "x": 4.7,
+                        "y": 19.7
+                    },
+                    "uuid": "c1481e81-8fe0-4948-ad89-c2fa9d68914d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint R113",
+                    "pos": {
+                        "x": 6.6,
+                        "y": 31.4
+                    },
+                    "uuid": "cdf881ba-04fb-496b-8bf1-f1c78f923b65"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 17.65
+                    },
+                    "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint R109",
+                    "pos": {
+                        "x": 5.2,
+                        "y": 30.3
+                    },
+                    "uuid": "f71d9695-388f-4a7c-9b7b-c2c550a74f66"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 3.6,
+                        "y": 24.72
+                    },
+                    "uuid": "2e9488a9-87d8-4d34-987c-77382e29aebe"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 16.399999
+                    },
+                    "uuid": "f739e923-2822-5d02-840a-548c9898d803"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 9.75,
+                        "y": 7.3
+                    },
+                    "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+                },
+                {
+                    "description": "Footprint C207",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 6.9
+                    },
+                    "uuid": "70e3b42e-76e7-494e-898d-299b536d6ae9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 9.75,
+                        "y": 7.3
+                    },
+                    "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+                },
+                {
+                    "description": "Footprint D301",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 4.0
+                    },
+                    "uuid": "8c21fc7d-61a3-4533-917b-1f6d5933a34f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 9.75,
+                        "y": 7.3
+                    },
+                    "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+                },
+                {
+                    "description": "Footprint C208",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 7.125
+                    },
+                    "uuid": "be6f2116-cb34-46e6-b9dc-7a43c60fab1f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 9.75,
+                        "y": 7.3
+                    },
+                    "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+                },
+                {
+                    "description": "Footprint C205",
+                    "pos": {
+                        "x": 10.025,
+                        "y": 8.925
+                    },
+                    "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 9.75,
+                        "y": 7.3
+                    },
+                    "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+                },
+                {
+                    "description": "Footprint C204",
+                    "pos": {
+                        "x": 12.65,
+                        "y": 8.95
+                    },
+                    "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R401",
+                    "pos": {
+                        "x": 21.4,
+                        "y": 12.65
+                    },
+                    "uuid": "37a20f53-30e9-4d10-9a6a-9591b41e093a"
+                },
+                {
+                    "description": "Footprint D101",
+                    "pos": {
+                        "x": 21.4,
+                        "y": 14.4
+                    },
+                    "uuid": "be531ac6-1420-4509-813a-b1ae44406476"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R401",
+                    "pos": {
+                        "x": 21.4,
+                        "y": 12.65
+                    },
+                    "uuid": "37a20f53-30e9-4d10-9a6a-9591b41e093a"
+                },
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 18.7,
+                        "y": 9.1
+                    },
+                    "uuid": "e0559c0b-ebe3-49d1-bbda-83a16a54f14c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    "uuid": "390dc5ff-9bdd-4743-9ed5-b2405f226b78"
+                },
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 17.65,
+                        "y": 16.149999
+                    },
+                    "uuid": "3da695ed-3a06-5f36-8b78-6444d0db4e10"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    "uuid": "390dc5ff-9bdd-4743-9ed5-b2405f226b78"
+                },
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 18.4,
+                        "y": 13.75
+                    },
+                    "uuid": "b45a635c-7912-45ed-b391-42220dade4a5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    "uuid": "390dc5ff-9bdd-4743-9ed5-b2405f226b78"
+                },
+                {
+                    "description": "Footprint D101",
+                    "pos": {
+                        "x": 21.4,
+                        "y": 14.4
+                    },
+                    "uuid": "be531ac6-1420-4509-813a-b1ae44406476"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    "uuid": "390dc5ff-9bdd-4743-9ed5-b2405f226b78"
+                },
+                {
+                    "description": "Footprint D401",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 26.2
+                    },
+                    "uuid": "d2e2e675-2cf1-477c-b4d6-cac1573f73ce"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 17.65,
+                        "y": 16.149999
+                    },
+                    "uuid": "3da695ed-3a06-5f36-8b78-6444d0db4e10"
+                },
+                {
+                    "description": "Footprint C120",
+                    "pos": {
+                        "x": 16.1,
+                        "y": 17.25
+                    },
+                    "uuid": "867bb660-2331-44e0-a0d8-85bb423e4a6a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 17.65,
+                        "y": 16.149999
+                    },
+                    "uuid": "3da695ed-3a06-5f36-8b78-6444d0db4e10"
+                },
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 18.4,
+                        "y": 13.75
+                    },
+                    "uuid": "b45a635c-7912-45ed-b391-42220dade4a5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 17.65,
+                        "y": 16.149999
+                    },
+                    "uuid": "3da695ed-3a06-5f36-8b78-6444d0db4e10"
+                },
+                {
+                    "description": "Footprint R205",
+                    "pos": {
+                        "x": 15.45,
+                        "y": 16.0
+                    },
+                    "uuid": "c0f49f52-f246-4394-a34b-5fa7fd260f6b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 17.65,
+                        "y": 16.149999
+                    },
+                    "uuid": "3da695ed-3a06-5f36-8b78-6444d0db4e10"
+                },
+                {
+                    "description": "Footprint R120",
+                    "pos": {
+                        "x": 16.95,
+                        "y": 18.0
+                    },
+                    "uuid": "f2ff9378-d592-4768-b4b3-30d9439c79c6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                },
+                {
+                    "description": "Footprint C117",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 20.3
+                    },
+                    "uuid": "51c55a73-351b-4eb2-b05e-616f92f6fad5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                },
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 8.6,
+                        "y": 27.45
+                    },
+                    "uuid": "6f63c54a-cd5f-4d5e-8590-ed0441d04b49"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                },
+                {
+                    "description": "Footprint C115",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 22.2
+                    },
+                    "uuid": "84abd6f1-e3f0-433c-9e2e-6e544b01e446"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                },
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 11.52,
+                        "y": 18.87
+                    },
+                    "uuid": "9f18ae30-651d-40ee-acf1-b5922bb4a9a7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                },
+                {
+                    "description": "Footprint C118",
+                    "pos": {
+                        "x": 8.78,
+                        "y": 25.55
+                    },
+                    "uuid": "a06d31fa-810f-4041-a9f0-4d11f269e0ed"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 23.6
+                    },
+                    "uuid": "4c4adaa4-642b-47c6-a971-b12ba99abc82"
+                },
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 28.08
+                    },
+                    "uuid": "cf7d5823-a1ee-4a7a-acc7-68da9b14188b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R108",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 30.3
+                    },
+                    "uuid": "56a0be4d-c1a1-45f4-9e25-8c342f1e2fb0"
+                },
+                {
+                    "description": "Footprint R109",
+                    "pos": {
+                        "x": 5.2,
+                        "y": 30.3
+                    },
+                    "uuid": "f71d9695-388f-4a7c-9b7b-c2c550a74f66"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R105",
+                    "pos": {
+                        "x": 12.5,
+                        "y": 30.9
+                    },
+                    "uuid": "587e26eb-e1b6-4e9b-bc9e-c89b18044210"
+                },
+                {
+                    "description": "Footprint R107",
+                    "pos": {
+                        "x": 13.4,
+                        "y": 30.9
+                    },
+                    "uuid": "72a5968c-954f-4e12-a6b3-f77d6428832b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R105",
+                    "pos": {
+                        "x": 12.5,
+                        "y": 30.9
+                    },
+                    "uuid": "587e26eb-e1b6-4e9b-bc9e-c89b18044210"
+                },
+                {
+                    "description": "Footprint L101",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 30.8
+                    },
+                    "uuid": "7dda22ac-ee0c-45be-a341-376cc0889111"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R122",
+                    "pos": {
+                        "x": 14.25,
+                        "y": 30.9
+                    },
+                    "uuid": "5f73f19c-174f-4218-9e4e-6b71f3961ab2"
+                },
+                {
+                    "description": "Footprint R107",
+                    "pos": {
+                        "x": 13.4,
+                        "y": 30.9
+                    },
+                    "uuid": "72a5968c-954f-4e12-a6b3-f77d6428832b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R122",
+                    "pos": {
+                        "x": 14.25,
+                        "y": 30.9
+                    },
+                    "uuid": "5f73f19c-174f-4218-9e4e-6b71f3961ab2"
+                },
+                {
+                    "description": "Footprint C303",
+                    "pos": {
+                        "x": 15.4,
+                        "y": 30.0
+                    },
+                    "uuid": "d5ca3e49-7817-4241-ac63-66bf3524a1a3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 18.9,
+                        "y": 30.15
+                    },
+                    "uuid": "63b84fba-c60c-48e5-8156-9ee3a8980ec5"
+                },
+                {
+                    "description": "Footprint C113",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 28.12
+                    },
+                    "uuid": "96667e7c-8db9-479b-b4a6-8f7dcdfa8ff4"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 18.9,
+                        "y": 30.15
+                    },
+                    "uuid": "63b84fba-c60c-48e5-8156-9ee3a8980ec5"
+                },
+                {
+                    "description": "Footprint C303",
+                    "pos": {
+                        "x": 15.4,
+                        "y": 30.0
+                    },
+                    "uuid": "d5ca3e49-7817-4241-ac63-66bf3524a1a3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 3.7,
+                        "y": 10.85
+                    },
+                    "uuid": "68b3d469-a631-48db-9f90-5251055f0e5f"
+                },
+                {
+                    "description": "Footprint L301",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 7.15
+                    },
+                    "uuid": "8051192f-3cbf-42a7-a5f1-1acf721fec9c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 3.7,
+                        "y": 10.85
+                    },
+                    "uuid": "68b3d469-a631-48db-9f90-5251055f0e5f"
+                },
+                {
+                    "description": "Footprint C307",
+                    "pos": {
+                        "x": 1.4,
+                        "y": 10.35
+                    },
+                    "uuid": "815139ff-9d38-4773-b546-28c6bcbb166d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 3.7,
+                        "y": 10.85
+                    },
+                    "uuid": "68b3d469-a631-48db-9f90-5251055f0e5f"
+                },
+                {
+                    "description": "Footprint C301",
+                    "pos": {
+                        "x": 3.1,
+                        "y": 13.35
+                    },
+                    "uuid": "f683a02a-03b9-4ca3-bb66-42cf87d47e94"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C401",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 10.3
+                    },
+                    "uuid": "6b9aaa2a-6595-4cfc-bccf-460910970d94"
+                },
+                {
+                    "description": "Footprint C203",
+                    "pos": {
+                        "x": 14.78,
+                        "y": 9.0
+                    },
+                    "uuid": "74cfa335-d90e-4cc1-b4a8-b37105e8a164"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C401",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 10.3
+                    },
+                    "uuid": "6b9aaa2a-6595-4cfc-bccf-460910970d94"
+                },
+                {
+                    "description": "Footprint R204",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 12.0
+                    },
+                    "uuid": "9dbf7606-a981-464d-878d-396996217a59"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C401",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 10.3
+                    },
+                    "uuid": "6b9aaa2a-6595-4cfc-bccf-460910970d94"
+                },
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 18.7,
+                        "y": 9.1
+                    },
+                    "uuid": "e0559c0b-ebe3-49d1-bbda-83a16a54f14c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 4.15,
+                        "y": 1.15
+                    },
+                    "uuid": "6dad9eef-0d93-4972-9eea-b870b7c51120"
+                },
+                {
+                    "description": "Footprint L301",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 7.15
+                    },
+                    "uuid": "8051192f-3cbf-42a7-a5f1-1acf721fec9c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 4.15,
+                        "y": 1.15
+                    },
+                    "uuid": "6dad9eef-0d93-4972-9eea-b870b7c51120"
+                },
+                {
+                    "description": "Footprint D301",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 4.0
+                    },
+                    "uuid": "8c21fc7d-61a3-4533-917b-1f6d5933a34f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 4.15,
+                        "y": 1.15
+                    },
+                    "uuid": "6dad9eef-0d93-4972-9eea-b870b7c51120"
+                },
+                {
+                    "description": "Footprint JBOOT",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 0.7
+                    },
+                    "uuid": "d1d1e753-8d50-4dbf-a481-f53c0da1657d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C207",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 6.9
+                    },
+                    "uuid": "70e3b42e-76e7-494e-898d-299b536d6ae9"
+                },
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 18.7,
+                        "y": 9.1
+                    },
+                    "uuid": "e0559c0b-ebe3-49d1-bbda-83a16a54f14c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C203",
+                    "pos": {
+                        "x": 14.78,
+                        "y": 9.0
+                    },
+                    "uuid": "74cfa335-d90e-4cc1-b4a8-b37105e8a164"
+                },
+                {
+                    "description": "Footprint C204",
+                    "pos": {
+                        "x": 12.65,
+                        "y": 8.95
+                    },
+                    "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint L301",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 7.15
+                    },
+                    "uuid": "8051192f-3cbf-42a7-a5f1-1acf721fec9c"
+                },
+                {
+                    "description": "Footprint C307",
+                    "pos": {
+                        "x": 1.4,
+                        "y": 10.35
+                    },
+                    "uuid": "815139ff-9d38-4773-b546-28c6bcbb166d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint L301",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 7.15
+                    },
+                    "uuid": "8051192f-3cbf-42a7-a5f1-1acf721fec9c"
+                },
+                {
+                    "description": "Footprint C302",
+                    "pos": {
+                        "x": 0.985,
+                        "y": 7.4
+                    },
+                    "uuid": "bfc02101-0cef-427e-a68a-7482c4af1e0f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C307",
+                    "pos": {
+                        "x": 1.4,
+                        "y": 10.35
+                    },
+                    "uuid": "815139ff-9d38-4773-b546-28c6bcbb166d"
+                },
+                {
+                    "description": "Footprint R302",
+                    "pos": {
+                        "x": 0.58,
+                        "y": 12.07
+                    },
+                    "uuid": "ac7fe3e6-270e-4e18-bf4d-24cca08e3046"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Y101",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 17.9
+                    },
+                    "uuid": "839583d1-c7db-451d-bb57-6c85d2968093"
+                },
+                {
+                    "description": "Footprint C120",
+                    "pos": {
+                        "x": 16.1,
+                        "y": 17.25
+                    },
+                    "uuid": "867bb660-2331-44e0-a0d8-85bb423e4a6a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Y101",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 17.9
+                    },
+                    "uuid": "839583d1-c7db-451d-bb57-6c85d2968093"
+                },
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 11.52,
+                        "y": 18.87
+                    },
+                    "uuid": "9f18ae30-651d-40ee-acf1-b5922bb4a9a7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Y101",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 17.9
+                    },
+                    "uuid": "839583d1-c7db-451d-bb57-6c85d2968093"
+                },
+                {
+                    "description": "Footprint R205",
+                    "pos": {
+                        "x": 15.45,
+                        "y": 16.0
+                    },
+                    "uuid": "c0f49f52-f246-4394-a34b-5fa7fd260f6b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C120",
+                    "pos": {
+                        "x": 16.1,
+                        "y": 17.25
+                    },
+                    "uuid": "867bb660-2331-44e0-a0d8-85bb423e4a6a"
+                },
+                {
+                    "description": "Footprint R205",
+                    "pos": {
+                        "x": 15.45,
+                        "y": 16.0
+                    },
+                    "uuid": "c0f49f52-f246-4394-a34b-5fa7fd260f6b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C120",
+                    "pos": {
+                        "x": 16.1,
+                        "y": 17.25
+                    },
+                    "uuid": "867bb660-2331-44e0-a0d8-85bb423e4a6a"
+                },
+                {
+                    "description": "Footprint R120",
+                    "pos": {
+                        "x": 16.95,
+                        "y": 18.0
+                    },
+                    "uuid": "f2ff9378-d592-4768-b4b3-30d9439c79c6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D301",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 4.0
+                    },
+                    "uuid": "8c21fc7d-61a3-4533-917b-1f6d5933a34f"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 1.3
+                    },
+                    "uuid": "a448bbc4-1b0f-4db5-a09f-e7345f27b4fa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D301",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 4.0
+                    },
+                    "uuid": "8c21fc7d-61a3-4533-917b-1f6d5933a34f"
+                },
+                {
+                    "description": "Footprint JBOOT",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 0.7
+                    },
+                    "uuid": "d1d1e753-8d50-4dbf-a481-f53c0da1657d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C113",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 28.12
+                    },
+                    "uuid": "96667e7c-8db9-479b-b4a6-8f7dcdfa8ff4"
+                },
+                {
+                    "description": "Footprint C303",
+                    "pos": {
+                        "x": 15.4,
+                        "y": 30.0
+                    },
+                    "uuid": "d5ca3e49-7817-4241-ac63-66bf3524a1a3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 13.78,
+                        "y": 28.95
+                    },
+                    "uuid": "9b5f574b-4421-4da2-a681-7ba5ef28ddaf"
+                },
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 28.08
+                    },
+                    "uuid": "cf7d5823-a1ee-4a7a-acc7-68da9b14188b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 13.78,
+                        "y": 28.95
+                    },
+                    "uuid": "9b5f574b-4421-4da2-a681-7ba5ef28ddaf"
+                },
+                {
+                    "description": "Footprint C303",
+                    "pos": {
+                        "x": 15.4,
+                        "y": 30.0
+                    },
+                    "uuid": "d5ca3e49-7817-4241-ac63-66bf3524a1a3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R204",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 12.0
+                    },
+                    "uuid": "9dbf7606-a981-464d-878d-396996217a59"
+                },
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 18.4,
+                        "y": 13.75
+                    },
+                    "uuid": "b45a635c-7912-45ed-b391-42220dade4a5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R204",
+                    "pos": {
+                        "x": 15.7,
+                        "y": 12.0
+                    },
+                    "uuid": "9dbf7606-a981-464d-878d-396996217a59"
+                },
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 18.7,
+                        "y": 9.1
+                    },
+                    "uuid": "e0559c0b-ebe3-49d1-bbda-83a16a54f14c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 11.52,
+                        "y": 18.87
+                    },
+                    "uuid": "9f18ae30-651d-40ee-acf1-b5922bb4a9a7"
+                },
+                {
+                    "description": "Footprint C202",
+                    "pos": {
+                        "x": 10.55,
+                        "y": 17.45
+                    },
+                    "uuid": "b05ffa87-7b37-4a96-9017-bc9cbb73cdca"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R202",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 17.3
+                    },
+                    "uuid": "a0f07fb7-ecc8-4aed-b1c4-4c01712f0c24"
+                },
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 17.65
+                    },
+                    "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 1.3
+                    },
+                    "uuid": "a448bbc4-1b0f-4db5-a09f-e7345f27b4fa"
+                },
+                {
+                    "description": "Footprint JBOOT",
+                    "pos": {
+                        "x": 9.2,
+                        "y": 0.7
+                    },
+                    "uuid": "d1d1e753-8d50-4dbf-a481-f53c0da1657d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C308",
+                    "pos": {
+                        "x": 4.7,
+                        "y": 18.85
+                    },
+                    "uuid": "a9b75abd-365b-554e-aff9-823eb1f16f78"
+                },
+                {
+                    "description": "Footprint R203",
+                    "pos": {
+                        "x": 4.7,
+                        "y": 19.7
+                    },
+                    "uuid": "c1481e81-8fe0-4948-ad89-c2fa9d68914d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C308",
+                    "pos": {
+                        "x": 4.7,
+                        "y": 18.85
+                    },
+                    "uuid": "a9b75abd-365b-554e-aff9-823eb1f16f78"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 16.399999
+                    },
+                    "uuid": "f739e923-2822-5d02-840a-548c9898d803"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R302",
+                    "pos": {
+                        "x": 0.58,
+                        "y": 12.07
+                    },
+                    "uuid": "ac7fe3e6-270e-4e18-bf4d-24cca08e3046"
+                },
+                {
+                    "description": "Footprint C301",
+                    "pos": {
+                        "x": 3.1,
+                        "y": 13.35
+                    },
+                    "uuid": "f683a02a-03b9-4ca3-bb66-42cf87d47e94"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C202",
+                    "pos": {
+                        "x": 10.55,
+                        "y": 17.45
+                    },
+                    "uuid": "b05ffa87-7b37-4a96-9017-bc9cbb73cdca"
+                },
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 17.65
+                    },
+                    "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 18.4,
+                        "y": 13.75
+                    },
+                    "uuid": "b45a635c-7912-45ed-b391-42220dade4a5"
+                },
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 18.7,
+                        "y": 9.1
+                    },
+                    "uuid": "e0559c0b-ebe3-49d1-bbda-83a16a54f14c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 28.08
+                    },
+                    "uuid": "cf7d5823-a1ee-4a7a-acc7-68da9b14188b"
+                },
+                {
+                    "description": "Footprint C303",
+                    "pos": {
+                        "x": 15.4,
+                        "y": 30.0
+                    },
+                    "uuid": "d5ca3e49-7817-4241-ac63-66bf3524a1a3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q301",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 15.8
+                    },
+                    "uuid": "e8bc7ed4-5810-55f6-b87a-b23f5c48192e"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 16.399999
+                    },
+                    "uuid": "f739e923-2822-5d02-840a-548c9898d803"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C205",
+                    "pos": {
+                        "x": 10.025,
+                        "y": 8.925
+                    },
+                    "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36"
+                },
+                {
+                    "description": "Footprint C204",
+                    "pos": {
+                        "x": 12.65,
+                        "y": 8.95
+                    },
+                    "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C301",
+                    "pos": {
+                        "x": 3.1,
+                        "y": 13.35
+                    },
+                    "uuid": "f683a02a-03b9-4ca3-bb66-42cf87d47e94"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 16.399999
+                    },
+                    "uuid": "f739e923-2822-5d02-840a-548c9898d803"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        }
+    ]
+}

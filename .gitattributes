@@ -1,1 +1,1 @@
-quote/*.csv -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol

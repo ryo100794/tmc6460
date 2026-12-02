@@ -1,0 +1,324 @@
+{
+  "status": "T1 CONDITIONS UPDATED; PRICES, UNKNOWNS AND FORMULAS PRESERVED",
+  "source": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/source/drive_0410_updates/TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx",
+  "source_sha256": "cab8cae23ae44fbe26998ecfd62be8250f5ab33ffae152b1d036daec0db8fb1d",
+  "output": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/TMC6460_R2_01_RP1_S2_T1_cost_and_parts.xlsx",
+  "format_changes": [
+    {
+      "sheet": "見積",
+      "range": "B68:H68",
+      "change": "Row height 54 pt to fit the current T1 geometry and tolerance explanation."
+    },
+    {
+      "sheet": "見積",
+      "range": "B69:H69",
+      "change": "Row height 54 pt to fit the current T1 geometry and tolerance explanation."
+    }
+  ],
+  "source_latest_vs_zip_cell_differences": 16,
+  "quantity_assumptions": {
+    "fabricated": 5,
+    "assembled": 2,
+    "placements_per_board": 75,
+    "part_types": 44,
+    "extended_types": "未確認",
+    "joints": "未確認"
+  },
+  "price_status": "Reference prices and unconfirmed blanks preserved; no new stock lookup, quote, order or upload.",
+  "input_change_checks": [
+    {
+      "assembled": 3,
+      "component_quantity": 3,
+      "xray_quantity": 3,
+      "xray_subtotal": 4.92,
+      "total": "未算定"
+    },
+    {
+      "assembled": 2,
+      "component_quantity": 2,
+      "xray_quantity": 2,
+      "xray_subtotal": 3.28,
+      "total": "未算定"
+    },
+    {
+      "assembled": 1,
+      "component_quantity": "未算定",
+      "xray_quantity": "未算定",
+      "xray_subtotal": "未算定",
+      "total": "未算定"
+    },
+    {
+      "assembled": 0,
+      "component_quantity": "未算定",
+      "xray_quantity": "未算定",
+      "xray_subtotal": "未算定",
+      "total": "未算定"
+    },
+    {
+      "assembled": null,
+      "component_quantity": "未算定",
+      "xray_quantity": "未算定",
+      "xray_subtotal": "未算定",
+      "total": "未算定"
+    },
+    {
+      "assembled": 6,
+      "component_quantity": "未算定",
+      "xray_quantity": "未算定",
+      "xray_subtotal": "未算定",
+      "total": "未算定"
+    },
+    {
+      "assembled": 2.5,
+      "component_quantity": "未算定",
+      "xray_quantity": "未算定",
+      "xray_subtotal": "未算定",
+      "total": "未算定"
+    }
+  ],
+  "cell_differences": [
+    {
+      "sheet": "見積",
+      "cell": "B2",
+      "before": "TMC6460 R2-01 RP1 S2 の費用見積",
+      "after": "TMC6460 R2-01 RP1 S2 T1 の費用見積"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B3",
+      "before": "設計変更後の再見積待ち。既存の参考単価はUSDです。",
+      "after": "T1 条件で再見積待ち。既存の参考単価は USD です。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H5",
+      "before": "切断費を含む正式見積は未取得。送料・税・部品ロスなども未確定です。",
+      "after": "T1 の正式見積は未取得。切断・端面処理・保護梱包、送料・税・部品ロスも再確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H6",
+      "before": "6層基板5枚、手用ステンシル原板1枚と4片への切断。切断費の回答前は合計未算定。",
+      "after": "6 層基板 5 枚と原板 1 枚。切欠き付き 4 片への完全分離・仕上げ・保護梱包を含め再見積。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B7",
+      "before": "部品・積層・差動配線条件を更新しました。正式な製造・実装見積は未取得です。",
+      "after": "T1 は BOM の値・MPN を変更せず、配置・CPL・U2 マスク・手用ステンシルを修正。正式見積は未取得。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H19",
+      "before": "積層と90 Ω差動条件の指定により再見積。前版の公開計算額は48.70 USDでした。",
+      "after": "T1 のビア・積層・USB 90 Ω ±10% 条件で再見積。旧公開計算の 48.70 USD は参考値。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H20",
+      "before": "100 × 100 mm、厚さ0.10 mm、枠なしステンレス。\n同一4組を配置。原板価格は再見積。",
+      "after": "100 × 100 × 0.10 mm、枠なしステンレス 1 枚。\n同一パターン 4 組。T1 の原板価格は再見積。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B28",
+      "before": "ステンシル4片の切断",
+      "after": "ステンシル 4 片の分離・仕上げ"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H28",
+      "before": "外接8.40 × 6.40 mm、2か所切欠き付き10頂点外形で4片を完全切断。\n形状・バリ処理・保護梱包を含めて見積。",
+      "after": "3 切欠き・14 頂点の輪郭で 4 片を完全分離。切断・端面処理・保護梱包を含め再見積。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H29",
+      "before": "新規部品価格・基板積層・実装費・ステンシル切断費が未確認のため、総額は未算定。",
+      "after": "価格・在庫・基板と実装の工程受入・ステンシル加工費が未確認のため、T1 の総額は未算定。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H35",
+      "before": "実装済み基板に合わせた切欠き外形を指定。公称余白は67〜68行。\n公差・位置合わせ・保持治具は未確認。",
+      "after": "実装済み基板に合わせた T1 切欠き輪郭を指定。公称余白は 67〜68 行。公差・位置合わせ・保持治具は未確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B39",
+      "before": "公開計算の条件と出典",
+      "after": "T1 の見積条件と旧参考値の出典"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H40",
+      "before": "22×32 mm、6層、1.6 mm、ENIG。USB差動90 Ωの積層・線幅・間隔は製造指示書参照。",
+      "after": "22×32 mm、6 層、1.6 mm、ENIG。JLC06161H-3313、USB 差動 90 Ω ±10%。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H41",
+      "before": "Epoxy Filled & Capped の加算は $0.00。基本 $32.00 + ENIG $16.70。",
+      "after": "全 via-in-pad は樹脂充填＋銅蓋。旧公開計算の加算 $0、基本 $32 + ENIG $16.70 は参考値。T1 は再見積。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H44",
+      "before": "既存部品は2026-11-29 UTCの参考値。追加/変更MPNの未確認価格は空欄で表示。",
+      "after": "既存の単価・在庫は 2026-11-29 UTC の参考値。未確認値は空欄のまま。T1 の BOM 変更なし。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H45",
+      "before": "変更後のGerber/BOM/CPLによるメーカー受入と正式見積を再確認します。",
+      "after": "T1 の Gerber・BOM・CPL と手用ステンシルによる工程受入・価格・在庫を再確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H47",
+      "before": "信号は外径 0.50 / 穴 0.20 mm、熱・電源は外径 0.60 / 穴 0.30 mm。全ビア外径は 0.50 mm 以上。",
+      "after": "銅外径/穴径：最小 0.40/0.20 mm、他 0.50/0.20・0.60/0.30 mm。追加費と工程受入は再見積。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H48",
+      "before": "Signal vias drill 0.20 mm, copper diameter 0.50 mm; all via diameters >= 0.50 mm; thermal/power drill 0.30 mm, diameter 0.60 mm; epoxy filled and copper capped.",
+      "after": "Via copper OD/drill (mm): minimum 0.40/0.20; also 0.50/0.20 and 0.60/0.30. All via-in-pad must be epoxy filled and copper capped. Requote the actual Gerber geometry."
+    },
+    {
+      "sheet": "見積",
+      "cell": "B49",
+      "before": "小径ビアの追加費なし条件",
+      "after": "小径ビアの工程・料金確認先"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B51",
+      "before": "ステンシルのカット見積条件",
+      "after": "T1 ステンシルの加工・納品条件"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H54",
+      "before": "外接寸法は8.40 × 6.40 mm。R201/R205とD303を避ける。\n実カットは2か所切欠き付き10頂点外形とし、全4片を同一外形で納品する。",
+      "after": "実装済み部品を避けた T1 輪郭で、原板 1 枚から 4 片を完全分離。端面処理・保護梱包をして全 4 片を納品。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H56",
+      "before": "既存設計の切欠き外形を別図面・別レイヤーで指定。\nペースト188開口は保持し、前版の単純な矩形では切断しない。",
+      "after": "T1 の 3 切欠き・14 頂点を別図面・別レイヤーで指定。188 開口を保持し、詳細寸法は最終カット図に従う。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H57",
+      "before": "切断公差、切りしろ補正、バリ処理、平坦性、保護梱包を見積に含め、対応条件と費用を回答してもらう。",
+      "after": "切断公差、切りしろ補正、端面のバリ処理、平坦性、保護梱包を含め、対応条件と費用を確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H58",
+      "before": "切欠き付き10頂点の極小片を製作できるか確認。外形の変更が必要なら寸法と追加費用の回答を求める。",
+      "after": "最終確定する T1 の切欠き輪郭で加工可否を確認。寸法変更が必要な場合は変更案と追加費を確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H59",
+      "before": "原板代と、形状込みの切断・バリ処理・保護梱包費を分けて提示。\n28行の未回答費用を0 USDとせず、回答後に単価を入力する。",
+      "after": "原板代と分離・仕上げ・保護梱包費を分けて提示。28 行の未回答を 0 USD とせず、回答後に入力。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B61",
+      "before": "カットの公開料金",
+      "after": "カット料金の旧参考値"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H61",
+      "before": "5 × 5 cmは1 USD/片、10 × 10 cmは2 USD/片、それより大きい片は3 USD/片。",
+      "after": "前版で確認した公開区分：5 × 5 cm は 1 USD/片、10 × 10 cm は 2 USD/片、より大きい片は 3 USD/片。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H62",
+      "before": "外接8.40 × 6.40 mmの切欠き外形に1 USD/片が適用されるかは未確認。参考計算だけに使用。",
+      "after": "T1 の切欠き輪郭に 1 USD/片が適用されるかは未確認。参考計算だけに使用。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H63",
+      "before": "4片に最低区分が適用されると仮定した参考額。形状加算などは未確定。28行と主合計へは加算しない。",
+      "after": "4 片に最低区分が適用されると仮定した参考額。形状加算などは未確定。28 行と主合計へは加算しない。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H64",
+      "before": "188開口は5,000以下のため穴数による加算なし。切断・形状などの料金は別途確認する。",
+      "after": "前版の公開料金では 188 開口は穴数加算の対象外。T1 の切断・形状・工程の料金は再確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H66",
+      "before": "2026-11-30。実装済み基板を避ける切欠き外形を見積へ反映。正式見積は未取得。",
+      "after": "T1：U2 マスク +0.05 mm、EP 窓 0.95×1.55 mm・R0.05、開口率 64.7484%。BOM 変更なし。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H67",
+      "before": "開口から切断外形までの金属縁は最小0.155 mm、西側0.180 mm。製作精度を含む保証値ではない。",
+      "after": "開口から T1 切断輪郭までの最小金属縁は 0.180 mm。公差・加工・手合わせ余裕を含まない幾何値。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H68",
+      "before": "D303の最大本体外形から0.100 mm、R201のパッドから0.100 mm。実装ずれなどを含む保証値ではない。",
+      "after": "全対象部品と T1 輪郭の最小距離：本体包絡線 0.095 mm、パッド 0.150 mm、仮定フィレット 0.050 mm（R205）。\nC202 のパッドは 0.225 mm、仮定フィレットは 0.125 mm。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H69",
+      "before": "実装公差、切断公差、位置合わせを含む適合保証は未確認。\n保持治具も未検証で、完成基板への適合は未確定。",
+      "after": "仮定フィレットはパッドを各辺 0.10 mm 拡大。距離は輪郭全体への最短距離で、公差・加工・手合わせ余裕を含まない。\n本体包絡線には保守的な代用外形を含む。保持治具と実装基板への適合は未確認。"
+    },
+    {
+      "sheet": "部品表",
+      "cell": "A2",
+      "before": "TMC6460 R2-01 RP1 S2 の実装部品",
+      "after": "TMC6460 R2-01 RP1 S2 T1 の実装部品"
+    },
+    {
+      "sheet": "部品表",
+      "cell": "A3",
+      "before": "75 点。RP監査に伴う部品変更を反映。TMC6460と端子台は手実装です。",
+      "after": "75 点。T1 は RP1 S2 から値・MPN の変更なし。TMC6460 と端子台は手実装。"
+    },
+    {
+      "sheet": "部品表",
+      "cell": "A5",
+      "before": "変更後の総額は再見積が必要です。新しい部品・積層・実装条件は回路図と基板に対応します。",
+      "after": "T1 の価格・在庫・工程受入は再見積待ち。配置・CPL・U2 マスク・手用ステンシルを修正。"
+    }
+  ],
+  "all_formulas_unchanged": true,
+  "all_numeric_inputs_and_price_blanks_unchanged": true,
+  "bom_data_rows_unchanged": true,
+  "retained_stencil_cut_formulas": {
+    "F6": "=IF(COUNT(F19:F20,F28)=3,SUM(F19:F20,F28),\"未算定\")",
+    "F28": "=IF(AND(ISNUMBER(C28),ISNUMBER(E28)),C28*E28,\"未算定\")",
+    "F29": "=IF(COUNT(F19:F28)=10,SUM(F19:F28),\"未算定\")",
+    "F63": "=C28*C62"
+  },
+  "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "removed_obsolete_text_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "output_sha256": "b2baab4a6d57f84a7c1cccafd251f0c9afd1355a25345fd94ce848f281309047",
+  "source_unchanged": true,
+  "native_export_review": "native_export_review.json",
+  "visual_review_complete": true,
+  "visual_review_ranges": [
+    "見積!A1:H29",
+    "見積!A31:H49",
+    "見積!A51:H69",
+    "部品表!A1:K8"
+  ]
+}

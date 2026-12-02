@@ -1,0 +1,1020 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid 7d943be1-2fea-5604-8444-f4239a15d4c9) (paper "A3") (title_block (title "Power input and 3.3 V buck") (date "2026-11-30") (rev "R2-01 RP1 S2") (comment 1 "REVIEW: no fabrication release; see ERC and PCB review reports")) (lib_symbols (symbol "R2_Schematic:J2_CONNECTOR" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "U" (at 0 5 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "J2_CONNECTOR" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "J2_CONNECTOR_1_1" (rectangle (start -15.24 15.24) (end 15.24 -15.24) (stroke (width 0.254) (type default)) (fill (type background)))(pin passive line (at 20.32 7.62 180) (length 5.08) (name "12V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at 20.32 -7.62 180) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))(symbol "R2_Schematic:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "R2_Schematic:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "R2_Schematic:U3_DEVICE" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "U" (at 0 5 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "U3_DEVICE" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "U3_DEVICE_1_1" (rectangle (start -27.94 30.48) (end 27.94 -30.48) (stroke (width 0.254) (type default)) (fill (type background)))(pin power_in line (at -33.02 17.78 0) (length 5.08) (name "VIN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin input line (at -33.02 2.54 0) (length 5.08) (name "EN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 -35.56 90) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin passive line (at 33.02 17.78 180) (length 5.08) (name "BST" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin power_out line (at 33.02 -2.54 180) (length 5.08) (name "SW" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin input line (at 33.02 -22.86 180) (length 5.08) (name "FB" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))(symbol "R2_Schematic:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "R2_Schematic:L"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at -1.27 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L"
+			(at 1.905 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "L_0_1"
+			(arc
+				(start 0 2.54)
+				(mid 0.6323 1.905)
+				(end 0 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 1.27)
+				(mid 0.6323 0.635)
+				(end 0 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 0.6323 -0.635)
+				(end 0 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -1.27)
+				(mid 0.6323 -1.905)
+				(end 0 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "R2_Schematic:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "R2_Schematic:Q301_DEVICE" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "U" (at 0 5 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "Q301_DEVICE" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "Q301_DEVICE_1_1" (rectangle (start -20.32 20.32) (end 20.32 -20.32) (stroke (width 0.254) (type default)) (fill (type background)))(pin passive line (at -25.4 0 0) (length 5.08) (name "S" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin input line (at 0 -25.4 90) (length 5.08) (name "G" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin passive line (at 25.4 15.24 180) (length 5.08) (name "D" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at 25.4 5.08 180) (length 5.08) (name "D" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at 25.4 -5.08 180) (length 5.08) (name "D" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin passive line (at 25.4 -15.24 180) (length 5.08) (name "D" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))))(symbol "R2_Schematic:U7_DEVICE" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "U" (at 0 5 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "U7_DEVICE" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "U7_DEVICE_1_1" (rectangle (start -20.32 22.86) (end 20.32 -22.86) (stroke (width 0.254) (type default)) (fill (type background)))(pin power_in line (at -25.4 15.24 0) (length 5.08) (name "ANODE" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin input line (at -25.4 0 0) (length 5.08) (name "EN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin passive line (at -25.4 -15.24 0) (length 5.08) (name "VCAP" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at 25.4 15.24 180) (length 5.08) (name "CATHODE" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin output line (at 0 27.94 270) (length 5.08) (name "GATE" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 -27.94 90) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))(symbol "R2_Schematic:D_TVS"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode TVS thyrector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_TVS_0_1"
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_TVS_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "R2_Schematic:PWR_FLAG" (power) (pin_numbers (hide yes))
+      (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom no) (on_board no)
+      (property "Reference" "#FLG" (at 0 2.54 0) (effects (font (size 1 1)) (hide yes)))
+      (property "Value" "PWR_FLAG" (at 0 5.08 0) (effects (font (size 1 1))))
+      (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.27 2.54) (xy 0 3.81) (xy 1.27 2.54) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none))))
+      (symbol "PWR_FLAG_1_1" (pin power_out line (at 0 0 90) (length 0)
+      (name "pwr" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))))))
+(text "Power input and 3.3 V buck" (at 15 16 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid 9f246445-4338-59f3-beec-a5fa21f6dedb))
+(text "TMC6460 R2-01 RP1 S2 | circuit review | 22 x 32 mm | top assembly; U2 / J2 / J3 hand fitted" (at 15 22 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid 0fdddc62-78bb-578e-b223-12013625d5c5))
+(symbol (lib_id "R2_Schematic:J2_CONNECTOR") (at 50.8 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid f432ef87-8b43-5d24-82a5-16031e1022df)(property "Reference" "J2" (at 50.8 30.16 0) (effects (font (size 1.5 1.5))))(property "Value" "12V POWER" (at 50.8 33.16 0) (effects (font (size 1.27 1.27))))(property "Footprint" "RP1_Assembly:J2_Phoenix_1751248" (at 50.8 50.8 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 50.8 50.8 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "1751248" (at 50.8 50.8 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "" (at 50.8 50.8 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "HAND" (at 50.8 50.8 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "" (at 50.8 50.8 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 236e7822-7371-50ce-ae89-5d496d144f05))(pin "2" (uuid 085de10d-992a-5e57-9ead-6c773dccea03))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "J2") (unit 1)))))
+(symbol (lib_id "R2_Schematic:D_Schottky") (at 111.76 43.18 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid cdb3bd21-588f-5ccd-9469-568586752585)(property "Reference" "D303" (at 111.76 35.78 0) (effects (font (size 1.5 1.5))))(property "Value" "Schottky1A40V" (at 111.76 38.78 0) (effects (font (size 1.27 1.27))))(property "Footprint" "RP1_Assembly:D303_D_SOD-323F" (at 111.76 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 111.76 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "PMEG4010CEJ,115" (at 111.76 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C50704" (at 111.76 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 111.76 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 12V->3V3/0.5A logic budget gives input<=0.22A. VF<=0.49V@0.5A25C,RthetaJA<=350K/W standardpad; thermal budget/qualification required. USB must not energize VM." (at 111.76 43.18 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid de4b7d6b-273e-57a4-a46a-e28d046c93b8))(pin "2" (uuid e0310791-1f61-5369-bece-a0c1a3b81beb))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "D303") (unit 1)))))
+(symbol (lib_id "R2_Schematic:D_Zener") (at 83.82 76.2 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 7942c73c-eb23-5e52-82ee-08c6c4b5d1e6)(property "Reference" "D301" (at 111.76 73.66 270) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "15V200WTVS" (at 111.76 76.66 270) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:D301_D301__Littelfuse_SMF_SOD123FL_RevJC" (at 83.82 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 83.82 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "SMF15A" (at 83.82 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C151294" (at 83.82 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 83.82 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "12Vnominalboardonly.15Vstandoff,24.4Vclamp@8.2A10/1000us,200Wnot600W.Externalregenhandlingrequired;do notclaimSMBJ-equivalentpulseenergy." (at 83.82 76.2 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid cbfa0e6d-8653-5dc5-9849-a222adf6f3a8))(pin "2" (uuid b211d619-717f-5f25-9833-6845bc4ecbff))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "D301") (unit 1)))))
+(symbol (lib_id "R2_Schematic:U3_DEVICE") (at 213.36 91.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid c1492ebc-bf40-545a-ae48-31fda3361ec8)(property "Reference" "U3" (at 213.36 55.56 0) (effects (font (size 1.5 1.5))))(property "Value" "AP63200WU-7" (at 213.36 58.56 0) (effects (font (size 1.27 1.27))))(property "Footprint" "RP1_Assembly:U3_U3__TSOT-23-6" (at 213.36 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 213.36 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "AP63200WU-7" (at 213.36 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C2071868" (at 213.36 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 213.36 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "Adjustable0.8V reference,500kHz; EN directly VIN permitted. Nominal3.329V with196k/62k as datasheet3.3V table." (at 213.36 91.44 0) (effects (font (size 1 1)) (hide yes)))(pin "3" (uuid c5f8bd83-1154-5a10-9b07-f5cc20064c72))(pin "2" (uuid 840a6d44-d2ba-5376-858e-aa40154ea170))(pin "4" (uuid b252857d-7e6a-5ff2-abed-f64adeaa7593))(pin "6" (uuid a977daa8-b4dc-597d-81fe-f3292385a09f))(pin "5" (uuid 054fd3c6-46e1-5845-b1d9-e28650268093))(pin "1" (uuid b249f440-307e-5e43-9bfa-666e5dc16e38))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "U3") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 142.24 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 337c5708-16d0-5287-8818-16ebe8db9fe4)(property "Reference" "C301" (at 119.38 60.96 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "10uF/50V/X7R" (at 119.38 63.96 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C301_C301__C_1206_3216Metric" (at 142.24 60.96 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 142.24 60.96 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CL31B106KBHNNNE" (at 142.24 60.96 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C89632" (at 142.24 60.96 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 142.24 60.96 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "Buck input10uF atBUCK_VIN afterORdiodes. Keepclosepin3/4;checkeffectivecapacitance at12V. DirectUSB-visibleinputcap inrushrequiresmeasurement." (at 142.24 60.96 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 7526e4c1-ca36-53ca-aa12-158e82fe3249))(pin "2" (uuid 8e5630b1-fc86-5fcb-925a-906df3c0a842))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C301") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 276.86 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 35d70edb-6595-563b-89e5-99922927833d)(property "Reference" "C304" (at 281.16 74.7 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "100nF/16V/X7R" (at 281.16 77.7 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C304_C_0402_1005Metric" (at 276.86 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 276.86 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CL05B104KO5NNNC" (at 276.86 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C1525" (at 276.86 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 276.86 76.2 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "100nFbootcap directlyBST-SW; nevertoGND." (at 276.86 76.2 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 53f192b5-9d43-5bdb-b220-8909b1027c4f))(pin "2" (uuid 5739da23-dc06-528f-8ebc-44f96ac08b06))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C304") (unit 1)))))
+(symbol (lib_id "R2_Schematic:L") (at 302.26 93.98 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 9dfcde34-84f8-57e4-9416-a8f07fa8d130)(property "Reference" "L301" (at 302.26 86.58 90) (effects (font (size 1.5 1.5))))(property "Value" "6.8uH" (at 302.26 89.58 90) (effects (font (size 1.27 1.27))))(property "Footprint" "RP1_Assembly:L301_Sunltech_SLW4020P_4x4mm" (at 302.26 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 302.26 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "SLW4020P6R8MST" (at 302.26 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C207887" (at 302.26 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 302.26 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "6.8uH +/-20%,Isat3.0Atyp,Irms1.8Atyp,DCR180mOhmmax;logicrailplanned<=0.5A normal,not2Aboardrating. Manufacturer figureland verified." (at 302.26 93.98 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 6a67485f-fce0-5dfa-8549-900de2e6160f))(pin "2" (uuid 5538f715-8180-5c30-b2d7-574392ce4032))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "L301") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 337.82 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 89997cf5-7af0-5369-89dd-2ddd6c1eeac6)(property "Reference" "C302" (at 342.12 122.96 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "22uF/16V/X5R" (at 342.12 125.96 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C302_C_0805_2012Metric" (at 337.82 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 337.82 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CL21A226MOQNNNE" (at 337.82 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C98190" (at 337.82 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 337.82 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "22uF/16V buckoutputon3V3. BothC302/C303 fitted." (at 337.82 124.46 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 53c61ccb-df4a-5a8d-8a88-f70f32e6a3e8))(pin "2" (uuid 626b9e24-0291-557d-84ed-aca4e635b811))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C302") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 383.54 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid dc43a782-5916-5547-8bd7-de80ee024973)(property "Reference" "C303" (at 387.84 122.96 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "22uF/16V/X5R" (at 387.84 125.96 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C303_C303__C_0805_2012Metric" (at 383.54 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 383.54 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CL21A226MOQNNNE" (at 383.54 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C98190" (at 383.54 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 383.54 124.46 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "22uF/16V buckoutputon3V3. BothC302/C303 fitted." (at 383.54 124.46 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 6dcee099-fbdd-5163-ab45-58e9530892cb))(pin "2" (uuid 8db9b469-3674-5fac-8d8f-e6a5403f4e76))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C303") (unit 1)))))
+(symbol (lib_id "R2_Schematic:R") (at 302.26 144.78 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid be97afe4-4f05-5dda-9761-84c1b896c455)(property "Reference" "R301" (at 306.56 143.28 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "196k/1%" (at 306.56 146.28 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:R301_R301__R_0402_1005Metric" (at 302.26 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 302.26 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "0402WGF1963TCE" (at 302.26 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C26996" (at 302.26 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 302.26 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "Upperfeedback resistor;matchofficialTable1; R301/R302/C307 allnearFB,awayfromSW." (at 302.26 144.78 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 6b459e33-c289-5d62-9763-7629f0e8f323))(pin "2" (uuid 6178f636-8d08-58a7-8dbf-b92cbaff12d7))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "R301") (unit 1)))))
+(symbol (lib_id "R2_Schematic:R") (at 302.26 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid ad7b79e1-15f3-5b4a-85b8-21fe43c1e1a6)(property "Reference" "R302" (at 306.56 181.38 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "62k/1%" (at 306.56 184.38 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:R302_R302__R_0402_1005Metric" (at 302.26 182.88 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 302.26 182.88 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "0402WGF6202TCE" (at 302.26 182.88 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C37825" (at 302.26 182.88 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 302.26 182.88 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "Lowerfeedbackresistor;quietgroundreturnnearU3." (at 302.26 182.88 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid a581013e-ec1c-5048-ad8d-5cd92e0a2a14))(pin "2" (uuid ad80b80e-5fde-5627-9eb2-e22670465437))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "R302") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 350.52 144.78 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 3c44564c-8fbf-5b96-9db1-a096c2ec4c70)(property "Reference" "C307" (at 354.82 143.28 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "100pF/50V/C0G" (at 354.82 146.28 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C307_C307__C_0402_1005Metric" (at 350.52 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 350.52 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "0402CG101J500NT" (at 350.52 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C1546" (at 350.52 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 350.52 144.78 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "FeedforwardparallelR301. Datasheetoptional10..220pF;Table1for3.3Vshows100pF,fittedbaseline." (at 350.52 144.78 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid a75f1a2a-68b2-585f-89cc-660b2abfe2fc))(pin "2" (uuid 5ab6f57a-491c-52fd-ba57-8dab2d1b68dc))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C307") (unit 1)))))
+(symbol (lib_id "R2_Schematic:Q301_DEVICE") (at 116.84 129.54 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 817dfc90-879e-55f1-93c7-97e2dc3d75d4)(property "Reference" "Q301" (at 116.84 99.06 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "60V N-MOS ideal diode" (at 116.84 102.06 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:Q301_Q301_DMT6012LFDF_UDFN2020_Type_F" (at 116.84 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 116.84 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "DMT6012LFDF-7" (at 116.84 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C6225451" (at 116.84 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 116.84 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "U-DFN2020-6 Type F,2x2mm. Pins1/2/5/6 and large central exposed pad=DRAIN=BUCK_VIN; pin3=GATE; pin4 and small source exposed pad=SOURCE=USB_VBUS. Manufacturer leaves exposed pads unnumbered; use repeated pad1 for large D and repeated pad4 for small S. NEVER ground exposed pads. 60V VDS,+/-20V VGS,Ron21mOhm max@4.5V/25C. Replaces earlier SOT23 DMN6075S selection for layout fit. Integrated board remaps standardfootprint exposed pad7(D) to1 and pad8(S) to4. Physical exposed drain pad7 is numbered1 and source pad8 is numbered4 in RP1 footprint; repeated pin numbers carry correct same nets." (at 116.84 129.54 0) (effects (font (size 1 1)) (hide yes)))(pin "4" (uuid 7b0c0877-c0ab-5ec5-aa2e-048c611a784f))(pin "3" (uuid 2bb8e04f-0b2a-56d5-becf-202c1b27310f))(pin "1" (uuid dc91a10e-bef0-524a-af1b-b9e2d955f586))(pin "2" (uuid 4f2d59c6-2b44-5237-8f40-800f5b41ec92))(pin "5" (uuid 7f20f200-6e43-5980-9f87-a141ea0d7e37))(pin "6" (uuid ec92d42a-032c-5f38-8a75-c28f8c302021))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "Q301") (unit 1)))))
+(symbol (lib_id "R2_Schematic:U7_DEVICE") (at 111.76 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid f3c0dfda-5de7-5ab0-bcd6-c4f3532179fd)(property "Reference" "U7" (at 142.24 218.44 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "LM74700QDBVRQ1" (at 142.24 221.44 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:U7_U7_LM74700_DBV0006A_TI" (at 111.76 193.04 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 111.76 193.04 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "LM74700QDBVRQ1" (at 111.76 193.04 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C2941042" (at 111.76 193.04 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 111.76 193.04 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60 V recommended CATHODE range covers existing VM TVS 24.4 V scenario." (at 111.76 193.04 0) (effects (font (size 1 1)) (hide yes)))(pin "6" (uuid a319b16a-d61b-5569-adc4-e4d7e9f1b618))(pin "3" (uuid fc542737-3133-53ff-b438-723d68ffd4d1))(pin "1" (uuid 3e338b02-cccc-543b-853e-47605066ab5d))(pin "4" (uuid c6433d5e-2c94-5d81-9690-dc0a86401d2f))(pin "5" (uuid 5d3bd7b1-f6d4-5d38-bab2-73e7303b2252))(pin "2" (uuid 5f61210c-af26-5fd3-8459-3b9c800bcc7e))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "U7") (unit 1)))))
+(symbol (lib_id "R2_Schematic:D_TVS") (at 25.4 157.48 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 4d82af2a-b6df-53ae-8301-d6f908e1422d)(property "Reference" "D304" (at 40.64 157.48 270) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "VBUS ESD TVS 5.5V" (at 40.64 160.48 270) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Footprint" "RP1_Assembly:D304_Texas_DPY0002A_0.6x1mm_P0.65mm" (at 25.4 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 25.4 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "TPD1E10B06DPYR" (at 25.4 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C48260" (at 25.4 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 25.4 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "TI original C48260, not same-named clone. Bidirectional symmetric; either pin may face VBUS. DPY X1SON 1.0x0.6 mm manufacturer footprint. Place immediately next to USB VBUS pins, short/wide GND return. 5.5 V VRWM; max clamp 10 V@1 A and14 V@5 A 8/20 us." (at 25.4 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Display_Value" "5.5 V TVS" (at 40.64 160.48 270) (effects (font (size 1.27 1.27)) (justify left)))(pin "1" (uuid c34804eb-fbfe-5686-8b92-f7abdf9116a5))(pin "2" (uuid 0881b080-00b0-5892-8aae-357430dd94ab))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "D304") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 60.96 157.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid b4c28922-0104-500d-ac99-b3c8b832146e)(property "Reference" "C308" (at 65.26 155.98 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "100nF/50V/X7R" (at 65.26 158.98 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C308_C_0402_1005Metric" (at 60.96 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 60.96 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CL05B104KB5NNNC" (at 60.96 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C960916" (at 60.96 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 60.96 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "Local ANODE input bypass. LM74700 minimum effective CIN 22 nF. Place close to U7/Q301 USB source." (at 60.96 157.48 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid f1516968-b923-511e-a284-f18e603883b9))(pin "2" (uuid 9337ef64-7a47-5f98-bb82-87b5ed72dab6))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C308") (unit 1)))))
+(symbol (lib_id "R2_Schematic:C") (at 25.4 220.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 984dd0f9-2ff5-5486-9c46-0aeb2c50dca5)(property "Reference" "C309" (at 29.7 219.48 0) (effects (font (size 1.5 1.5)) (justify left)))(property "Value" "220nF/50V/X7R" (at 29.7 222.48 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "RP1_Assembly:C309_C_0603_1608Metric" (at 25.4 220.98 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 25.4 220.98 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CL10B224KB8NNNC" (at 25.4 220.98 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "C64705" (at 25.4 220.98 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "JLCPCB" (at 25.4 220.98 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; nominated 220 nF X7R 50 V. Keep adjacent U7 and away from Q301 hot copper." (at 25.4 220.98 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 57446d6a-1006-5db6-8287-29f8a78480e6))(pin "2" (uuid 1e623c28-e24e-5c85-9dfd-866d2e31d7f9))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "C309") (unit 1)))))
+(symbol (lib_id "R2_Schematic:PWR_FLAG") (at 83.82 43.18 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid dbef8d3d-c64c-59b9-a903-fe9daeaf4eaa)(property "Reference" "#FLG1" (at 88.12 41.68 0) (effects (font (size 1.5 1.5)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 88.12 44.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Footprint" "" (at 83.82 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 83.82 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "" (at 83.82 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "" (at 83.82 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "SCHEMATIC_ONLY" (at 83.82 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "" (at 83.82 43.18 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 23bd2598-64b8-59c3-861d-f82f146f91c6))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "#FLG1") (unit 1)))))
+(symbol (lib_id "R2_Schematic:PWR_FLAG") (at 167.64 43.18 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid 7664ec69-74ad-594d-84d8-5995d660cca2)(property "Reference" "#FLG4" (at 171.94 41.68 0) (effects (font (size 1.5 1.5)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 171.94 44.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Footprint" "" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "SCHEMATIC_ONLY" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid a03e279c-86fe-544d-b843-58bdeadd005a))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "#FLG4") (unit 1)))))
+(symbol (lib_id "R2_Schematic:PWR_FLAG") (at 25.4 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid 86f98369-b06e-5ee8-a5f0-c6eef2aa1d8e)(property "Reference" "#FLG3" (at 29.7 128.04 0) (effects (font (size 1.5 1.5)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 29.7 131.04 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Footprint" "" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "SCHEMATIC_ONLY" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid ecc45668-e308-55a2-a8dd-352cfe185c66))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "#FLG3") (unit 1)))))
+(label "USB_IDEAL_GATE" (at 111.76 160.02 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid df15f251-483c-5eaa-a871-3a204c30cae2))
+(symbol (lib_id "R2_Schematic:PWR_FLAG") (at 213.36 203.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid 074631c1-9d6d-553b-a201-2b225acc288e)(property "Reference" "#FLG2" (at 217.66 201.7 0) (effects (font (size 1.5 1.5)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 217.66 204.7 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Footprint" "" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "SCHEMATIC_ONLY" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 21875184-8e36-5bab-b047-3619b416e7c0))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "#FLG2") (unit 1)))))
+(symbol (lib_id "R2_Schematic:PWR_FLAG") (at 383.54 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid 7e00882a-9fa9-51cb-86a7-196e10de8105)(property "Reference" "#FLG5" (at 387.84 92.48 0) (effects (font (size 1.5 1.5)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 387.84 95.48 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Footprint" "" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "JLCPCB" "" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "Assembly" "SCHEMATIC_ONLY" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes)))(property "Notes" "" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid 840898cd-63a5-5c48-b566-f573282a461e))(instances (project "TMC6460_R2_01" (path "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59" (reference "#FLG5") (unit 1)))))
+(text "J2: nominal 12 V. D303 isolates VM from USB. U7 / Q301 replace the former USB Schottky diode." (at 25.4 246.38 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid c84544e8-3f28-5a38-a281-d29e0444c7ff))
+(text "C309 connects VCAP to ANODE; minimum effective 100 nF. Q301 exposed lands are D / S, never GND." (at 25.4 256.54 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid 7f2d9f3a-3b02-5eef-9675-31c530c2e4e2))
+(text "R301 / R302 = 196 kohm / 62 kohm; nominal 3.329 V. USB-only logic budget: 0.45 A at +3V3." (at 25.4 266.7 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid 6f5a5ba8-8355-5760-97be-27fcfcf65b1b))
+(text "D304 protects VBUS at J1. D301 is not a brake load. VM has no reverse-polarity protection." (at 25.4 276.86 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid 41faf004-cf79-5f1b-95fc-ff2a745e96f2))
+(global_label "VM" (shape bidirectional) (at 83.82 35.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3324c627-89c8-5148-a602-2e8e7b0927f6) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 83.82 35.56 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "GND" (shape bidirectional) (at 71.12 99.06 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 8cdf6df6-7ade-5566-b0b8-920f67b10932) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 71.12 99.06 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "GND" (shape bidirectional) (at 142.24 88.9 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid de3a7068-cfa9-52b9-af80-5d1fd5581a15) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 142.24 88.9 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "BUCK_VIN" (shape bidirectional) (at 167.64 43.18 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 28604935-d35e-5073-954b-81fecff5840a) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 167.64 43.18 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "USB_VBUS" (shape bidirectional) (at 25.4 129.54 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 49e3ce66-085a-5b4f-b9d1-a36048db385a) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 25.4 129.54 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "GND" (shape bidirectional) (at 25.4 175.26 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 1994fb21-3fb3-513a-a88d-b5d490523c6a) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 25.4 175.26 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "GND" (shape bidirectional) (at 60.96 175.26 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid b5083a8e-1931-5e26-9df8-905ad7b52f3e) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 175.26 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "GND" (shape bidirectional) (at 111.76 233.68 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid b0a97d53-88cc-538a-afb2-32a1565863ad) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 233.68 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "GND" (shape bidirectional) (at 213.36 203.2 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid b87c4ac1-7aff-5d06-b2ee-5fbc7538ef04) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 213.36 203.2 0) (effects (font (size 1 1)) (hide yes))))
+(global_label "+3V3" (shape bidirectional) (at 383.54 93.98 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 5125a91d-f27a-53e9-85d3-ab849b26a1e3) (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 383.54 93.98 0) (effects (font (size 1 1)) (hide yes))))
+(label "BUCK_BST" (at 248.92 73.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 35913ba6-e1ce-5b7f-97c6-c4dc84a37c2a))
+(label "BUCK_FB" (at 304.8 162.56 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid d6efc39b-c0df-539e-aa79-3d441adacb53))
+(label "BUCK_SW" (at 248.92 93.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 05665991-af70-5471-a7d1-db75cfb0160a))
+(label "USB_IDEAL_VCAP" (at 27.94 208.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 285b5f12-01e9-5a05-bf4d-cfeb80b861db))
+(junction (at 157.48 43.18) (diameter 0.9) (color 0 0 0 0) (uuid f7584677-92ab-55b6-bb41-d964189e6aa1))
+(junction (at 60.96 129.54) (diameter 0.9) (color 0 0 0 0) (uuid 7d4434a9-e6f8-530b-9433-7a8b4c0e158f))
+(junction (at 147.32 124.46) (diameter 0.9) (color 0 0 0 0) (uuid 55b43e8e-c705-56e4-b11c-9dfd69cd75ee))
+(junction (at 302.26 203.2) (diameter 0.9) (color 0 0 0 0) (uuid d388e4c1-ae8b-5422-88c1-801cfa7ecf1f))
+(junction (at 147.32 129.54) (diameter 0.9) (color 0 0 0 0) (uuid 81c6d83c-8599-5922-9bbc-41dbe08ff2a9))
+(junction (at 45.72 193.04) (diameter 0.9) (color 0 0 0 0) (uuid 78306d7c-59bd-55d7-953f-be5334e18111))
+(junction (at 302.26 162.56) (diameter 0.9) (color 0 0 0 0) (uuid fe6ec0cc-ebd3-5d4c-ba29-7f7628dad667))
+(junction (at 45.72 129.54) (diameter 0.9) (color 0 0 0 0) (uuid fc1f2ac5-f0ac-508d-8a66-118d8235c367))
+(junction (at 147.32 134.62) (diameter 0.9) (color 0 0 0 0) (uuid df11fe27-afe2-5ea9-9d48-f71806f863c0))
+(junction (at 276.86 93.98) (diameter 0.9) (color 0 0 0 0) (uuid 50744a27-3179-598a-bb9a-26a6a89a30af))
+(junction (at 83.82 43.18) (diameter 0.9) (color 0 0 0 0) (uuid 51446791-8a3b-58ec-a63f-58f4ff35847f))
+(junction (at 337.82 93.98) (diameter 0.9) (color 0 0 0 0) (uuid 09cdf7eb-586b-595b-bf85-665a1d73f710))
+(junction (at 317.5 129.54) (diameter 0.9) (color 0 0 0 0) (uuid 13912277-c021-58e7-b199-281274473dd8))
+(junction (at 167.64 73.66) (diameter 0.9) (color 0 0 0 0) (uuid 41002a42-4271-5e43-b9de-b5848a648ac6))
+(junction (at 317.5 93.98) (diameter 0.9) (color 0 0 0 0) (uuid 7f578170-d00a-5469-accf-97367e98c56d))
+(junction (at 337.82 203.2) (diameter 0.9) (color 0 0 0 0) (uuid 25ecae03-b0f0-54df-801a-cfe86cab82b5))
+(junction (at 45.72 177.8) (diameter 0.9) (color 0 0 0 0) (uuid 8b16ef09-21d2-594c-b84b-4d3803cab202))
+(junction (at 142.24 43.18) (diameter 0.9) (color 0 0 0 0) (uuid 763b8854-96a3-577f-acb1-122d0dca040d))
+(junction (at 157.48 129.54) (diameter 0.9) (color 0 0 0 0) (uuid 97385d35-06e0-5c21-804d-0e175f46e0fa))
+(wire (pts (xy 302.26 129.54) (xy 302.26 140.97)) (stroke (width 0.254) (type default)) (uuid 0c79dff4-6d92-5484-bb4a-17da806d053f))
+(wire (pts (xy 302.26 129.54) (xy 317.5 129.54)) (stroke (width 0.254) (type default)) (uuid 1374e595-f679-5ec8-be5a-040a0e1828bf))
+(wire (pts (xy 306.07 93.98) (xy 317.5 93.98)) (stroke (width 0.254) (type default)) (uuid 6f7d3758-98e7-5f45-bcd4-689c22babc59))
+(wire (pts (xy 317.5 93.98) (xy 317.5 129.54)) (stroke (width 0.254) (type default)) (uuid 10d5172b-2cd4-59d9-be51-c5f09603a5f0))
+(wire (pts (xy 317.5 93.98) (xy 337.82 93.98)) (stroke (width 0.254) (type default)) (uuid 10c276f0-5da4-5f6b-8dd3-8b73cfd5c4a4))
+(wire (pts (xy 317.5 129.54) (xy 350.52 129.54)) (stroke (width 0.254) (type default)) (uuid f5e34696-cd3e-58cc-8c9a-687aa0c655c7))
+(wire (pts (xy 337.82 93.98) (xy 337.82 120.65)) (stroke (width 0.254) (type default)) (uuid 71e5007f-2502-52c6-a2b2-a10e3c513531))
+(wire (pts (xy 337.82 93.98) (xy 383.54 93.98)) (stroke (width 0.254) (type default)) (uuid d79ef013-6e6b-5d69-b472-f0bcb3d4b6e1))
+(wire (pts (xy 350.52 129.54) (xy 350.52 140.97)) (stroke (width 0.254) (type default)) (uuid d6b2d7ca-7f5f-5084-8464-68652470e376))
+(wire (pts (xy 383.54 93.98) (xy 383.54 120.65)) (stroke (width 0.254) (type default)) (uuid 1c9ad1dc-5353-5e5d-827d-5dddf4881aa7))
+(wire (pts (xy 246.38 73.66) (xy 248.92 73.66)) (stroke (width 0.254) (type default)) (uuid a07d92d6-3cba-5428-ab26-42a7b44704c8))
+(wire (pts (xy 248.92 73.66) (xy 276.86 73.66)) (stroke (width 0.254) (type default)) (uuid 43453da6-cdc3-5b4a-9e79-d46d5d8ce63d))
+(wire (pts (xy 276.86 72.39) (xy 276.86 73.66)) (stroke (width 0.254) (type default)) (uuid 66a26cb8-e9c4-514c-96e3-2a6c619240ef))
+(wire (pts (xy 246.38 114.3) (xy 264.16 114.3)) (stroke (width 0.254) (type default)) (uuid a472bc9b-a362-543f-a416-3241f7d4b311))
+(wire (pts (xy 264.16 114.3) (xy 264.16 162.56)) (stroke (width 0.254) (type default)) (uuid 3ebcedeb-c968-5a4a-ae1b-d1a0b56d9e78))
+(wire (pts (xy 264.16 162.56) (xy 302.26 162.56)) (stroke (width 0.254) (type default)) (uuid e1e9177b-564c-5f27-ae14-cc053898f178))
+(wire (pts (xy 302.26 148.59) (xy 302.26 162.56)) (stroke (width 0.254) (type default)) (uuid 438d39a1-8233-54e1-a5cd-cd6e6a7165d6))
+(wire (pts (xy 302.26 162.56) (xy 302.26 179.07)) (stroke (width 0.254) (type default)) (uuid 7c3c8690-1093-5ecb-a2da-45c39d19ea4c))
+(wire (pts (xy 302.26 162.56) (xy 304.8 162.56)) (stroke (width 0.254) (type default)) (uuid 41fed40b-e331-5973-9066-07be802969cb))
+(wire (pts (xy 304.8 162.56) (xy 350.52 162.56)) (stroke (width 0.254) (type default)) (uuid b2f1396d-b4d2-5157-add3-b17761851b72))
+(wire (pts (xy 350.52 148.59) (xy 350.52 162.56)) (stroke (width 0.254) (type default)) (uuid 582db7ec-9991-5380-92be-4d7c9d0c711e))
+(wire (pts (xy 246.38 93.98) (xy 248.92 93.98)) (stroke (width 0.254) (type default)) (uuid 9995fd19-86ff-59fb-862c-fdb09bd73173))
+(wire (pts (xy 248.92 93.98) (xy 276.86 93.98)) (stroke (width 0.254) (type default)) (uuid d778f76d-bc91-56b0-b171-86c065f12f7d))
+(wire (pts (xy 276.86 80.01) (xy 276.86 93.98)) (stroke (width 0.254) (type default)) (uuid 6a873026-acf9-587c-a739-479ea3232e15))
+(wire (pts (xy 276.86 93.98) (xy 298.45 93.98)) (stroke (width 0.254) (type default)) (uuid 2f97c5db-869f-57a4-8fd9-9550cc273273))
+(wire (pts (xy 115.57 43.18) (xy 142.24 43.18)) (stroke (width 0.254) (type default)) (uuid 2b4dbd29-c463-50fd-b339-739d60a3026d))
+(wire (pts (xy 137.16 177.8) (xy 157.48 177.8)) (stroke (width 0.254) (type default)) (uuid ba95d916-984f-587c-ae0e-905ff674cac8))
+(wire (pts (xy 142.24 43.18) (xy 142.24 57.15)) (stroke (width 0.254) (type default)) (uuid e27bd4ef-d400-5181-ae2b-538bf39610b8))
+(wire (pts (xy 142.24 43.18) (xy 157.48 43.18)) (stroke (width 0.254) (type default)) (uuid e163eab0-7e4b-531f-a590-4cf12a25293a))
+(wire (pts (xy 142.24 114.3) (xy 147.32 114.3)) (stroke (width 0.254) (type default)) (uuid 6b3f81a4-bd46-5754-8d90-629d64cb85ef))
+(wire (pts (xy 142.24 124.46) (xy 147.32 124.46)) (stroke (width 0.254) (type default)) (uuid 506b6b36-e37d-52af-ad09-7ed956b1f633))
+(wire (pts (xy 142.24 134.62) (xy 147.32 134.62)) (stroke (width 0.254) (type default)) (uuid 74865cc8-fe9e-59ea-85cc-59f650217ca1))
+(wire (pts (xy 142.24 144.78) (xy 147.32 144.78)) (stroke (width 0.254) (type default)) (uuid 0483b7c2-2b1a-5ac2-a34c-65c4eae5d5aa))
+(wire (pts (xy 147.32 114.3) (xy 147.32 124.46)) (stroke (width 0.254) (type default)) (uuid b6315b1f-b1e2-5e7c-8539-f1970c305b12))
+(wire (pts (xy 147.32 124.46) (xy 147.32 129.54)) (stroke (width 0.254) (type default)) (uuid 7dff527c-df32-5b5f-a4ba-0d8be6767cdd))
+(wire (pts (xy 147.32 129.54) (xy 147.32 134.62)) (stroke (width 0.254) (type default)) (uuid ffccc41e-2120-5fc6-ae81-1bf1f7bfe546))
+(wire (pts (xy 147.32 129.54) (xy 157.48 129.54)) (stroke (width 0.254) (type default)) (uuid 8662d3eb-99c1-50a8-8519-d25d2eb26e53))
+(wire (pts (xy 147.32 134.62) (xy 147.32 144.78)) (stroke (width 0.254) (type default)) (uuid db934a96-a372-54d0-a8c9-b5f7bb2f9ccf))
+(wire (pts (xy 157.48 43.18) (xy 157.48 129.54)) (stroke (width 0.254) (type default)) (uuid 07d14110-ef3e-5caf-af43-8fa93bbcd5eb))
+(wire (pts (xy 157.48 43.18) (xy 167.64 43.18)) (stroke (width 0.254) (type default)) (uuid 1265fb42-b410-52cb-b053-f1dc0058192f))
+(wire (pts (xy 157.48 129.54) (xy 157.48 177.8)) (stroke (width 0.254) (type default)) (uuid bd65f0f0-9ff0-52bc-8f5d-743de6b3a5f1))
+(wire (pts (xy 167.64 43.18) (xy 167.64 73.66)) (stroke (width 0.254) (type default)) (uuid cdd21e59-0d37-5df8-a139-65c217b72eee))
+(wire (pts (xy 167.64 73.66) (xy 167.64 88.9)) (stroke (width 0.254) (type default)) (uuid 1c6511f7-c187-597c-bcb5-f4b51f001884))
+(wire (pts (xy 167.64 73.66) (xy 180.34 73.66)) (stroke (width 0.254) (type default)) (uuid 82fae5c5-4186-5e85-ad0f-5ffc3c258b91))
+(wire (pts (xy 167.64 88.9) (xy 180.34 88.9)) (stroke (width 0.254) (type default)) (uuid 4d5acfec-1f02-534b-8d5e-03b9ae247de8))
+(wire (pts (xy 25.4 161.29) (xy 25.4 175.26)) (stroke (width 0.254) (type default)) (uuid b4ff6fd5-a9c6-533b-8787-61752a1c11d4))
+(wire (pts (xy 60.96 161.29) (xy 60.96 175.26)) (stroke (width 0.254) (type default)) (uuid ba10c987-adfe-5336-a03d-b3ff783972c4))
+(wire (pts (xy 71.12 58.42) (xy 71.12 99.06)) (stroke (width 0.254) (type default)) (uuid a0a85c1a-d48a-5721-9ac5-decd97e8ce34))
+(wire (pts (xy 71.12 99.06) (xy 83.82 99.06)) (stroke (width 0.254) (type default)) (uuid bdcca64f-f59d-50ca-8c2e-2ad67b2939a7))
+(wire (pts (xy 83.82 80.01) (xy 83.82 99.06)) (stroke (width 0.254) (type default)) (uuid 313c995f-785a-5f1f-9e6c-01656eed82a0))
+(wire (pts (xy 111.76 220.98) (xy 111.76 233.68)) (stroke (width 0.254) (type default)) (uuid 67218a0a-8e1b-5cde-85c6-1219fe9ef645))
+(wire (pts (xy 142.24 64.77) (xy 142.24 88.9)) (stroke (width 0.254) (type default)) (uuid bd941b3f-8eb6-589d-8794-166492a6cda3))
+(wire (pts (xy 213.36 127) (xy 213.36 203.2)) (stroke (width 0.254) (type default)) (uuid a7d703ad-0d1f-589d-817b-90a1101c342b))
+(wire (pts (xy 213.36 203.2) (xy 302.26 203.2)) (stroke (width 0.254) (type default)) (uuid 4caeb6b2-6ff1-5e6f-9c18-962c3d832521))
+(wire (pts (xy 302.26 186.69) (xy 302.26 203.2)) (stroke (width 0.254) (type default)) (uuid fd8be791-6a0b-5d33-b08c-bf2dee0445a9))
+(wire (pts (xy 302.26 203.2) (xy 337.82 203.2)) (stroke (width 0.254) (type default)) (uuid 2962a301-cd82-5133-9212-5f238a50e93f))
+(wire (pts (xy 337.82 128.27) (xy 337.82 203.2)) (stroke (width 0.254) (type default)) (uuid 783c6937-7ba5-52dd-ba65-93a40c93e1f9))
+(wire (pts (xy 337.82 203.2) (xy 383.54 203.2)) (stroke (width 0.254) (type default)) (uuid d9d5f645-ef6b-55d9-9648-1153323f9a19))
+(wire (pts (xy 383.54 128.27) (xy 383.54 203.2)) (stroke (width 0.254) (type default)) (uuid 465c7b45-9327-58c5-92c1-38b7a0be321c))
+(wire (pts (xy 111.76 154.94) (xy 111.76 160.02)) (stroke (width 0.254) (type default)) (uuid 64dc0c47-a1a2-5637-8751-1a63d8f18768))
+(wire (pts (xy 111.76 154.94) (xy 116.84 154.94)) (stroke (width 0.254) (type default)) (uuid 78fbde16-dcb1-513d-b6e5-8ad7513a4a84))
+(wire (pts (xy 111.76 160.02) (xy 111.76 165.1)) (stroke (width 0.254) (type default)) (uuid 1e137705-00b8-5b93-a573-2a8f4687d23d))
+(wire (pts (xy 25.4 208.28) (xy 25.4 217.17)) (stroke (width 0.254) (type default)) (uuid e81d39a6-3180-5c34-8451-7c2a64a4edcc))
+(wire (pts (xy 25.4 208.28) (xy 27.94 208.28)) (stroke (width 0.254) (type default)) (uuid 0a81f5e8-ff2c-5781-af34-5975c8c42a6b))
+(wire (pts (xy 27.94 208.28) (xy 86.36 208.28)) (stroke (width 0.254) (type default)) (uuid 3cc9ad8e-5fa2-5400-a7ad-cf931b077254))
+(wire (pts (xy 25.4 129.54) (xy 25.4 153.67)) (stroke (width 0.254) (type default)) (uuid a9fcdb53-15d6-5d84-a916-85156e75cce8))
+(wire (pts (xy 25.4 129.54) (xy 45.72 129.54)) (stroke (width 0.254) (type default)) (uuid 754d7b13-ce05-5bd8-8198-047a7ea38ff4))
+(wire (pts (xy 25.4 224.79) (xy 25.4 233.68)) (stroke (width 0.254) (type default)) (uuid 43b9d316-589c-5c17-a764-f48b5444b56b))
+(wire (pts (xy 25.4 233.68) (xy 45.72 233.68)) (stroke (width 0.254) (type default)) (uuid fe98d01b-abac-51fd-aecc-be69628c3b6d))
+(wire (pts (xy 45.72 129.54) (xy 45.72 177.8)) (stroke (width 0.254) (type default)) (uuid a62c17dd-c49e-5fa5-9c1a-534db547d67d))
+(wire (pts (xy 45.72 129.54) (xy 60.96 129.54)) (stroke (width 0.254) (type default)) (uuid 57bfdd17-0902-56c7-a144-b034bba7aade))
+(wire (pts (xy 45.72 177.8) (xy 45.72 193.04)) (stroke (width 0.254) (type default)) (uuid ad804ec6-a60b-577b-a8ea-e82818493435))
+(wire (pts (xy 45.72 177.8) (xy 86.36 177.8)) (stroke (width 0.254) (type default)) (uuid 5426e9e5-1c5e-5eb0-a209-29644bba965a))
+(wire (pts (xy 45.72 193.04) (xy 45.72 233.68)) (stroke (width 0.254) (type default)) (uuid e5194e50-5209-568c-9bef-12d186a32478))
+(wire (pts (xy 45.72 193.04) (xy 86.36 193.04)) (stroke (width 0.254) (type default)) (uuid b1d1b07e-9c3c-51ea-a104-7cf4e68d5c5d))
+(wire (pts (xy 60.96 129.54) (xy 60.96 153.67)) (stroke (width 0.254) (type default)) (uuid 5fd328be-dd6a-5319-85f2-bf4037bcf4e6))
+(wire (pts (xy 60.96 129.54) (xy 91.44 129.54)) (stroke (width 0.254) (type default)) (uuid bb5755d1-178e-5e12-aabe-5901e1b6fa85))
+(wire (pts (xy 71.12 43.18) (xy 83.82 43.18)) (stroke (width 0.254) (type default)) (uuid ecb88055-60b0-5b3c-8fc9-9cf13726687d))
+(wire (pts (xy 83.82 35.56) (xy 83.82 43.18)) (stroke (width 0.254) (type default)) (uuid dc579d3c-008d-52f4-8915-78f15ed2d799))
+(wire (pts (xy 83.82 43.18) (xy 83.82 72.39)) (stroke (width 0.254) (type default)) (uuid 5b8ea9a5-57ef-5689-869e-8057492ebd6f))
+(wire (pts (xy 83.82 43.18) (xy 107.95 43.18)) (stroke (width 0.254) (type default)) (uuid 5d42698e-4429-5b5c-9178-c5b20385b47a))
+(embedded_fonts no))

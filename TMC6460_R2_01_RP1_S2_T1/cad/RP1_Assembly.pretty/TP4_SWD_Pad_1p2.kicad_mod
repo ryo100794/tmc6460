@@ -1,0 +1,62 @@
+(footprint "TP4_SWD_Pad_1p2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "196e7735-4946-400a-a3f3-ab8a683d5628")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RUN"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d29aaa3d-0ed6-46b9-b91a-7dec09ff543a")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdf1d695-c7b6-4a01-a378-a32291ef1e06")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a6e2cac6-0538-4c3e-9b8d-78d2d50172b3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "706c0d54-98a6-4421-9f82-98a8b02df6c1")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,33 @@
+TMC6460 R2-01 RP1 S2 T1: ファームウェアへの要求
+2026-11-30
+
+この文書は実装すべき設定と受入条件を定める。実ファームウェアのソースは提供されておらず、コード変更、ビルド、実行、実機確認は行っていない。
+設定の機械可読版は review/firmware_requirements.json にあり、既存RP1のGPIO、電源、ADC条件を保持している。
+
+起動時はGPIO12の出力ラッチをLowにしてから出力へ切り替え、確認が終わるまでDRV_ENをLowに保つ。
++3V3とADC_AVDDの成立を確認し、+3V3安定後20 ms以上待機する。VM測定はGPIO26のデジタル入出力とpullを無効化し、校正済みADC_VREFまたは実際の3.3 Vを基準にVM/23を換算する。
+本プロジェクトの正常測定範囲はVM 10.8～13.2 V、3.3 V系は3.15 V以上とする。USBの存在だけでVM成立とは判断しない。Q101による電源断時の保護はファームウェアとは独立して必要である。
+
+SPI0をmode 1、8 MHz以下で設定し、CHIP識別情報とSYS_READY_STATEを確認する。出力を停止したままMCC_CONFIG.GDRV.USE_INTERNAL_R_REF bit24を0にし、R201の60.4 kΩ±0.1%を基準として選択する。このbitの初期値は1であり、抵抗を取り付けるだけでは外付基準へ切り替わらない。
+選択変更後はIO_CONTROLLER.CONTROL.RESETでI/O Controllerをリセットし、ADCの自動設定を再実行する。これはADIが推奨する手順である。設定を読み戻し、ADC、外付基準、電源、クロックの状態を再確認する。
+
+FAULTNはopen-drainの状態出力とし、CHIP.FAULTN_INT_MASKへ異常選択maskを書き込む。初期maskは0であり、起動完了後は設定なしで異常を通知しない。
+本版は基礎maskを0x00003FFBとする。これは電源、SPI、チャージポンプ、クロック、基準抵抗、ADC、温度、高速制限、短絡の状態を選択した当方の設計値である。ABN、Hall、設定済み電流・電圧・温度制限の異常は有効にした機能に応じて加える。SYS_READYとGDRV_ONの正常状態はmaskへ含めない。
+GPIO11だけに依存せず、CHIP.STATUS_FLAGSとCHIP.EVENTSも読み、設定した異常を検証する。
+
+CLKはGNDに接続しているため内部発振器を使用する。REF_RもGNDに直結しており、BRAKEまたはDIRECT_OUTへ出力設定してはならない。
+REF_L、PWM_IN、TEMPも未使用としてGNDに接続している。外部モータ温度は測定できず、内蔵IC温度の監視と区別する。SLEEPNは通常Highとし、モータが動いている間はLowにしない。sleep後はレジスタが保持されないため、起動条件の確認と初期化をやり直す。
+
+J4は基板の+3V3で給電するpush-pull出力のエンコーダ／Hall信号用とし、GNDを共有する。5 Vの信号を直結せず、基板無給電時に別電源のセンサから信号を駆動しない。
+外付pull-upやレベル変換は実装していない。open-drain出力や長いケーブルを使う場合は、立上り時間と受信回路を別途確認する。
+
+実際のモータの極対数、電流上限、電流取得範囲、フィードバック方式・整列、制御ループを設定し、読み戻す。電源条件とSYS_READYを再確認し、設定した異常がなければDRV_EN_BITを1にしてからGPIO12をHighにし、GDRV_ON_STATEを確認する。
+異常または電源条件の喪失時はDRV_ENをLowにし、明示的な復旧手順を経るまで再有効化しない。USB先行、VM先行、片側電源切断、brownout、センサ給電遷移は実機確認前である。
+
+根拠
+ADI TMC6460 Datasheet Rev.0: pp.15～24, 29～32, 46, 50, 54, 156
+https://www.analog.com/media/en/technical-documentation/data-sheets/tmc6460.pdf
+ADI TMC6460-EVKIT User Guide Rev.0: pp.6～8, 13
+https://www.analog.com/media/en/technical-documentation/user-guides/tmc6460-evkit.pdf
+
+端子の電圧範囲、reset値、sleep制約、ADC再初期化はメーカー資料に基づく。12 Vの運用範囲、3.15 V以上というADC条件、20 ms待機、push-pullセンサ、基礎fault mask、enable条件は本プロジェクトの設計要求である。

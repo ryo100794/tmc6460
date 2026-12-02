@@ -1,0 +1,48 @@
+{
+  "review_pdf": {
+    "pages": 6,
+    "rendered_all_pages": true,
+    "visual_result": "PASS: readable text and tables; no clipping or overlap; source SHA shown"
+  },
+  "schematic_pdf": {
+    "pages": 8,
+    "qa_record": "review/power_adc_handoff.json",
+    "method": "All sheets rendered; Power/Clock_Debug/Motor_Power inspected after label changes"
+  },
+  "workbook": {
+    "sheets": [
+      "見積",
+      "部品表"
+    ],
+    "jlc_part_rows": 75,
+    "formula_error_matches": 0,
+    "rendered_regions": [
+      "quote summary",
+      "parts head",
+      "parts tail"
+    ],
+    "unverified_prices_blank": true,
+    "total_status": "未算定"
+  },
+  "pcb_preview": {
+    "native_svg_paths": true,
+    "rear_mirrored": true,
+    "swan_s2_preserved": true
+  },
+  "placement_map": {
+    "body_models_from_final_pcb": true,
+    "header_overlap_fixed": true,
+    "dnp_gray": true
+  },
+  "manual_stencil": {
+    "reference": "stencil/validation.json",
+    "independent_checks": 34,
+    "pdf_pages_reviewed": 3
+  },
+  "files": {
+    "TMC6460_R2_01_RP1_S2_schematic.pdf": "afd69dcfe76beafeebfc979ce500a9765e4e4d19da43433a83eb283788839268",
+    "TMC6460_R2_01_RP1_S2_preview.png": "cfae6fb69b02bc34616634c7705708397f5eb13076e0c3065acb6bfca8fa18ac",
+    "TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx": "1f22950ddbd98f56fdaf250d8a432e3e47920d27042e72001e9f455e2cdc3c8b",
+    "TMC6460_R2_01_RP1_S2_review.pdf": "eb29d2cf95e8798b9f6d52f8c0bc4d83c22b9a12b278fb327887448413e4d1eb"
+  }
+}

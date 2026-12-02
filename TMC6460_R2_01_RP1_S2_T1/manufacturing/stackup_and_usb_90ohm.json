@@ -1,0 +1,133 @@
+{
+  "manufacturer": "JLCPCB",
+  "stackup": "JLC06161H-3313",
+  "order_thickness_class_mm": 1.6,
+  "live_template_finished_nominal_mm": 1.54,
+  "live_template_thickness_tolerance_percent": 10,
+  "material": "NanYa NP-155F",
+  "outer_copper_oz": 1,
+  "inner_copper_oz": 0.5,
+  "layer_table": [
+    {
+      "name": "F.Cu",
+      "type": "copper",
+      "thickness_mm": 0.035,
+      "material": null,
+      "epsilon_r": null
+    },
+    {
+      "name": "dielectric 1",
+      "type": "prepreg",
+      "thickness_mm": 0.0994,
+      "material": "NP-155F 3313",
+      "epsilon_r": 4.1
+    },
+    {
+      "name": "In1.Cu",
+      "type": "copper",
+      "thickness_mm": 0.0152,
+      "material": null,
+      "epsilon_r": null
+    },
+    {
+      "name": "dielectric 2",
+      "type": "core",
+      "thickness_mm": 0.55,
+      "material": "NP-155F core",
+      "epsilon_r": 4.41
+    },
+    {
+      "name": "In2.Cu",
+      "type": "copper",
+      "thickness_mm": 0.0152,
+      "material": null,
+      "epsilon_r": null
+    },
+    {
+      "name": "dielectric 3",
+      "type": "prepreg",
+      "thickness_mm": 0.1088,
+      "material": "NP-155F 2116",
+      "epsilon_r": 4.16
+    },
+    {
+      "name": "In3.Cu",
+      "type": "copper",
+      "thickness_mm": 0.0152,
+      "material": null,
+      "epsilon_r": null
+    },
+    {
+      "name": "dielectric 4",
+      "type": "core",
+      "thickness_mm": 0.55,
+      "material": "NP-155F core",
+      "epsilon_r": 4.41
+    },
+    {
+      "name": "In4.Cu",
+      "type": "copper",
+      "thickness_mm": 0.0152,
+      "material": null,
+      "epsilon_r": null
+    },
+    {
+      "name": "dielectric 5",
+      "type": "prepreg",
+      "thickness_mm": 0.0994,
+      "material": "NP-155F 3313",
+      "epsilon_r": 4.1
+    },
+    {
+      "name": "B.Cu",
+      "type": "copper",
+      "thickness_mm": 0.035,
+      "material": null,
+      "epsilon_r": null
+    }
+  ],
+  "copper_and_dielectric_sum_mm": 1.5384,
+  "mask_base_C1_C3_mm": 0.03048,
+  "mask_over_trace_C2_mm": 0.01524,
+  "mask_epsilon_r": 3.8,
+  "calculator_outer_copper_mm": 0.04064,
+  "calculator_trace_taper_mm": 0.01778,
+  "reference_planes": {
+    "F.Cu": "In1.Cu (L2 GND)",
+    "B.Cu": "In4.Cu (L5 GND)"
+  },
+  "main_pair": {
+    "layer": "B.Cu",
+    "width_mm": 0.14,
+    "gap_mm": 0.14,
+    "calculated_ohms": 89.0681323145
+  },
+  "short_connector_neck": {
+    "layer": "F.Cu",
+    "width_mm": 0.13,
+    "gap_mm": 0.14,
+    "calculated_ohms": 91.7855278988
+  },
+  "order_impedance_target_ohms": 90,
+  "order_impedance_tolerance_percent": 10,
+  "via_in_pad": {
+    "finished_diameter_mm": 0.4,
+    "finished_drill_mm": 0.2,
+    "process": "Epoxy filled and copper capped; no open via in solder paste aperture"
+  },
+  "surface_finish": "ENIG",
+  "notes": [
+    "Use this exact 3313 build or recalculate widths and gaps against the approved production stackup.",
+    "89.07 and 91.79 ohms describe the uniform coupled sections. Pad, via and ESD fanouts are local discontinuities and are not assigned a uniform 90 ohm value.",
+    "JLC template layer table uses 0.035 mm outer copper; the official impedance solver uses 1.6 mil (0.04064 mm) finished outer copper and 0.7 mil trace taper. These are deliberately recorded separately.",
+    "The CAD nominal 1.6 mm and calculator base mask give a rounded total of 1.59936 mm; the live JLC template labels the core/copper build 1.54 mm +/-10%. Confirm the delivered stack and impedance with CAM before ordering.",
+    "The quoted earlier 0.50 mm minimum via assumption is replaced by 0.40/0.20 mm with filled and copper capped via-in-pad; cost and manufacturing acceptance require an updated quote."
+  ],
+  "sources": [
+    "https://jlcpcb.com/impedance",
+    "https://jlcpcb.com/pcb-impedance-calculator/",
+    "https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator",
+    "https://jlcpcb.com/6-layer-pcb/",
+    "https://dev-docs.kicad.org/en/file-formats/sexpr-pcb/"
+  ]
+}

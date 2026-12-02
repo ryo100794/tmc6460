@@ -1,0 +1,2212 @@
+{
+  "moved_refs": {
+    "C209": {
+      "before": {
+        "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9",
+        "value": "47nF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          7.325,
+          8.95
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C209_C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "3735a74e-602e-489c-9f6e-62d4184a3332",
+            "net": "/3  TMC6460 power stage and motor/CPO",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              6.55,
+              8.95
+            ]
+          },
+          "2": {
+            "uuid": "5f931ded-1283-4531-9a82-7dc721910615",
+            "net": "/3  TMC6460 power stage and motor/CPI",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              8.1,
+              8.95
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9",
+        "value": "47nF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          7.375,
+          8.975
+        ],
+        "rotation_deg": 180.0,
+        "fp_id": "RP1_Assembly:C209_C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "3735a74e-602e-489c-9f6e-62d4184a3332",
+            "net": "/3  TMC6460 power stage and motor/CPO",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              8.15,
+              8.975
+            ]
+          },
+          "2": {
+            "uuid": "5f931ded-1283-4531-9a82-7dc721910615",
+            "net": "/3  TMC6460 power stage and motor/CPI",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              6.6,
+              8.975
+            ]
+          }
+        }
+      }
+    },
+    "R201": {
+      "before": {
+        "uuid": "2d6e549d-7c9d-4a08-84bf-fbedfb8cc045",
+        "value": "60.4k/0.1%/25ppm",
+        "layer": "F.Cu",
+        "position_mm": [
+          15.45,
+          15.2
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:R201_R_0402_1005Metric",
+        "pads": {
+          "1": {
+            "uuid": "23686c51-c24e-4e93-84ef-19a674865fd2",
+            "net": "/3  TMC6460 power stage and motor/IREF",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.54,
+              0.64
+            ],
+            "position_mm": [
+              14.94,
+              15.2
+            ]
+          },
+          "2": {
+            "uuid": "17a98a5b-2a9d-4508-a519-ba9ce7e9e5cb",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.54,
+              0.64
+            ],
+            "position_mm": [
+              15.96,
+              15.2
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "2d6e549d-7c9d-4a08-84bf-fbedfb8cc045",
+        "value": "60.4k/0.1%/25ppm",
+        "layer": "F.Cu",
+        "position_mm": [
+          8.6,
+          16.7
+        ],
+        "rotation_deg": 180.0,
+        "fp_id": "RP1_Assembly:R201_R_0402_1005Metric",
+        "pads": {
+          "1": {
+            "uuid": "23686c51-c24e-4e93-84ef-19a674865fd2",
+            "net": "/3  TMC6460 power stage and motor/IREF",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.54,
+              0.64
+            ],
+            "position_mm": [
+              9.11,
+              16.7
+            ]
+          },
+          "2": {
+            "uuid": "17a98a5b-2a9d-4508-a519-ba9ce7e9e5cb",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.54,
+              0.64
+            ],
+            "position_mm": [
+              8.09,
+              16.7
+            ]
+          }
+        }
+      }
+    },
+    "C206": {
+      "before": {
+        "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643",
+        "value": "10uF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          9.75,
+          7.4
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C206_C206__C_1206_3216Metric",
+        "pads": {
+          "1": {
+            "uuid": "22f337ae-e8cb-4861-bdff-e7f146db98b1",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              1.15,
+              1.8
+            ],
+            "position_mm": [
+              8.275,
+              7.4
+            ]
+          },
+          "2": {
+            "uuid": "5baadb32-a9d8-468d-8144-f94f34c6d017",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              1.15,
+              1.8
+            ],
+            "position_mm": [
+              11.225,
+              7.4
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643",
+        "value": "10uF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          9.75,
+          7.3
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C206_C206__C_1206_3216Metric",
+        "pads": {
+          "1": {
+            "uuid": "22f337ae-e8cb-4861-bdff-e7f146db98b1",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              1.15,
+              1.8
+            ],
+            "position_mm": [
+              8.275,
+              7.3
+            ]
+          },
+          "2": {
+            "uuid": "5baadb32-a9d8-468d-8144-f94f34c6d017",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              1.15,
+              1.8
+            ],
+            "position_mm": [
+              11.225,
+              7.3
+            ]
+          }
+        }
+      }
+    },
+    "C203": {
+      "before": {
+        "uuid": "74cfa335-d90e-4cc1-b4a8-b37105e8a164",
+        "value": "100nF/16V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          14.73,
+          9.0
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C203_C_0402_1005Metric",
+        "pads": {
+          "1": {
+            "uuid": "c4f0c21b-4a12-4acc-b8e6-afaa3a56b63d",
+            "net": "+3V3",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.56,
+              0.62
+            ],
+            "position_mm": [
+              14.25,
+              9.0
+            ]
+          },
+          "2": {
+            "uuid": "1f2777f9-53b5-4eac-8033-5279d7883032",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.56,
+              0.62
+            ],
+            "position_mm": [
+              15.21,
+              9.0
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "74cfa335-d90e-4cc1-b4a8-b37105e8a164",
+        "value": "100nF/16V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          14.78,
+          9.0
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C203_C_0402_1005Metric",
+        "pads": {
+          "1": {
+            "uuid": "c4f0c21b-4a12-4acc-b8e6-afaa3a56b63d",
+            "net": "+3V3",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.56,
+              0.62
+            ],
+            "position_mm": [
+              14.3,
+              9.0
+            ]
+          },
+          "2": {
+            "uuid": "1f2777f9-53b5-4eac-8033-5279d7883032",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.56,
+              0.62
+            ],
+            "position_mm": [
+              15.26,
+              9.0
+            ]
+          }
+        }
+      }
+    },
+    "C202": {
+      "before": {
+        "uuid": "b05ffa87-7b37-4a96-9017-bc9cbb73cdca",
+        "value": "2.2uF/16V/X5R",
+        "layer": "F.Cu",
+        "position_mm": [
+          9.4,
+          18.45
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C202_C202__C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "032c1389-a099-4dba-a2e7-0afa09905cda",
+            "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              8.625,
+              18.45
+            ]
+          },
+          "2": {
+            "uuid": "2f841781-3e35-4190-b790-24a931b3080c",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              10.175,
+              18.45
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "b05ffa87-7b37-4a96-9017-bc9cbb73cdca",
+        "value": "2.2uF/16V/X5R",
+        "layer": "F.Cu",
+        "position_mm": [
+          10.55,
+          17.45
+        ],
+        "rotation_deg": -90.0,
+        "fp_id": "RP1_Assembly:C202_C202__C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "032c1389-a099-4dba-a2e7-0afa09905cda",
+            "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              10.55,
+              16.675
+            ]
+          },
+          "2": {
+            "uuid": "2f841781-3e35-4190-b790-24a931b3080c",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              10.55,
+              18.225
+            ]
+          }
+        }
+      }
+    },
+    "C208": {
+      "before": {
+        "uuid": "be6f2116-cb34-46e6-b9dc-7a43c60fab1f",
+        "value": "1uF/50V/X5R",
+        "layer": "F.Cu",
+        "position_mm": [
+          7.0,
+          6.9
+        ],
+        "rotation_deg": 90.0,
+        "fp_id": "RP1_Assembly:C208_C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "a491d13d-62e4-4b84-a976-712a2cda773b",
+            "net": "/3  TMC6460 power stage and motor/VCP",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              7.0,
+              7.675
+            ]
+          },
+          "2": {
+            "uuid": "ed5dc28d-dd78-4763-a8bc-3769e4a7f85d",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              7.0,
+              6.125
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "be6f2116-cb34-46e6-b9dc-7a43c60fab1f",
+        "value": "1uF/50V/X5R",
+        "layer": "F.Cu",
+        "position_mm": [
+          7.0,
+          7.125
+        ],
+        "rotation_deg": 90.0,
+        "fp_id": "RP1_Assembly:C208_C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "a491d13d-62e4-4b84-a976-712a2cda773b",
+            "net": "/3  TMC6460 power stage and motor/VCP",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              7.0,
+              7.9
+            ]
+          },
+          "2": {
+            "uuid": "ed5dc28d-dd78-4763-a8bc-3769e4a7f85d",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              7.0,
+              6.35
+            ]
+          }
+        }
+      }
+    },
+    "C201": {
+      "before": {
+        "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772",
+        "value": "1uF/50V/X5R",
+        "layer": "F.Cu",
+        "position_mm": [
+          9.6,
+          17.3
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C201_C201__C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "94310cc6-5092-4e2a-bc07-55bf286c4fce",
+            "net": "+3V3",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              8.825,
+              17.3
+            ]
+          },
+          "2": {
+            "uuid": "32ed3d58-5878-4e63-b59c-5b173e4ae70e",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              10.375,
+              17.3
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772",
+        "value": "1uF/50V/X5R",
+        "layer": "F.Cu",
+        "position_mm": [
+          8.7,
+          17.65
+        ],
+        "rotation_deg": 180.0,
+        "fp_id": "RP1_Assembly:C201_C201__C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "94310cc6-5092-4e2a-bc07-55bf286c4fce",
+            "net": "+3V3",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              9.475,
+              17.65
+            ]
+          },
+          "2": {
+            "uuid": "32ed3d58-5878-4e63-b59c-5b173e4ae70e",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              7.925,
+              17.65
+            ]
+          }
+        }
+      }
+    },
+    "C205": {
+      "before": {
+        "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36",
+        "value": "100nF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          9.925,
+          8.925
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C205_C205__C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "e2674288-b652-4005-905e-f3e695a69568",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              9.15,
+              8.925
+            ]
+          },
+          "2": {
+            "uuid": "e446dd66-a011-42fb-855b-05182a3bc95e",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              10.7,
+              8.925
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36",
+        "value": "100nF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          10.025,
+          8.925
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C205_C205__C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "e2674288-b652-4005-905e-f3e695a69568",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              9.25,
+              8.925
+            ]
+          },
+          "2": {
+            "uuid": "e446dd66-a011-42fb-855b-05182a3bc95e",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              10.8,
+              8.925
+            ]
+          }
+        }
+      }
+    },
+    "C204": {
+      "before": {
+        "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025",
+        "value": "100nF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          12.55,
+          8.95
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C204_C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "09478a86-ac59-4936-9a7d-dd73fa19234a",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              11.775,
+              8.95
+            ]
+          },
+          "2": {
+            "uuid": "83273246-c51c-4c81-949b-1123ec113677",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              13.325,
+              8.95
+            ]
+          }
+        }
+      },
+      "after": {
+        "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025",
+        "value": "100nF/50V/X7R",
+        "layer": "F.Cu",
+        "position_mm": [
+          12.65,
+          8.95
+        ],
+        "rotation_deg": 0.0,
+        "fp_id": "RP1_Assembly:C204_C_0603_1608Metric",
+        "pads": {
+          "1": {
+            "uuid": "09478a86-ac59-4936-9a7d-dd73fa19234a",
+            "net": "VM",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              11.875,
+              8.95
+            ]
+          },
+          "2": {
+            "uuid": "83273246-c51c-4c81-949b-1123ec113677",
+            "net": "GND",
+            "local_mask_margin_iu": null,
+            "size_mm": [
+              0.9,
+              0.95
+            ],
+            "position_mm": [
+              13.425,
+              8.95
+            ]
+          }
+        }
+      }
+    }
+  },
+  "changed_pad_networks": [],
+  "removed_track_uuids": {
+    "09a78a46-117f-4627-bb12-b44c57587894": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        9.75,
+        16.375
+      ],
+      "end_mm": [
+        9.75,
+        15.44
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "7f53b0b2-0d4c-4e8a-b5c4-4ad14ef00d2a": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        8.825,
+        17.3
+      ],
+      "end_mm": [
+        7.51,
+        17.3
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "bb4e1887-1741-4a8c-80cf-210ca1cb366b": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        7.51,
+        17.3
+      ],
+      "end_mm": [
+        7.0,
+        17.81
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "cdb0b5fb-7efa-4fa8-9b4a-58ddb0267de6": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        8.825,
+        17.3
+      ],
+      "end_mm": [
+        9.75,
+        16.375
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "1d14a3ce-db61-4e01-9eb6-50e7fd22a29e": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        10.175,
+        18.45
+      ],
+      "end_mm": [
+        10.315,
+        18.45
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "2f7bc304-5563-431b-a558-399e01c46cfa": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        10.375,
+        18.39
+      ],
+      "end_mm": [
+        10.375,
+        17.3
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "4b550c8e-ff68-453f-a5d4-3cd73f60293f": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        10.315,
+        18.45
+      ],
+      "end_mm": [
+        10.375,
+        18.39
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "51bd6384-0c34-4df2-85a8-37469fab6e78": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        11.52,
+        16.725
+      ],
+      "end_mm": [
+        10.95,
+        16.725
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "a93659bd-4764-41d0-bf7b-4f52da6ee569": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        10.95,
+        16.725
+      ],
+      "end_mm": [
+        10.375,
+        17.3
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "acf1c6ed-166e-4a24-b952-fcd2a25c7d01": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        15.96,
+        15.2
+      ],
+      "end_mm": [
+        16.3,
+        14.825
+      ],
+      "width_mm": 0.13,
+      "layer": "F.Cu"
+    },
+    "2194c4a7-284d-4910-b024-04f2b2a03d55": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        8.7927,
+        16.4996
+      ],
+      "end_mm": [
+        8.4081,
+        16.4996
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "98127f30-c1bb-4b5f-b609-81fb079ac140": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        9.25,
+        15.44
+      ],
+      "end_mm": [
+        9.25,
+        16.0423
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "e86c7fbc-c0c4-4018-8237-c2c3f1121772": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        14.94,
+        15.2
+      ],
+      "end_mm": [
+        15.3,
+        14.95
+      ],
+      "width_mm": 0.13,
+      "layer": "F.Cu"
+    },
+    "f0f759c4-d2fa-40ac-a9a6-be61f1727939": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        9.25,
+        16.0423
+      ],
+      "end_mm": [
+        8.7927,
+        16.4996
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "6591fed6-80ed-4594-8ba7-4c5d5d497953": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "xy_mm": [
+        8.4081,
+        16.4996
+      ],
+      "diameter_mm": 0.5,
+      "drill_mm": 0.2
+    },
+    "7cbf4404-8c56-589e-a000-006e3b634808": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "xy_mm": [
+        15.3,
+        14.95
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "cc6dd53a-ac5c-4a8a-b759-50beca2e96d0": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        15.3,
+        14.95
+      ],
+      "end_mm": [
+        8.6,
+        15.45
+      ],
+      "width_mm": 0.15,
+      "layer": "In2.Cu"
+    },
+    "d6bdb118-fe20-432b-a7f1-a05cdd201578": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        8.3,
+        15.9
+      ],
+      "end_mm": [
+        8.4081,
+        16.4996
+      ],
+      "width_mm": 0.15,
+      "layer": "In2.Cu"
+    },
+    "e5e8c461-cb67-4bd9-ab07-bc1d8a384285": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        8.6,
+        15.45
+      ],
+      "end_mm": [
+        8.375,
+        15.625
+      ],
+      "width_mm": 0.15,
+      "layer": "In2.Cu"
+    },
+    "fa723108-3d94-497e-abee-6b45e1f7e6a2": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        8.375,
+        15.625
+      ],
+      "end_mm": [
+        8.3,
+        15.9
+      ],
+      "width_mm": 0.15,
+      "layer": "In2.Cu"
+    },
+    "30d5247f-752d-493a-8cb5-d0773fed9759": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        8.7314,
+        18.45
+      ],
+      "end_mm": [
+        8.625,
+        18.45
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "92b3e533-f4be-4d08-bd0f-6101be1629d8": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        9.5482,
+        16.9894
+      ],
+      "end_mm": [
+        9.5482,
+        17.6332
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "a7993d93-c4c6-4eca-a5f3-925d9789e4d3": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        10.25,
+        15.44
+      ],
+      "end_mm": [
+        10.25,
+        16.2876
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "d51db418-e386-4e73-85e8-58fb28fc48d7": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        10.25,
+        16.2876
+      ],
+      "end_mm": [
+        9.5482,
+        16.9894
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "f53cfd36-013c-4eb1-88c1-ecec0ec52db9": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        9.5482,
+        17.6332
+      ],
+      "end_mm": [
+        8.7314,
+        18.45
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "2456c550-9437-4549-aa35-c932e496c9c4": {
+      "kind": "track",
+      "net": "VM",
+      "start_mm": [
+        6.85,
+        11.425
+      ],
+      "end_mm": [
+        8.95,
+        9.7
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu"
+    },
+    "2101ba81-2c7a-4b68-bbb4-30f3707dd142": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        7.0352,
+        10.0611
+      ],
+      "end_mm": [
+        7.7511,
+        10.0611
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "5ba716b0-62d0-4114-ac07-cbf08259e4f4": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        5.562,
+        5.0839
+      ],
+      "end_mm": [
+        5.562,
+        6.237
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "945dbbdc-077b-486b-8eb3-2dabdeb71dd5": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        7.7511,
+        10.0611
+      ],
+      "end_mm": [
+        8.25,
+        10.56
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "f175cbc5-405a-428a-ab10-76a9beade3c3": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        5.562,
+        6.237
+      ],
+      "end_mm": [
+        7.0,
+        7.675
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "2424f0f8-fd2d-45f1-9322-6e31ebb084ee": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "xy_mm": [
+        7.0352,
+        10.0611
+      ],
+      "diameter_mm": 0.5,
+      "drill_mm": 0.2
+    },
+    "657cc13d-988c-4223-9ff0-6f596bbc117b": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "xy_mm": [
+        5.562,
+        5.0839
+      ],
+      "diameter_mm": 0.5,
+      "drill_mm": 0.2
+    },
+    "93bdfaf4-563d-4bf4-8fc7-8b85cab48274": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        5.562,
+        8.5879
+      ],
+      "end_mm": [
+        7.0352,
+        10.0611
+      ],
+      "width_mm": 0.15,
+      "layer": "B.Cu"
+    },
+    "dd266a97-7865-40de-8b39-70ddd6bb0d78": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        5.562,
+        5.0839
+      ],
+      "end_mm": [
+        5.562,
+        8.5879
+      ],
+      "width_mm": 0.15,
+      "layer": "B.Cu"
+    },
+    "4b613634-3145-4fdb-8952-f88129a8509f": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "start_mm": [
+        6.6085,
+        9.0085
+      ],
+      "end_mm": [
+        6.6085,
+        10.5285
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "81ef08bb-7c10-4240-a606-bdbcc5c6e4af": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "start_mm": [
+        6.55,
+        8.95
+      ],
+      "end_mm": [
+        6.6085,
+        9.0085
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "caab3bb1-aa37-497d-b164-33b8f6b5db69": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "start_mm": [
+        6.6085,
+        10.5285
+      ],
+      "end_mm": [
+        7.58,
+        11.5
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "46d2264f-4bff-45b3-825d-108a6d4cebdb": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        8.1,
+        8.95
+      ],
+      "end_mm": [
+        7.4376,
+        9.6124
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "9d17ed44-8b43-4ca6-b891-547fac110421": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        7.58,
+        12.0
+      ],
+      "end_mm": [
+        7.1631,
+        12.0
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "1c6b8b1e-70f4-49b5-ac75-f85125fa39ec": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "xy_mm": [
+        7.1631,
+        12.0
+      ],
+      "diameter_mm": 0.5,
+      "drill_mm": 0.2
+    },
+    "ca6b0b63-1dac-4b57-a69b-cb9d182642bc": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "xy_mm": [
+        7.4376,
+        9.6124
+      ],
+      "diameter_mm": 0.5,
+      "drill_mm": 0.2
+    },
+    "332167b0-76b7-4dbd-81ae-ef4e1a7da092": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        7.1631,
+        12.0
+      ],
+      "end_mm": [
+        7.5279,
+        11.6352
+      ],
+      "width_mm": 0.15,
+      "layer": "B.Cu"
+    },
+    "64d293a2-5429-4436-990d-5f6c8f595438": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        7.5279,
+        9.7027
+      ],
+      "end_mm": [
+        7.4376,
+        9.6124
+      ],
+      "width_mm": 0.15,
+      "layer": "B.Cu"
+    },
+    "f9bdbeb3-c962-4243-b36b-ba757a481419": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        7.5279,
+        11.6352
+      ],
+      "end_mm": [
+        7.5279,
+        9.7027
+      ],
+      "width_mm": 0.15,
+      "layer": "B.Cu"
+    }
+  },
+  "added_track_uuids": {
+    "0896ea2e-1fda-40c9-bba1-b12a418ed996": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        9.75,
+        15.44
+      ],
+      "end_mm": [
+        9.75,
+        17.375
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "2c53eddc-e80f-4823-be63-bcacdfbd5077": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        5.825,
+        16.95
+      ],
+      "end_mm": [
+        6.15,
+        16.95
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "af499db3-5c09-46ff-9f6f-9a3221e5fc17": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        7.0,
+        17.81
+      ],
+      "end_mm": [
+        7.0,
+        18.25
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "bf707daa-173b-4880-ad66-57820ab64823": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        8.825,
+        17.3
+      ],
+      "end_mm": [
+        9.125,
+        17.3
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "d6b17682-f01e-480a-824b-615c3b112b4a": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        5.825,
+        18.25
+      ],
+      "end_mm": [
+        5.825,
+        16.95
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "df2f4d88-a5d0-4f1e-8ff4-deae0ecec669": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        9.75,
+        17.375
+      ],
+      "end_mm": [
+        9.475,
+        17.65
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "e0e0c03f-e242-4157-8aee-8b2de59ab3b5": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        7.0,
+        18.25
+      ],
+      "end_mm": [
+        5.825,
+        18.25
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "e57a9669-3ecd-4f44-883a-3c91030ce571": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        9.125,
+        17.3
+      ],
+      "end_mm": [
+        9.475,
+        17.65
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "57f02aab-2109-4a1c-99fa-273b1fe85fb6": {
+      "kind": "via",
+      "net": "+3V3",
+      "xy_mm": [
+        6.15,
+        16.95
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "20bc78ba-bcdd-4188-b80d-4aa0b41349d0": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        7.4,
+        16.95
+      ],
+      "end_mm": [
+        7.675,
+        16.675
+      ],
+      "width_mm": 0.23,
+      "layer": "In3.Cu"
+    },
+    "298bc826-1420-4f76-a2ed-508acd0cbc9a": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        7.675,
+        16.675
+      ],
+      "end_mm": [
+        7.85,
+        16.675
+      ],
+      "width_mm": 0.23,
+      "layer": "In3.Cu"
+    },
+    "604b9f54-6c80-464f-ad12-de1abf8aa946": {
+      "kind": "track",
+      "net": "+3V3",
+      "start_mm": [
+        6.15,
+        16.95
+      ],
+      "end_mm": [
+        7.4,
+        16.95
+      ],
+      "width_mm": 0.23,
+      "layer": "In3.Cu"
+    },
+    "0f7a325d-72d1-4801-8ffb-1664932485d0": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        8.09,
+        16.7
+      ],
+      "end_mm": [
+        8.4,
+        16.39
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "16e90695-4055-4ada-8d2d-c367b078af47": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        8.4,
+        16.39
+      ],
+      "end_mm": [
+        8.4,
+        16.325
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "5971ffb1-1bb3-4302-98dd-5007a12f3646": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        10.55,
+        18.225
+      ],
+      "end_mm": [
+        10.725,
+        18.4
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "774d38c1-7415-4b6a-a2cb-734b9b3bd2c8": {
+      "kind": "track",
+      "net": "GND",
+      "start_mm": [
+        7.925,
+        17.65
+      ],
+      "end_mm": [
+        7.6,
+        17.35
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "1bad6831-a809-459b-a4f5-423920e8f74c": {
+      "kind": "via",
+      "net": "GND",
+      "xy_mm": [
+        10.725,
+        18.4
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "e9f40655-b466-4bf1-b20d-087b494360d6": {
+      "kind": "via",
+      "net": "GND",
+      "xy_mm": [
+        8.4,
+        16.325
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "f60106b4-cda5-4213-90aa-b00e664b893f": {
+      "kind": "via",
+      "net": "GND",
+      "xy_mm": [
+        7.6,
+        17.35
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "647d9b06-0c2d-4447-b085-393580f0d474": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        9.25,
+        15.44
+      ],
+      "end_mm": [
+        9.25,
+        16.559999
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "cf6baeae-79ff-4950-8dcc-ef38b594aadf": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "start_mm": [
+        9.25,
+        16.559999
+      ],
+      "end_mm": [
+        9.11,
+        16.7
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "62334e0d-c52f-43b5-833d-becfc001846b": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        10.25,
+        16.375
+      ],
+      "end_mm": [
+        10.55,
+        16.675
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "f5c69b86-b5e7-4e40-bb4a-0ced7204be27": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "start_mm": [
+        10.25,
+        15.44
+      ],
+      "end_mm": [
+        10.25,
+        16.375
+      ],
+      "width_mm": 0.23,
+      "layer": "F.Cu"
+    },
+    "411ad765-97b3-4203-92b5-24c1b4122755": {
+      "kind": "track",
+      "net": "VM",
+      "start_mm": [
+        8.275,
+        7.3
+      ],
+      "end_mm": [
+        9.25,
+        7.3
+      ],
+      "width_mm": 0.4,
+      "layer": "F.Cu"
+    },
+    "97e57925-43b3-43c2-b267-3d0ffbd313be": {
+      "kind": "track",
+      "net": "VM",
+      "start_mm": [
+        9.25,
+        7.3
+      ],
+      "end_mm": [
+        9.25,
+        8.925
+      ],
+      "width_mm": 0.4,
+      "layer": "F.Cu"
+    },
+    "960f6629-d75e-433e-a9b5-16be60cefe0d": {
+      "kind": "track",
+      "net": "VM",
+      "start_mm": [
+        6.85,
+        11.425
+      ],
+      "end_mm": [
+        7.85,
+        11.425
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu"
+    },
+    "af8c02a3-8309-423e-9e0c-792fda734fdf": {
+      "kind": "track",
+      "net": "VM",
+      "start_mm": [
+        7.85,
+        11.425
+      ],
+      "end_mm": [
+        8.95,
+        10.325
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu"
+    },
+    "e45cbdb2-791d-4bef-a288-d817c62902f5": {
+      "kind": "track",
+      "net": "VM",
+      "start_mm": [
+        8.95,
+        10.325
+      ],
+      "end_mm": [
+        8.95,
+        9.7
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu"
+    },
+    "93d3f417-fa1b-4f98-86ac-078baa7ee812": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        8.35,
+        10.025
+      ],
+      "end_mm": [
+        8.25,
+        10.125
+      ],
+      "width_mm": 0.2,
+      "layer": "F.Cu"
+    },
+    "b44dca67-1bf8-475f-891e-171cb3cbf186": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        8.25,
+        10.125
+      ],
+      "end_mm": [
+        8.25,
+        10.56
+      ],
+      "width_mm": 0.2,
+      "layer": "F.Cu"
+    },
+    "919a6dd3-0842-499b-836e-1ce685bf3cfa": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "xy_mm": [
+        8.35,
+        10.025
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "938ed3d0-accd-4e6a-8bdf-1c746964b2af": {
+      "kind": "via",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "xy_mm": [
+        7.0,
+        7.9
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2
+    },
+    "c6dca950-c020-4325-907a-49e39f56c8d6": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "start_mm": [
+        7.0,
+        7.9
+      ],
+      "end_mm": [
+        8.35,
+        10.025
+      ],
+      "width_mm": 0.2,
+      "layer": "In3.Cu"
+    },
+    "688ff74a-37f6-4471-9219-3f8d9065031b": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "start_mm": [
+        7.7,
+        9.425
+      ],
+      "end_mm": [
+        7.7,
+        11.1
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "922ab4c8-2171-42bb-8e56-c858ae35915e": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "start_mm": [
+        7.7,
+        11.1
+      ],
+      "end_mm": [
+        7.58,
+        11.5
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "b9762363-2754-4070-bdda-291a083fd9e5": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "start_mm": [
+        8.15,
+        8.975
+      ],
+      "end_mm": [
+        7.7,
+        9.425
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "090dc016-bb56-45d2-a833-2e7ea0a77f39": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        6.65,
+        11.8
+      ],
+      "end_mm": [
+        6.85,
+        12.0
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "6c85bc92-8ed3-480f-b9f0-61de868cfed8": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        6.85,
+        12.0
+      ],
+      "end_mm": [
+        7.58,
+        12.0
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "c9c785df-e5d1-44af-8529-692bcc93dfb6": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        6.65,
+        9.025
+      ],
+      "end_mm": [
+        6.65,
+        11.8
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    },
+    "fd692835-d366-40bb-937f-1bfee279135a": {
+      "kind": "track",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "start_mm": [
+        6.6,
+        8.975
+      ],
+      "end_mm": [
+        6.65,
+        9.025
+      ],
+      "width_mm": 0.15,
+      "layer": "F.Cu"
+    }
+  },
+  "modified_tracks": {
+    "d4386301-3a60-4cd9-900a-c15e3a7908af": {
+      "before": {
+        "kind": "track",
+        "net": "+3V3",
+        "start_mm": [
+          14.25,
+          9.0
+        ],
+        "end_mm": [
+          14.25,
+          9.9
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "+3V3",
+        "start_mm": [
+          14.3,
+          9.0
+        ],
+        "end_mm": [
+          14.25,
+          9.9
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "1e47dde2-f76c-481c-873a-e86ff3098964": {
+      "before": {
+        "kind": "via",
+        "net": "+3V3",
+        "xy_mm": [
+          8.825,
+          17.3
+        ],
+        "diameter_mm": 0.5,
+        "drill_mm": 0.2
+      },
+      "after": {
+        "kind": "via",
+        "net": "+3V3",
+        "xy_mm": [
+          8.825,
+          17.3
+        ],
+        "diameter_mm": 0.4,
+        "drill_mm": 0.2
+      }
+    },
+    "371f4dcc-52f2-4573-a91e-bd38e1c85b32": {
+      "before": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          15.21,
+          9.0
+        ],
+        "end_mm": [
+          15.21,
+          9.5291
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          15.26,
+          9.0
+        ],
+        "end_mm": [
+          15.21,
+          9.5291
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "897f0fae-148e-4f41-8dbb-0af818b92816": {
+      "before": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          15.21,
+          9.0
+        ],
+        "end_mm": [
+          15.21,
+          7.165
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          15.26,
+          9.0
+        ],
+        "end_mm": [
+          15.21,
+          7.165
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "9ec8e926-12ff-4a43-9521-339e626eba37": {
+      "before": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          10.7,
+          7.925
+        ],
+        "end_mm": [
+          10.7,
+          8.925
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          10.7,
+          7.925
+        ],
+        "end_mm": [
+          10.8,
+          8.925
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "a40fe25d-0036-49a3-a4ed-3675d601ba35": {
+      "before": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          11.225,
+          7.4
+        ],
+        "end_mm": [
+          10.7,
+          7.925
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          11.225,
+          7.3
+        ],
+        "end_mm": [
+          10.7,
+          7.925
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "cf82292d-31fc-4937-9bad-e01d727bf9bd": {
+      "before": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          13.325,
+          10.485
+        ],
+        "end_mm": [
+          13.325,
+          8.95
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          13.325,
+          10.485
+        ],
+        "end_mm": [
+          13.425,
+          8.95
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "d0e50627-82b5-4a98-8c48-3cc8568ebfcc": {
+      "before": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          10.6294,
+          8.9956
+        ],
+        "end_mm": [
+          10.7,
+          8.925
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "GND",
+        "start_mm": [
+          10.6294,
+          8.9956
+        ],
+        "end_mm": [
+          10.8,
+          8.925
+        ],
+        "width_mm": 0.23,
+        "layer": "F.Cu"
+      }
+    },
+    "60228a72-4c00-4fe1-994b-872515a4ecc8": {
+      "before": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          9.15,
+          9.525
+        ],
+        "end_mm": [
+          9.15,
+          8.925
+        ],
+        "width_mm": 0.13,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          9.15,
+          9.525
+        ],
+        "end_mm": [
+          9.25,
+          8.925
+        ],
+        "width_mm": 0.13,
+        "layer": "F.Cu"
+      }
+    },
+    "6d586b4c-b428-4bf6-87a0-c6d1ef101fbe": {
+      "before": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          12.0,
+          9.175
+        ],
+        "end_mm": [
+          11.775,
+          8.95
+        ],
+        "width_mm": 0.4,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          12.0,
+          9.175
+        ],
+        "end_mm": [
+          11.875,
+          8.95
+        ],
+        "width_mm": 0.4,
+        "layer": "F.Cu"
+      }
+    },
+    "82e71f79-3368-4744-972a-38699516eeb8": {
+      "before": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          8.275,
+          6.125
+        ],
+        "end_mm": [
+          7.0,
+          6.125
+        ],
+        "width_mm": 0.4,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          8.275,
+          6.125
+        ],
+        "end_mm": [
+          7.0,
+          6.35
+        ],
+        "width_mm": 0.4,
+        "layer": "F.Cu"
+      }
+    },
+    "860343a0-a7a4-4a55-bf91-fc550e812a52": {
+      "before": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          8.275,
+          6.125
+        ],
+        "end_mm": [
+          8.275,
+          7.4
+        ],
+        "width_mm": 0.4,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "kind": "track",
+        "net": "VM",
+        "start_mm": [
+          8.275,
+          6.125
+        ],
+        "end_mm": [
+          8.275,
+          7.3
+        ],
+        "width_mm": 0.4,
+        "layer": "F.Cu"
+      }
+    }
+  },
+  "all_reference_ids_preserved": true
+}

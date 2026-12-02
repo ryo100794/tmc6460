@@ -1,0 +1,29 @@
+[
+  {
+    "part": "CL10A105KB8NNN",
+    "source_url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+    "dimensions": {
+      "L": "1.60±0.10mm",
+      "W": "0.80±0.10mm",
+      "T": "0.80±0.10mm"
+    }
+  },
+  {
+    "part": "CL10A225KO8NNN",
+    "source_url": "https://product.samsungsem.com/mlcc/CL10A225KO8NNN.do",
+    "dimensions": {
+      "L": "1.60±0.10mm",
+      "W": "0.80±0.10mm",
+      "T": "0.80±0.10mm"
+    }
+  },
+  {
+    "part": "CL10B473KB8NNN",
+    "source_url": "https://product.samsungsem.com/mlcc/CL10B473KB8NNN.do",
+    "dimensions": {
+      "L": "1.60±0.10mm",
+      "W": "0.80±0.10mm",
+      "T": "0.80±0.10mm"
+    }
+  }
+]

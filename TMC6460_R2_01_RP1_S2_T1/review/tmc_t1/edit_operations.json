@@ -1,0 +1,1049 @@
+{
+  "moved": {
+    "C201": {
+      "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772",
+      "before": {
+        "position": [
+          9.6,
+          17.3
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          8.7,
+          17.65
+        ],
+        "rotation": 180.0
+      },
+      "pads_after": {
+        "1": [
+          9.475,
+          17.65
+        ],
+        "2": [
+          7.925,
+          17.65
+        ]
+      }
+    },
+    "C202": {
+      "uuid": "b05ffa87-7b37-4a96-9017-bc9cbb73cdca",
+      "before": {
+        "position": [
+          9.4,
+          18.45
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          10.55,
+          17.45
+        ],
+        "rotation": -90.0
+      },
+      "pads_after": {
+        "1": [
+          10.55,
+          16.675
+        ],
+        "2": [
+          10.55,
+          18.225
+        ]
+      }
+    },
+    "R201": {
+      "uuid": "2d6e549d-7c9d-4a08-84bf-fbedfb8cc045",
+      "before": {
+        "position": [
+          15.45,
+          15.2
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          8.6,
+          16.7
+        ],
+        "rotation": 180.0
+      },
+      "pads_after": {
+        "1": [
+          9.11,
+          16.7
+        ],
+        "2": [
+          8.09,
+          16.7
+        ]
+      }
+    },
+    "C208": {
+      "uuid": "be6f2116-cb34-46e6-b9dc-7a43c60fab1f",
+      "before": {
+        "position": [
+          7.0,
+          6.9
+        ],
+        "rotation": 90.0
+      },
+      "after": {
+        "position": [
+          7.0,
+          7.125
+        ],
+        "rotation": 90.0
+      },
+      "pads_after": {
+        "1": [
+          7.0,
+          7.9
+        ],
+        "2": [
+          7.0,
+          6.35
+        ]
+      }
+    },
+    "C209": {
+      "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9",
+      "before": {
+        "position": [
+          7.325,
+          8.95
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          7.375,
+          8.975
+        ],
+        "rotation": 180.0
+      },
+      "pads_after": {
+        "1": [
+          8.15,
+          8.975
+        ],
+        "2": [
+          6.6,
+          8.975
+        ]
+      }
+    },
+    "C206": {
+      "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643",
+      "before": {
+        "position": [
+          9.75,
+          7.4
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          9.75,
+          7.3
+        ],
+        "rotation": 0.0
+      },
+      "pads_after": {
+        "1": [
+          8.275,
+          7.3
+        ],
+        "2": [
+          11.225,
+          7.3
+        ]
+      }
+    },
+    "C205": {
+      "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36",
+      "before": {
+        "position": [
+          9.925,
+          8.925
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          10.025,
+          8.925
+        ],
+        "rotation": 0.0
+      },
+      "pads_after": {
+        "1": [
+          9.25,
+          8.925
+        ],
+        "2": [
+          10.8,
+          8.925
+        ]
+      }
+    },
+    "C204": {
+      "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025",
+      "before": {
+        "position": [
+          12.55,
+          8.95
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          12.65,
+          8.95
+        ],
+        "rotation": 0.0
+      },
+      "pads_after": {
+        "1": [
+          11.875,
+          8.95
+        ],
+        "2": [
+          13.425,
+          8.95
+        ]
+      }
+    },
+    "C203": {
+      "uuid": "74cfa335-d90e-4cc1-b4a8-b37105e8a164",
+      "before": {
+        "position": [
+          14.73,
+          9.0
+        ],
+        "rotation": 0.0
+      },
+      "after": {
+        "position": [
+          14.78,
+          9.0
+        ],
+        "rotation": 0.0
+      },
+      "pads_after": {
+        "1": [
+          14.3,
+          9.0
+        ],
+        "2": [
+          15.26,
+          9.0
+        ]
+      }
+    }
+  },
+  "removed": [
+    {
+      "uuid": "2194c4a7-284d-4910-b024-04f2b2a03d55",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "98127f30-c1bb-4b5f-b609-81fb079ac140",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "e86c7fbc-c0c4-4018-8237-c2c3f1121772",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "f0f759c4-d2fa-40ac-a9a6-be61f1727939",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "6591fed6-80ed-4594-8ba7-4c5d5d497953",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "via"
+    },
+    {
+      "uuid": "7cbf4404-8c56-589e-a000-006e3b634808",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "via"
+    },
+    {
+      "uuid": "cc6dd53a-ac5c-4a8a-b759-50beca2e96d0",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "d6bdb118-fe20-432b-a7f1-a05cdd201578",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "e5e8c461-cb67-4bd9-ab07-bc1d8a384285",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "fa723108-3d94-497e-abee-6b45e1f7e6a2",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track"
+    },
+    {
+      "uuid": "30d5247f-752d-493a-8cb5-d0773fed9759",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track"
+    },
+    {
+      "uuid": "92b3e533-f4be-4d08-bd0f-6101be1629d8",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track"
+    },
+    {
+      "uuid": "a7993d93-c4c6-4eca-a5f3-925d9789e4d3",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track"
+    },
+    {
+      "uuid": "d51db418-e386-4e73-85e8-58fb28fc48d7",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track"
+    },
+    {
+      "uuid": "f53cfd36-013c-4eb1-88c1-ecec0ec52db9",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track"
+    },
+    {
+      "uuid": "2101ba81-2c7a-4b68-bbb4-30f3707dd142",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track"
+    },
+    {
+      "uuid": "5ba716b0-62d0-4114-ac07-cbf08259e4f4",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track"
+    },
+    {
+      "uuid": "945dbbdc-077b-486b-8eb3-2dabdeb71dd5",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track"
+    },
+    {
+      "uuid": "f175cbc5-405a-428a-ab10-76a9beade3c3",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track"
+    },
+    {
+      "uuid": "2424f0f8-fd2d-45f1-9322-6e31ebb084ee",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "via"
+    },
+    {
+      "uuid": "657cc13d-988c-4223-9ff0-6f596bbc117b",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "via"
+    },
+    {
+      "uuid": "93bdfaf4-563d-4bf4-8fc7-8b85cab48274",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track"
+    },
+    {
+      "uuid": "dd266a97-7865-40de-8b39-70ddd6bb0d78",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track"
+    },
+    {
+      "uuid": "4b613634-3145-4fdb-8952-f88129a8509f",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "kind": "track"
+    },
+    {
+      "uuid": "81ef08bb-7c10-4240-a606-bdbcc5c6e4af",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "kind": "track"
+    },
+    {
+      "uuid": "caab3bb1-aa37-497d-b164-33b8f6b5db69",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "kind": "track"
+    },
+    {
+      "uuid": "46d2264f-4bff-45b3-825d-108a6d4cebdb",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track"
+    },
+    {
+      "uuid": "9d17ed44-8b43-4ca6-b891-547fac110421",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track"
+    },
+    {
+      "uuid": "1c6b8b1e-70f4-49b5-ac75-f85125fa39ec",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "via"
+    },
+    {
+      "uuid": "ca6b0b63-1dac-4b57-a69b-cb9d182642bc",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "via"
+    },
+    {
+      "uuid": "332167b0-76b7-4dbd-81ae-ef4e1a7da092",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track"
+    },
+    {
+      "uuid": "64d293a2-5429-4436-990d-5f6c8f595438",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track"
+    },
+    {
+      "uuid": "f9bdbeb3-c962-4243-b36b-ba757a481419",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track"
+    },
+    {
+      "uuid": "09a78a46-117f-4627-bb12-b44c57587894",
+      "net": "+3V3",
+      "kind": "track"
+    },
+    {
+      "uuid": "7f53b0b2-0d4c-4e8a-b5c4-4ad14ef00d2a",
+      "net": "+3V3",
+      "kind": "track"
+    },
+    {
+      "uuid": "bb4e1887-1741-4a8c-80cf-210ca1cb366b",
+      "net": "+3V3",
+      "kind": "track"
+    },
+    {
+      "uuid": "cdb0b5fb-7efa-4fa8-9b4a-58ddb0267de6",
+      "net": "+3V3",
+      "kind": "track"
+    },
+    {
+      "uuid": "1d14a3ce-db61-4e01-9eb6-50e7fd22a29e",
+      "net": "GND",
+      "kind": "track"
+    },
+    {
+      "uuid": "4b550c8e-ff68-453f-a5d4-3cd73f60293f",
+      "net": "GND",
+      "kind": "track"
+    },
+    {
+      "uuid": "2f7bc304-5563-431b-a558-399e01c46cfa",
+      "net": "GND",
+      "kind": "track"
+    },
+    {
+      "uuid": "51bd6384-0c34-4df2-85a8-37469fab6e78",
+      "net": "GND",
+      "kind": "track"
+    },
+    {
+      "uuid": "a93659bd-4764-41d0-bf7b-4f52da6ee569",
+      "net": "GND",
+      "kind": "track"
+    },
+    {
+      "uuid": "acf1c6ed-166e-4a24-b952-fcd2a25c7d01",
+      "net": "GND",
+      "kind": "track"
+    },
+    {
+      "uuid": "2456c550-9437-4549-aa35-c932e496c9c4",
+      "net": "VM",
+      "kind": "track"
+    }
+  ],
+  "added": [
+    {
+      "uuid": "0896ea2e-1fda-40c9-bba1-b12a418ed996",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        9.75,
+        15.44
+      ],
+      "end": [
+        9.75,
+        17.375
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "df2f4d88-a5d0-4f1e-8ff4-deae0ecec669",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        9.75,
+        17.375
+      ],
+      "end": [
+        9.475,
+        17.65
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "bf707daa-173b-4880-ad66-57820ab64823",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        8.825,
+        17.3
+      ],
+      "end": [
+        9.125,
+        17.3
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "e57a9669-3ecd-4f44-883a-3c91030ce571",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        9.125,
+        17.3
+      ],
+      "end": [
+        9.475,
+        17.65
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "57f02aab-2109-4a1c-99fa-273b1fe85fb6",
+      "net": "+3V3",
+      "kind": "via",
+      "xy": [
+        6.15,
+        16.95
+      ],
+      "diameter": 0.4,
+      "drill": 0.2
+    },
+    {
+      "uuid": "af499db3-5c09-46ff-9f6f-9a3221e5fc17",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        7,
+        17.81
+      ],
+      "end": [
+        7,
+        18.25
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "e0e0c03f-e242-4157-8aee-8b2de59ab3b5",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        7,
+        18.25
+      ],
+      "end": [
+        5.825,
+        18.25
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "d6b17682-f01e-480a-824b-615c3b112b4a",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        5.825,
+        18.25
+      ],
+      "end": [
+        5.825,
+        16.95
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "2c53eddc-e80f-4823-be63-bcacdfbd5077",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        5.825,
+        16.95
+      ],
+      "end": [
+        6.15,
+        16.95
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "604b9f54-6c80-464f-ad12-de1abf8aa946",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        6.15,
+        16.95
+      ],
+      "end": [
+        7.4,
+        16.95
+      ],
+      "width": 0.23,
+      "layer": "In3.Cu"
+    },
+    {
+      "uuid": "20bc78ba-bcdd-4188-b80d-4aa0b41349d0",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        7.4,
+        16.95
+      ],
+      "end": [
+        7.675,
+        16.675
+      ],
+      "width": 0.23,
+      "layer": "In3.Cu"
+    },
+    {
+      "uuid": "298bc826-1420-4f76-a2ed-508acd0cbc9a",
+      "net": "+3V3",
+      "kind": "track",
+      "start": [
+        7.675,
+        16.675
+      ],
+      "end": [
+        7.85,
+        16.675
+      ],
+      "width": 0.23,
+      "layer": "In3.Cu"
+    },
+    {
+      "uuid": "f5c69b86-b5e7-4e40-bb4a-0ced7204be27",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track",
+      "start": [
+        10.25,
+        15.44
+      ],
+      "end": [
+        10.25,
+        16.375
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "62334e0d-c52f-43b5-833d-becfc001846b",
+      "net": "/3  TMC6460 power stage and motor/TMC_1V8",
+      "kind": "track",
+      "start": [
+        10.25,
+        16.375
+      ],
+      "end": [
+        10.55,
+        16.675
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "647d9b06-0c2d-4447-b085-393580f0d474",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track",
+      "start": [
+        9.25,
+        15.44
+      ],
+      "end": [
+        9.25,
+        16.56
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "cf6baeae-79ff-4950-8dcc-ef38b594aadf",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "kind": "track",
+      "start": [
+        9.25,
+        16.56
+      ],
+      "end": [
+        9.11,
+        16.7
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "f60106b4-cda5-4213-90aa-b00e664b893f",
+      "net": "GND",
+      "kind": "via",
+      "xy": [
+        7.6,
+        17.35
+      ],
+      "diameter": 0.4,
+      "drill": 0.2
+    },
+    {
+      "uuid": "774d38c1-7415-4b6a-a2cb-734b9b3bd2c8",
+      "net": "GND",
+      "kind": "track",
+      "start": [
+        7.925,
+        17.65
+      ],
+      "end": [
+        7.6,
+        17.35
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "1bad6831-a809-459b-a4f5-423920e8f74c",
+      "net": "GND",
+      "kind": "via",
+      "xy": [
+        10.725,
+        18.4
+      ],
+      "diameter": 0.4,
+      "drill": 0.2
+    },
+    {
+      "uuid": "5971ffb1-1bb3-4302-98dd-5007a12f3646",
+      "net": "GND",
+      "kind": "track",
+      "start": [
+        10.55,
+        18.225
+      ],
+      "end": [
+        10.725,
+        18.4
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "e9f40655-b466-4bf1-b20d-087b494360d6",
+      "net": "GND",
+      "kind": "via",
+      "xy": [
+        8.4,
+        16.325
+      ],
+      "diameter": 0.4,
+      "drill": 0.2
+    },
+    {
+      "uuid": "0f7a325d-72d1-4801-8ffb-1664932485d0",
+      "net": "GND",
+      "kind": "track",
+      "start": [
+        8.09,
+        16.7
+      ],
+      "end": [
+        8.4,
+        16.39
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "16e90695-4055-4ada-8d2d-c367b078af47",
+      "net": "GND",
+      "kind": "track",
+      "start": [
+        8.4,
+        16.39
+      ],
+      "end": [
+        8.4,
+        16.325
+      ],
+      "width": 0.23,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "938ed3d0-accd-4e6a-8bdf-1c746964b2af",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "via",
+      "xy": [
+        7,
+        7.9
+      ],
+      "diameter": 0.4,
+      "drill": 0.2
+    },
+    {
+      "uuid": "919a6dd3-0842-499b-836e-1ce685bf3cfa",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "via",
+      "xy": [
+        8.35,
+        10.025
+      ],
+      "diameter": 0.4,
+      "drill": 0.2
+    },
+    {
+      "uuid": "c6dca950-c020-4325-907a-49e39f56c8d6",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track",
+      "start": [
+        7,
+        7.9
+      ],
+      "end": [
+        8.35,
+        10.025
+      ],
+      "width": 0.2,
+      "layer": "In3.Cu"
+    },
+    {
+      "uuid": "93d3f417-fa1b-4f98-86ac-078baa7ee812",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track",
+      "start": [
+        8.35,
+        10.025
+      ],
+      "end": [
+        8.25,
+        10.125
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "b44dca67-1bf8-475f-891e-171cb3cbf186",
+      "net": "/3  TMC6460 power stage and motor/VCP",
+      "kind": "track",
+      "start": [
+        8.25,
+        10.125
+      ],
+      "end": [
+        8.25,
+        10.56
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "b9762363-2754-4070-bdda-291a083fd9e5",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "kind": "track",
+      "start": [
+        8.15,
+        8.975
+      ],
+      "end": [
+        7.7,
+        9.425
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "688ff74a-37f6-4471-9219-3f8d9065031b",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "kind": "track",
+      "start": [
+        7.7,
+        9.425
+      ],
+      "end": [
+        7.7,
+        11.1
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "922ab4c8-2171-42bb-8e56-c858ae35915e",
+      "net": "/3  TMC6460 power stage and motor/CPO",
+      "kind": "track",
+      "start": [
+        7.7,
+        11.1
+      ],
+      "end": [
+        7.58,
+        11.5
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "fd692835-d366-40bb-937f-1bfee279135a",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track",
+      "start": [
+        6.6,
+        8.975
+      ],
+      "end": [
+        6.65,
+        9.025
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "c9c785df-e5d1-44af-8529-692bcc93dfb6",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track",
+      "start": [
+        6.65,
+        9.025
+      ],
+      "end": [
+        6.65,
+        11.8
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "090dc016-bb56-45d2-a833-2e7ea0a77f39",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track",
+      "start": [
+        6.65,
+        11.8
+      ],
+      "end": [
+        6.85,
+        12
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "6c85bc92-8ed3-480f-b9f0-61de868cfed8",
+      "net": "/3  TMC6460 power stage and motor/CPI",
+      "kind": "track",
+      "start": [
+        6.85,
+        12
+      ],
+      "end": [
+        7.58,
+        12
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "411ad765-97b3-4203-92b5-24c1b4122755",
+      "net": "VM",
+      "kind": "track",
+      "start": [
+        8.275,
+        7.3
+      ],
+      "end": [
+        9.25,
+        7.3
+      ],
+      "width": 0.4,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "97e57925-43b3-43c2-b267-3d0ffbd313be",
+      "net": "VM",
+      "kind": "track",
+      "start": [
+        9.25,
+        7.3
+      ],
+      "end": [
+        9.25,
+        8.925
+      ],
+      "width": 0.4,
+      "layer": "F.Cu"
+    },
+    {
+      "uuid": "960f6629-d75e-433e-a9b5-16be60cefe0d",
+      "net": "VM",
+      "kind": "track",
+      "start": [
+        6.85,
+        11.425
+      ],
+      "end": [
+        7.85,
+        11.425
+      ],
+      "width": 0.4,
+      "layer": "In3.Cu"
+    },
+    {
+      "uuid": "af8c02a3-8309-423e-9e0c-792fda734fdf",
+      "net": "VM",
+      "kind": "track",
+      "start": [
+        7.85,
+        11.425
+      ],
+      "end": [
+        8.95,
+        10.325
+      ],
+      "width": 0.4,
+      "layer": "In3.Cu"
+    },
+    {
+      "uuid": "e45cbdb2-791d-4bef-a288-d817c62902f5",
+      "net": "VM",
+      "kind": "track",
+      "start": [
+        8.95,
+        10.325
+      ],
+      "end": [
+        8.95,
+        9.7
+      ],
+      "width": 0.4,
+      "layer": "In3.Cu"
+    }
+  ],
+  "baseline_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "pcb_sha256": "bc41e596d8a8995b1993fd8105904cd837559986367285e0069b5780f47a32b6"
+}

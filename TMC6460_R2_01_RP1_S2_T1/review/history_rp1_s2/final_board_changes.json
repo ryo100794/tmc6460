@@ -1,0 +1,229 @@
+{
+  "input": "work/rpfix_adc/adc_final.kicad_pcb",
+  "output": "work/rpfix_project/review/rpfix/final_integrated.kicad_pcb",
+  "removed_tracks": [
+    "aca838e3-d944-5752-9af6-4269485adf6b",
+    "0bdf27f9-dc83-4c1f-8646-9c54cadb432c",
+    "2b1bfd1b-624b-45f6-8f4f-a589babe4ba0",
+    "b15b2771-19c4-4886-b048-95861f735882",
+    "ae8ab697-6e66-410d-83bb-69d0239fac6b",
+    "bb64b21d-269d-4856-a75e-7701f981d6b7"
+  ],
+  "moved_vias": [
+    {
+      "uuid": "bd21a184-ba3a-46ac-9752-6267287b711c",
+      "net": "TMC_EN",
+      "old": [
+        6.82,
+        12.5
+      ],
+      "new": [
+        6.9,
+        12.5
+      ]
+    },
+    {
+      "uuid": "b9c9c8dd-00b6-5ed7-bb21-aa2e81889b71",
+      "net": "BUCK_VIN",
+      "old": [
+        6.3,
+        15.2
+      ],
+      "new": [
+        6.25,
+        14.85
+      ]
+    }
+  ],
+  "silk_to_fab": [
+    {
+      "uuid": "9c57ef01-1ae8-4509-8207-a660168cad72",
+      "ref": "U6"
+    },
+    {
+      "uuid": "ac033069-201e-4429-b9c7-e77805f86ef9",
+      "ref": "U6"
+    },
+    {
+      "uuid": "5cff585c-9671-4170-afdc-314e938fd7ec",
+      "ref": "U6"
+    },
+    {
+      "uuid": "7ec3f599-d075-4c1e-a70f-d22744d75a34",
+      "ref": "U6"
+    },
+    {
+      "uuid": "fd89c87b-c2b8-4161-96b1-cbf63dad7f2a",
+      "ref": "U6"
+    },
+    {
+      "uuid": "0fec4fe2-94af-49db-966b-39b12e6fffbb",
+      "ref": "board"
+    },
+    {
+      "uuid": "5092ce92-2321-4e7d-abf3-88895d3c493b",
+      "ref": "board"
+    },
+    {
+      "uuid": "6b859ab8-8bab-45b4-b562-ce09092b2272",
+      "ref": "board"
+    }
+  ],
+  "duplicate_tracks_removed": [
+    "68eb2d7d-2381-5017-b8fd-e025fe8c1682",
+    "f509badd-794c-542d-81a3-346b23bde538"
+  ],
+  "D303": {
+    "position": [
+      6.25,
+      13.45
+    ],
+    "angle_deg": 90,
+    "old_pads": {
+      "1": [
+        6.3,
+        15.2
+      ],
+      "2": [
+        6.3,
+        13.0
+      ]
+    },
+    "new_pads": {
+      "1": [
+        6.25,
+        14.55
+      ],
+      "2": [
+        6.25,
+        12.35
+      ]
+    },
+    "max_body_mm": [
+      1.8,
+      1.35
+    ]
+  },
+  "new_tracks": [
+    {
+      "type": "track",
+      "net": "VM",
+      "start": [
+        6.25,
+        12.35
+      ],
+      "end": [
+        6.15,
+        12.95
+      ],
+      "width_mm": 0.4,
+      "layer": "F.Cu",
+      "uuid": "593d7438-53fe-44ba-9c54-c2949c6f53a9"
+    },
+    {
+      "type": "track",
+      "net": "VM",
+      "start": [
+        6.15,
+        12.95
+      ],
+      "end": [
+        6.575,
+        11.775
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu",
+      "uuid": "4f0febfb-3e04-4837-a47d-63a98f1d6bc5"
+    },
+    {
+      "type": "track",
+      "net": "VM",
+      "start": [
+        6.575,
+        11.775
+      ],
+      "end": [
+        6.8500000000000005,
+        11.425
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu",
+      "uuid": "b8e796b3-d4c6-4e2e-8c0d-00e79b9f33b8"
+    },
+    {
+      "type": "track",
+      "net": "VM",
+      "start": [
+        6.8500000000000005,
+        11.425
+      ],
+      "end": [
+        8.95,
+        9.7
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu",
+      "uuid": "2456c550-9437-4549-aa35-c932e496c9c4"
+    },
+    {
+      "type": "track",
+      "net": "BUCK_VIN",
+      "start": [
+        6.25,
+        14.55
+      ],
+      "end": [
+        6.25,
+        14.85
+      ],
+      "width_mm": 0.3,
+      "layer": "F.Cu",
+      "uuid": "ce3e04f4-f94a-4615-ac1b-098d4ad92539"
+    },
+    {
+      "type": "track",
+      "net": "BUCK_VIN",
+      "start": [
+        6.25,
+        14.85
+      ],
+      "end": [
+        4.45,
+        15.700000000000001
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu",
+      "uuid": "bd724659-d0a7-438e-a29e-f1bb2f5bdf5d"
+    },
+    {
+      "type": "track",
+      "net": "BUCK_VIN",
+      "start": [
+        4.45,
+        15.700000000000001
+      ],
+      "end": [
+        2.2,
+        15.725000000000001
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu",
+      "uuid": "f85a29bc-8521-4daa-8c09-ed27a61f683b"
+    },
+    {
+      "type": "track",
+      "net": "BUCK_VIN",
+      "start": [
+        2.2,
+        15.725000000000001
+      ],
+      "end": [
+        1.5,
+        15.4
+      ],
+      "width_mm": 0.4,
+      "layer": "In3.Cu",
+      "uuid": "c3e3d28f-b1d2-4308-9eaa-180619319c7d"
+    }
+  ]
+}

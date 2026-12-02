@@ -1,0 +1,16 @@
+TMC6460 R2-01 RP1 S2 T1：PCB修正結果
+
+最終主PCB：cad/TMC6460_R2_01.kicad_pcb
+SHA-256：e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827
+
+確定結果はimplementation_summary.json、before_after_paths.json、native_changes.json、mask_library_sync.json、final_drc.jsonを参照してください。completed_routing.png/svgは実CADから作成した拡大図です。drc_pass*.json、via_candidates*.json等は試行段階の記録であり、最終設計の結果ではありません。
+
+U2の39パッドへ片側0.05mmのF.Mask拡大量を明示し、使用中のRP1_AssemblyライブラリとR2ライブラリを同期しました。銅箔寸法、ピン番号、F.Paste除外は変えていません。C201/C202はGND帰路を近傍GND viaへ短縮し、C202供給は3.745mmから1.359mmへ短縮しました。C201の供給だけは2.243mmから2.324mmとなりますが、GND帰路はEP入口まで約4.939mmだったものを近傍viaまで0.442mmへ短縮しました。
+
+VCP配線は10.196mmから3.094mmへ短縮しました。配置と既実装部品の制約を考慮し、via2本と短いIn3.Cu配線を使用します。CPOは2.977mmから2.729mm、CPIは3.930mmから3.859mmで、両方ともF.Cuのみです。IREFは9.970mmから1.318mmへ短縮し、viaをなくしました。C208のVM側経路は8.671mmから6.920mmとなり、測定経路内のviaをなくしました。
+
+最終nativeDRCには未接続0、電気・マスク違反0がありますが、courtyard重なり116件と既存sliver1件が残ります。DRC0とは表現しません。rootの独立照合では部品本体同士および同面の他部品パッドへの重なりが0件です。ただし保守的な外形モデルは実装工程の公差保証ではありません。
+
+C201、C202、R201、C208に追加したパッド内・パッド端viaは0.40mm径/0.20mmドリルです。手実装ICの既存EP viaとともに、充填、平坦化、銅蓋を見積条件へ含めてください。最終基板の熱、回生電圧、EMC、連続電流は実機未評価です。
+
+再生成スクリプトapply_t1.pyは元snapshotから再構成する作業用スクリプトです。実行すると別途適用した手マスクguideの変更前へ戻るため、完成後の主PCBに無条件で再実行しないでください。再生成する場合は最後にstencil/regenerate/apply_stencil_outline.pyを適用し、nativeDRC、同面の本体/パッド、ステンシル輪郭を再照合してください。

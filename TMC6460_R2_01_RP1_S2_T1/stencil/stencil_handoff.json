@@ -1,0 +1,186 @@
+{
+  "status": "COMPLETE FOR REVIEW AND QUOTATION; NOT FOR MANUFACTURE",
+  "revision": "RP1_S2_T1_MANUAL_STENCIL",
+  "source_pcb": "../cad/TMC6460_R2_01.kicad_pcb",
+  "source_snapshot": "source_snapshot.kicad_pcb",
+  "final_source_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "rebuild_command": "/usr/bin/python3 regenerate/build_manual_stencil.py --board source_snapshot.kicad_pcb --out regenerated",
+  "validate_command": "/usr/bin/python3 regenerate/validate_notched_stencil.py --out regenerated",
+  "apply_command_for_future_placement_changes_only": "/usr/bin/python3 regenerate/apply_stencil_outline.py --input FUTURE_INPUT.kicad_pcb --output FUTURE_WITH_GUIDE.kicad_pcb",
+  "scripts": [
+    "regenerate/apply_stencil_outline.py",
+    "regenerate/stencil_outline.py",
+    "regenerate/build_manual_stencil.py",
+    "regenerate/augment_stencil.py",
+    "regenerate/validate_notched_stencil.py"
+  ],
+  "supporting_baseline": "regenerate/baseline_stencil_geometry.json (historical comparison only; not current fabrication data)",
+  "provided_changes": [
+    "Each of nine EP windows per pattern is now a 0.95 x 1.55 mm rounded rectangle with R0.05 mm corners. Centers, orientation, 0.30 mm webs and all 38 peripheral apertures remain unchanged.",
+    "Exact rounded EP open area is 13.233185834705768 mm2 per pattern, giving 64.74841195253939% coverage. The 0.10 mm foil and all aperture area ratios exceed the general ADI threshold of 0.66.",
+    "The updated local plate spans 8.4 x 6.4 mm and has 14 vertices, including southeast, west and C202 south reliefs. The south relief spans X9.850..11.250 mm and Y16.000..16.200 mm.",
+    "The latest C1 delivery intent is retained: quote one 100 x 100 x 0.10 mm panel with four identical patterns, cut and deliver four fully separated pieces, edge finishing and protective packing included. Old C1 rectangular geometry and old EP windows are superseded.",
+    "All 76 fitted top-side parts are checked using manufacturer maximum bodies where verified, otherwise conservative envelopes, actual native pads and pads expanded by 0.10 mm per edge as a nominal fillet assumption.",
+    "Native, Gerbers, four-piece and one-piece DXFs, CSV, geometry JSON, README, three-page PDF and both inner ZIPs are synchronized; the factory U2 paste exclusion is retained."
+  ],
+  "expected_final_contour_board_mm": [
+    [
+      6.8,
+      9.8
+    ],
+    [
+      15.2,
+      9.8
+    ],
+    [
+      15.2,
+      15.53
+    ],
+    [
+      14.52,
+      15.53
+    ],
+    [
+      14.52,
+      16.2
+    ],
+    [
+      11.25,
+      16.2
+    ],
+    [
+      11.25,
+      16.0
+    ],
+    [
+      9.85,
+      16.0
+    ],
+    [
+      9.85,
+      16.2
+    ],
+    [
+      6.8,
+      16.2
+    ],
+    [
+      6.8,
+      14.45
+    ],
+    [
+      7.025,
+      14.45
+    ],
+    [
+      7.025,
+      12.45
+    ],
+    [
+      6.8,
+      12.45
+    ]
+  ],
+  "ep_coverage_percent": 64.74841195253939,
+  "clearances": {
+    "minimum_aperture_to_local_trim_mm": 0.17999999999999972,
+    "minimum_fitted_body_clearance_mm": 0.09500000000000064,
+    "minimum_fitted_pad_clearance_mm": 0.15000000000000036,
+    "minimum_assumed_fillet_clearance_mm": 0.05000000000000071,
+    "C202_pad_to_complete_contour_mm": 0.22500000000000142,
+    "C202_assumed_fillet_to_complete_contour_mm": 0.125,
+    "whole_board_minimum_fillet_reference": "R205",
+    "minimum_body_envelope_reference": "C204",
+    "minimum_body_envelope_basis": "C204 uses conservative native courtyard bounds, not a verified maximum-body specification.",
+    "distance_definition": "Part and aperture distances are shortest Euclidean distances to the complete local contour, not only a chosen straight edge. Nominal notch design offsets are separately recorded.",
+    "fillet_assumption": "Rectangular pad envelopes are expanded by 0.10 mm per edge for a conservative nominal fillet allowance. This is an engineering assumption, not a measured or supplier-guaranteed fillet limit."
+  },
+  "cut_quote_delivery_scope": "Four completely separated notched local plates from one source panel; cutting, edge finishing and protective packing requested for quotation.",
+  "cut_quote_provenance": "regenerate/cut_quote_scope.json",
+  "geometry_validation_checks": 287,
+  "geometry_validation_status": "PASS",
+  "pdf_visual_review": {
+    "status": "PASS",
+    "pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "method": "Final three-page PDF rendered with Poppler at 1800 pixels; each page visually inspected for geometry, current source hash, rounded EP windows, updated C202 and whole-contour clearances, readable notes and clipping.",
+    "pdf_sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976",
+    "rendered_page_sha256": {
+      "1": "0d86296b21660e455c5ff40358c30aaf948c9547373afa63d3007e82c234db43",
+      "2": "345c1a825acee3b6305c0642a81cde585a2c12e06802b4fb44faba8dc57c1ece",
+      "3": "7fac7d6930269ea67f85438e2b051b3a2eeb7d80a00bd6221db0bd87d8cf6fef"
+    }
+  },
+  "main_guide_patch_record": "regenerate/outline_patch.json",
+  "outline_patch_history_note": "outline_patch_history.json explicitly separates the superseded RP1 S2 record from the current T1 pointer. regenerate/outline_patch.json is the current guide edit performed by the PCB owner.",
+  "report": "../review/tmc_t1_stencil/change_and_validation.json",
+  "limitations": [
+    "These clearances are nominal shortest distances to the full contour. Solder-fillet extension of 0.10 mm is an engineering assumption, not a manufacturer or assembler tolerance.",
+    "Assembly placement, cut kerf/tolerance, edge quality, foil flatness, microscope alignment and holder repeatability are not qualified by geometric checks.",
+    "The nine EP vias require nonconductive epoxy fill, planarization and copper caps; the physical manufactured finish is not yet verified.",
+    "General ADI QFN assembly guidance supports rounded EP windows and the area ratios. This is not TMC6460-specific solder-process qualification.",
+    "Custom notched-piece cutting and its complete price have not been accepted or quoted by a supplier. Historical USD 3.10 uncut-panel and conditional cut-charge indications are not a confirmed T1 total."
+  ],
+  "orders_placed": false,
+  "supplier_quote_obtained": false,
+  "expected_final_placement_xy_rotation": {
+    "R201": [
+      8.6,
+      16.7,
+      180.0
+    ],
+    "R205": [
+      15.45,
+      16.0,
+      0.0
+    ],
+    "C201": [
+      8.7,
+      17.65,
+      180.0
+    ],
+    "C202": [
+      10.55,
+      17.45,
+      -90.0
+    ],
+    "C203": [
+      14.78,
+      9.0,
+      0.0
+    ],
+    "C204": [
+      12.65,
+      8.95,
+      0.0
+    ],
+    "C205": [
+      10.025,
+      8.925,
+      0.0
+    ],
+    "C206": [
+      9.75,
+      7.3,
+      0.0
+    ],
+    "C208": [
+      7.0,
+      7.125,
+      90.0
+    ],
+    "C209": [
+      7.375,
+      8.975,
+      180.0
+    ],
+    "D303": [
+      6.25,
+      13.45,
+      90.0
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_sha256": "f5d555a7ef7f2e76c286726f2792134843ebfc6c5eb984229aea7c3833b62749",
+  "output_sha256": "e4742c8ad81e979eecbf04c5528dd03b9c2797eb6cda2bf4a8924feb31cb6f35",
+  "all_native_formulas_unchanged": true,
+  "native_validation_unchanged": true,
+  "conditional_format_unchanged": true,
+  "styles_xml_unchanged": true,
+  "estimate_row_heights_unchanged": true,
+  "parts_frozen_panes_unchanged": true,
+  "visual_review": "Summary, PCB conditions, stencil conditions and parts header rendered and reviewed. No clipped figures or notes.",
+  "calculation_engine": "Artifact Tool. Native Excel application was not run.",
+  "price_research_performed": false,
+  "uploads_performed": false,
+  "orders_placed": false
+}

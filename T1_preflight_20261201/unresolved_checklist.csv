@@ -1,0 +1,13 @@
+ID,対象,公式照合結果,不足証拠,判定,根拠URL
+PCB-01,積層,JLC06161H-3313 6層 外35um 内15.2um PP 0.0994/0.1088/0.0994 core 0.55x2 とT1一致,同一GerberでのCAM指定積層と実仕上がり厚/材料の確認,公開仕様一致・個別保留,https://jlcpcb.com/impedance
+PCB-02,ENIG/POFV,6層ENIGと樹脂充填銅蓋は公式対応,指定箇所の充填対象と銅蓋/平坦化の個別受入,公開対応・個別保留,https://jlcpcb.com/help/article/via-in-pad-pofv-guide
+PCB-03,0.40/0.20 mmビア,環状幅0.10mm アスペクト比8:1 POFV一般範囲内 最小穴0.20mm,41箇所の小径条件のCAM受入および追加費用,公開範囲内・個別保留,https://jlcpcb.com/blog/via-in-pad-design-deep-dive
+PCB-04,90Ω差動,6層±10%のサービスあり T1 W/G 0.14/0.14及び0.13/0.14mm,同一積層でのインピーダンス承認と検査条件・局所不連続・実仕上がり銅厚,保留,https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator
+PCB-05,銅箔スリバー,前回記録の1件を維持,同版の製造受入（今回DRC再実行なし）,保留,https://jlcpcb.com/capabilities/pcb-capabilities
+CPL-01,Q301 C6225451,新規DBの全8パッドとメーカーD/G/S対応が整合 270度候補,実装機ゼロ方向・中心及びEP差0.063634mmの受入とカタログWave Soldering表記の整合,候補のみ,https://www.diodes.com/datasheet/download/DMT6012LFDF.pdf
+CPL-02,R201 C2080681,TE 60.4kΩ 0.1% 0402 2端子の部品とCコードは一致,EasyEDA新規APIは404後timeout 登録パッドと機械中心未取得,保留,https://jlcpcb.com/partdetail/TEConnectivity-CPF0402B60K4E1/C2080681
+CPL-03,J1 C5143397,新規DBで16物理ランドを照合 270度・GCT信号と合致,DB原点差X+1.427503mmが機械中心補正を意味する証拠なし,現座標保持・候補のみ,https://gct.co/files/drawings/usb4110.pdf
+CPL-04,J4 C5143489,新規DB信号8・固定タブ2と現CAD対応 90度候補,実装機ゼロ方向と中心 原点差X-0.149316mm,候補のみ,https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf
+CPL-05,J5 C594379,新規DB信号3・固定タブ2と現CAD対応 180度候補,実装機ゼロ方向と中心 原点差Y-0.149493mm,候補のみ,https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf
+PCBA-06,既存残件,今回指定外は再監査しない,前回の他の回転・外形差・実装間隔116件及び在庫・ロス・料金受入,保留,https://drive.google.com/file/d/1VSCPlxnwYT5q7qEHouBwjqiYjZ6uWZIh/view
+STENCIL-01,手実装箔,工場用ペーストと分離済み,切欠きなし・離隔・工具余裕成立及び加工費,独立保留,https://drive.google.com/file/d/18SnAdjf_2sxrlZAfbak2OCwqOC8EKpoT/view

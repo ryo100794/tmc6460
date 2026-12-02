@@ -1,0 +1,214 @@
+{
+  "retrieved_on": "2026-11-30",
+  "selected_sources": [
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/lm74700-q1.pdf",
+      "manufacturer": "Texas Instruments",
+      "part": "LM74700-Q1",
+      "revision": "SNOSD17G, December2020",
+      "url": "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+      "search_ref": "turn315095069view1",
+      "sections": "p3 DBV pins; p5 voltage limits; pp6-7 electrical; p17 capacitances; p22 ORing; p23 layout",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 2657068,
+      "sha256": "e16b3a8c0023201fafa5825436f5f2dd6f885b92b84e65602b3f50d741c58b6f",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/DMT6012LFDF.pdf",
+      "manufacturer": "Diodes Incorporated",
+      "part": "DMT6012LFDF-7",
+      "revision": "DS41142Rev4-2, February2020",
+      "url": "https://www.diodes.com/assets/Datasheets/DMT6012LFDF.pdf",
+      "search_ref": "turn652784761view0",
+      "sections": "p1 bottom-view pinout; p3 ratings/electrical; pp4-5 typical characteristics; p7 land pattern",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 497376,
+      "sha256": "3da4b5fe0ae65aad5ef3a77173b2d64185ac84bda54c389ce8963171ae90c349",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/NX3020NAKW.pdf",
+      "manufacturer": "Nexperia",
+      "part": "NX3020NAKW,115",
+      "revision": "29October2013, Nexperia branding2017",
+      "url": "https://assets.nexperia.com/documents/data-sheet/NX3020NAKW.pdf",
+      "search_ref": "turn426356149view0",
+      "sections": "p2 pins; p5 IDSS; p6 Ron/Ciss/Qg",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 729784,
+      "sha256": "592b7730aa058920768883d6b73815126a4fa705f936ccb4a2d97fbd448b1227",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/rb751s40t1-d.pdf",
+      "manufacturer": "onsemi",
+      "part": "RB751S40T1G",
+      "revision": "Rev9, July2024",
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/rb751s40t1-d.pdf",
+      "search_ref": "turn326964516search45",
+      "sections": "p1 pins; p2 Vf/leakage/capacitance",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 210035,
+      "sha256": "7a291a496ac54f22d29eee5f1c3e8e0d742791eb7602ad88c86dafc51f1e4ed1",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/PMEG4010CEJ.pdf",
+      "manufacturer": "Nexperia",
+      "part": "PMEG4010CEJ,115",
+      "revision": "1October2022",
+      "url": "https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf",
+      "search_ref": "turn472103818view0",
+      "sections": "p1 pins; p2 thermal/current ratings; p3 electrical",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 248222,
+      "sha256": "378861b96f1aa490dca0818999999db0b460da2441fb7170b3c75699c156524f",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/tpd1e10b06.pdf",
+      "manufacturer": "Texas Instruments",
+      "part": "TPD1E10B06DPYR",
+      "revision": "SLLSEB1G, August2024",
+      "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+      "search_ref": "turn418971158view0",
+      "sections": "p3 pins; p4 5.5V operation; p5 clamp; p11 layout; DPY0002A package drawing",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 2368946,
+      "sha256": "62f83175c720f1b81789501a5b895f9ea5817647bf5bd639ee39bfbfebb43db3",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/ap63200.pdf",
+      "manufacturer": "Diodes Incorporated",
+      "part": "AP63200WU-7",
+      "revision": "DS41326Rev3-2, November2024",
+      "url": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
+      "search_ref": "turn431757698view0",
+      "sections": "p4 input3.8..32V; p5 CCM FB0.792..0.808V and soft-start4ms typical",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 1226090,
+      "sha256": "ef99daa3789d835bc025dfcb4c605c5c2e6d3e7223e86d40b33e6b497ea5a722",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/CL10B224KB8NNN_spec.pdf",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "part": "CL10B224KB8NNNC",
+      "revision": "Issued30August2021",
+      "url": "https://product.samsungsem.com/mlcc/CL10B224KB8NNN.do",
+      "search_ref": "turn903823885view0",
+      "sections": "pp1-2 dimensions/tolerance/X7R; officialPOST/part/download.do masterKey=CL10B224KB8NNN&type=specsheet",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 3012174,
+      "sha256": "ad5a9d77d80c7c214965bb24b485816b7619deee1856fd464cd9b3c65fe5e1d7",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/CL21A226MOQNNN_spec.pdf",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "part": "CL21A226MOQNNNE",
+      "revision": "Issued13November2025",
+      "url": "https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do",
+      "search_ref": "turn903823885view1",
+      "sections": "pp1-2 dimensions/tolerance/X5R; officialPOST/part/download.do masterKey=CL21A226MOQNNN&type=specsheet; currentpage NRND",
+      "classification": "selected_primary_manufacturer_source",
+      "bytes": 3029364,
+      "sha256": "7e3311b51d8eecd5248cb47998b579c426109291d53d8d9c6494e842cc4f5f58",
+      "download_status": "saved"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/inputs/rp2350_datasheet.pdf",
+      "manufacturer": "Raspberry Pi",
+      "part": "RP2354A/RP2350",
+      "revision": "Release9,build19November2026",
+      "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+      "sections": "p1332 ADC0pin40; p1335 GPIO abs; p1336 leakage; pp1358-1359 E9;12.4.3 ADC",
+      "classification": "parent_retrieved_primary_manufacturer_source"
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/samsung_CL10B224_curves.json",
+      "url": "https://product.samsungsem.com/mlcc/CL10B224KB8NNN.do",
+      "classification": "typical_reference_only",
+      "notes": "Manufacturerembedded datasheetData; sortpoints numerically before interpolation. HTMLsnapshot also saved."
+    },
+    {
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/samsung_CL21A226_curves.json",
+      "url": "https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do",
+      "classification": "typical_reference_only",
+      "notes": "Manufacturerembedded datasheetData; sortpoints numerically before interpolation. HTMLsnapshot also saved."
+    }
+  ],
+  "catalog_references": [
+    {
+      "ref": "D303",
+      "part": "PMEG4010CEJ,115",
+      "lcsc": "C50704",
+      "url": "https://www.lcsc.com/product-detail/C50704.html"
+    },
+    {
+      "ref": "R120",
+      "part": "0402WGF2203TCE",
+      "lcsc": "C25767",
+      "url": "https://www.lcsc.com/product-detail/C25767.html"
+    },
+    {
+      "ref": "C120",
+      "part": "CL05B103KB5NNNC",
+      "lcsc": "C15195",
+      "url": "https://jlcpcb.com/partdetail/C15195"
+    },
+    {
+      "ref": "U7",
+      "part": "LM74700QDBVRQ1",
+      "lcsc": "C2941042",
+      "url": "https://www.lcsc.com/product-detail/C2941042.html"
+    },
+    {
+      "ref": "Q301",
+      "part": "DMT6012LFDF-7",
+      "lcsc": "C6225451",
+      "url": "https://www.lcsc.com/product-detail/C6225451.html"
+    },
+    {
+      "ref": "C308",
+      "part": "CL05B104KB5NNNC",
+      "lcsc": "C960916",
+      "url": "https://www.lcsc.com/product-detail/C960916.html"
+    },
+    {
+      "ref": "C309",
+      "part": "CL10B224KB8NNNC",
+      "lcsc": "C64705",
+      "url": "https://www.lcsc.com/product-detail/C64705.html"
+    },
+    {
+      "ref": "D304",
+      "part": "TPD1E10B06DPYR",
+      "lcsc": "C48260",
+      "url": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    {
+      "ref": "Q101",
+      "part": "NX3020NAKW,115",
+      "lcsc": "C454978",
+      "url": "https://www.lcsc.com/product-detail/C454978.html"
+    },
+    {
+      "ref": "D102",
+      "part": "RB751S40T1G",
+      "lcsc": "C232576",
+      "url": "https://www.lcsc.com/product-detail/C232576.html"
+    }
+  ],
+  "not_selected_documents": {
+    "lm73100.pdf": "Rejected OUT-IN21V vs existing24.4V case",
+    "adg7421f.pdf": "Notselected;VTtypical and internalrailclamp transient",
+    "adg4612_4613.pdf": "Notselectedalternative",
+    "NX3020NAKW-Q.pdf": "Qversion notselected;donotmixitsratingswithnon-Qpart",
+    "DMN6075S.pdf": "SOT23selection superseded byDMT6012forboardarea",
+    "DMN6040SFDE.pdf": "Notselectedalternative",
+    "DMT6016LFDF.pdf": "Notselectedalternative"
+  }
+}

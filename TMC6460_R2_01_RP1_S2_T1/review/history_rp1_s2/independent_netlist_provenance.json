@@ -1,0 +1,19 @@
+{
+  "command": [
+    "kicad-cli",
+    "sch",
+    "export",
+    "netlist",
+    "--format",
+    "kicadxml",
+    "--output",
+    "/workspace/scratch/46fe8e443577/work/rpfix_regulator/final_independent.net.xml",
+    "/workspace/scratch/46fe8e443577/work/rpfix_project/output/cad/TMC6460_R2_01.kicad_sch"
+  ],
+  "source": "/workspace/scratch/46fe8e443577/work/rpfix_project/output/cad/TMC6460_R2_01.kicad_sch",
+  "source_sha256": "2e878134be18e9b66abb05cb7194d1589575e1a9812862d8cb28354f1d47c59d",
+  "stdout": "Warning: schematic has annotation errors, please use the schematic editor to fix them\n",
+  "stderr": "",
+  "exit_code": 0,
+  "netlist_sha256": "8a5f3eada93ec2fd46df52945ce6fcabdc0ed26a14ed1595020542572c6c7606"
+}

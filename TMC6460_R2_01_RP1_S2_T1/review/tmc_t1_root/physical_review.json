@@ -1,0 +1,22 @@
+{
+  "body_intersections": [],
+  "body_other_pad_intersections": [],
+  "clearances_at_or_below_0p15mm": [
+    {
+      "a": "R105",
+      "b": "L101",
+      "gap_mm": 0.125
+    },
+    {
+      "a": "U3",
+      "b": "L301",
+      "gap_mm": 0.1
+    },
+    {
+      "a": "U3",
+      "b": "C301",
+      "gap_mm": 0.1
+    }
+  ],
+  "method": "Transform the verified RP1/S2 conservative body envelopes with native new placements; compare independently to actual native pad bounding boxes. Placement/process tolerance is not certified."
+}

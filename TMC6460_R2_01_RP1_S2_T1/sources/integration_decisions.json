@@ -1,0 +1,16 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "native_baseline": "Drive RP1 S2 design package; SHA256 178372056047a522bf2db6a4f9974030c475edd00f73427fd8f7c31828df6dc6",
+  "final_native_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "parallel_cpl_review": "2026-11-30T03:48:11.750Z separate 75-placement catalog rotation review retained; XY regenerated for T1; factory acceptance pending",
+  "parallel_cost_review": "2026-11-30T04:09:53.967Z latest separate workbook reviewed and T1 conditions preserved; no new accepted price",
+  "parallel_stencil_review": "2026-11-30T04:10:03.998Z CUT-QUOTE-C2 fixed earlier rectangle to the old RP1 S2 ten-vertex contour. No new operational requirement beyond the current T1 fourteen-vertex rounded-window stencil was found.",
+  "parallel_review_pdf": "2026-11-30T04:09:57.447Z adds two stencil-fit/cutting pages to the existing six-page RP1 review. Referenced PCB remains 0e23f170..., so its old positions, 10-vertex contour, 0.155-mm metal edge and rectangular EP windows are not used as T1 geometry.",
+  "silkscreen_and_native_base_revision": "Original RP1 physical silkscreen/title-block revision retained. The integrated T1 package, generated documents, export filenames, source hash and manifest identify this change set.",
+  "authoritative_current_geometry": [
+    "cad/TMC6460_R2_01.kicad_pcb",
+    "stencil/TMC6460_R2_01_manual_stencil_geometry.json"
+  ],
+  "old_versions_not_overwritten": true,
+  "order_placed": false
+}

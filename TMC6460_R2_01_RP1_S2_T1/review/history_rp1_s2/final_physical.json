@@ -1,0 +1,184 @@
+{
+  "board": "output/cad/TMC6460_R2_01.kicad_pcb",
+  "footprint_count": 84,
+  "confirmed_body_intersections": [],
+  "body_clearances_at_or_below_0p15mm": [
+    {
+      "a": "R103",
+      "b": "C202",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "C206",
+      "b": "C205",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "R105",
+      "b": "L101",
+      "gap_mm": 0.125
+    },
+    {
+      "a": "U3",
+      "b": "L301",
+      "gap_mm": 0.1
+    },
+    {
+      "a": "U3",
+      "b": "C301",
+      "gap_mm": 0.1
+    }
+  ],
+  "max_body_over_other_pad_boxes": [],
+  "stencil_rectangle_mm": [
+    6.8,
+    9.8,
+    15.2,
+    16.2
+  ],
+  "near_stencil": [
+    {
+      "ref": "C304",
+      "kind": "body",
+      "gap_mm": 0.475
+    },
+    {
+      "ref": "R106",
+      "kind": "body",
+      "gap_mm": 0.225
+    },
+    {
+      "ref": "R106:1",
+      "kind": "pad",
+      "net": "+3V3",
+      "gap_mm": 0.18
+    },
+    {
+      "ref": "R106:2",
+      "kind": "pad",
+      "net": "/6  RP2354A clock / boot / debug / analog/RUN",
+      "gap_mm": 0.18
+    },
+    {
+      "ref": "C209",
+      "kind": "body",
+      "gap_mm": 0.375
+    },
+    {
+      "ref": "D303",
+      "kind": "body",
+      "gap_mm": -0.125
+    },
+    {
+      "ref": "D303:1",
+      "kind": "pad",
+      "net": "BUCK_VIN",
+      "gap_mm": 0.3
+    },
+    {
+      "ref": "D303:2",
+      "kind": "pad",
+      "net": "VM",
+      "gap_mm": 0.3
+    },
+    {
+      "ref": "R201",
+      "kind": "body",
+      "gap_mm": -0.275
+    },
+    {
+      "ref": "R201:1",
+      "kind": "pad",
+      "net": "/3  TMC6460 power stage and motor/IREF",
+      "gap_mm": -0.53
+    },
+    {
+      "ref": "C401",
+      "kind": "body",
+      "gap_mm": 0.225
+    },
+    {
+      "ref": "C401:1",
+      "kind": "pad",
+      "net": "+3V3",
+      "gap_mm": 0.19
+    },
+    {
+      "ref": "C401:2",
+      "kind": "pad",
+      "net": "GND",
+      "gap_mm": 0.19
+    },
+    {
+      "ref": "Y101",
+      "kind": "body",
+      "gap_mm": 0.35
+    },
+    {
+      "ref": "Y101:1",
+      "kind": "pad",
+      "net": "/6  RP2354A clock / boot / debug / analog/XIN",
+      "gap_mm": 0.25
+    },
+    {
+      "ref": "Y101:2",
+      "kind": "pad",
+      "net": "GND",
+      "gap_mm": 0.25
+    },
+    {
+      "ref": "R204",
+      "kind": "body",
+      "gap_mm": 0.225
+    },
+    {
+      "ref": "R204:1",
+      "kind": "pad",
+      "net": "/4  RP2354A to TMC6460 / encoder/TMC_EN",
+      "gap_mm": 0.18
+    },
+    {
+      "ref": "R204:2",
+      "kind": "pad",
+      "net": "GND",
+      "gap_mm": 0.18
+    },
+    {
+      "ref": "R205",
+      "kind": "body",
+      "gap_mm": -0.275
+    },
+    {
+      "ref": "R205:1",
+      "kind": "pad",
+      "net": "+3V3",
+      "gap_mm": -0.52
+    },
+    {
+      "ref": "C105",
+      "kind": "body",
+      "gap_mm": 0.475
+    },
+    {
+      "ref": "C105:2",
+      "kind": "pad",
+      "net": "GND",
+      "gap_mm": 0.25
+    },
+    {
+      "ref": "C205",
+      "kind": "body",
+      "gap_mm": 0.4
+    },
+    {
+      "ref": "C204",
+      "kind": "body",
+      "gap_mm": 0.375
+    }
+  ],
+  "notes": [
+    "Maximum-body models include conservative estimates. Basis is stored per component, so nominal-only connectors are not falsely certified.",
+    "Body/pad box intersection does not prove a physical part collision: exposed copper can lie below a connector shield or a neighboring package; inspect actual leads and net.",
+    "No placement/registration/edge-cut tolerance has been deducted from margins."
+  ]
+}

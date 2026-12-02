@@ -1,0 +1,10 @@
+{
+  "adopted_from": "CUT-QUOTE-C1 Drive attachment updated 2026-11-30 03:45 UTC",
+  "source_archive_name": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip",
+  "source_archive_sha256": "e209fbfc01ced05837d1bc9d37f19c6c5d7e774734a682da59cfef8d9fde7e91",
+  "source_geometry_sha256": "74818269cab0697595c7adbc04be2b4641115df29619d4abacdedb218b8fbd11",
+  "adopted_scope": "One 100 x 100 x 0.10 mm source panel, four completely separated finished pieces, one use plus three spares; include cutting, edge finishing and protective packing in quotation.",
+  "geometry_supersession": "C1 used older rectangular local outlines. T1 replaces them with current PCB-derived notched outlines and rounded EP apertures. C1 geometry, its border dimension and its old EP coverage are not reused.",
+  "quote_obtained": false,
+  "order_placed": false
+}

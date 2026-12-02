@@ -1,0 +1,16 @@
+{
+  "source_sha256": "cab8cae23ae44fbe26998ecfd62be8250f5ab33ffae152b1d036daec0db8fb1d",
+  "output_sha256": "b2baab4a6d57f84a7c1cccafd251f0c9afd1355a25345fd94ce848f281309047",
+  "all_native_formulas_unchanged": true,
+  "native_validation_unchanged": true,
+  "conditional_format_unchanged": true,
+  "styles_xml_unchanged": true,
+  "estimate_row_heights_unchanged_except_68_69": true,
+  "row_height_change": "Rows 68 and 69: 36 to 54 pt to show T1 distances and their uncertainty without clipping.",
+  "parts_frozen_panes_unchanged": true,
+  "visual_review": "Summary, PCB conditions, stencil conditions and parts header rendered and reviewed. No clipped figures or notes.",
+  "calculation_engine": "Artifact Tool. Native Excel application was not run.",
+  "price_research_performed": false,
+  "uploads_performed": false,
+  "orders_placed": false
+}

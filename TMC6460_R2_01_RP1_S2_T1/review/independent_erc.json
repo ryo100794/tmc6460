@@ -1,0 +1,49 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T13:04:16+0900",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c",
+            "violations": []
+        },
+        {
+            "path": "/2  Power input and 3.3 V buck/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59",
+            "violations": []
+        },
+        {
+            "path": "/3  TMC6460 power stage and motor/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/a48588d5-7522-586c-b9ff-43b963cc5708",
+            "violations": []
+        },
+        {
+            "path": "/4  RP2354A to TMC6460 / encoder/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/6c07378b-c938-5edf-871f-145213b32995",
+            "violations": []
+        },
+        {
+            "path": "/5  RP2354A supplies and internal regulator/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/7049f084-4529-5057-9d99-16583932cc95",
+            "violations": []
+        },
+        {
+            "path": "/6  RP2354A clock / boot / debug / analog/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/f495665d-d709-5b64-a455-9702be86ebc0",
+            "violations": []
+        },
+        {
+            "path": "/7  USB-C interface/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/199f594b-bcbf-5931-8753-bc72004bfe7f",
+            "violations": []
+        },
+        {
+            "path": "/8  RS-485 interface/",
+            "uuid_path": "/279da3c5-1502-5a78-a8ff-cd2f0ececb7c/697dd174-3460-57f3-8acf-6e409cb1541c",
+            "violations": []
+        }
+    ],
+    "source": "TMC6460_R2_01.kicad_sch"
+}

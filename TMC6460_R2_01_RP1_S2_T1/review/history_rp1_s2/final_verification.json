@@ -1,0 +1,66 @@
+{
+  "revision": "R2-01 RP1 S2",
+  "source_pcb_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "schematic_component_count": 84,
+  "pcb_component_count": 84,
+  "manifest_component_count": 84,
+  "connected_net_count": 59,
+  "unique_numbered_pin_count": 308,
+  "physical_numbered_pad_count": 315,
+  "pin_mapping_errors": [],
+  "net_partition_errors": [],
+  "erc_violation_count": 0,
+  "drc_counts_by_type": {
+    "courtyards_overlap": 118,
+    "copper_sliver": 1
+  },
+  "unexpected_drc_violations": [],
+  "native_schematic_parity_count": 0,
+  "unconnected_count": 0,
+  "board_outline_mm": [
+    0.0,
+    0.0,
+    22.0,
+    32.0
+  ],
+  "copper_layers": 6,
+  "rear_contacts": {
+    "TP1": [
+      8.0,
+      30.0
+    ],
+    "TP2": [
+      10.0,
+      30.0
+    ],
+    "TP3": [
+      12.0,
+      30.0
+    ],
+    "TP4": [
+      14.0,
+      30.0
+    ]
+  },
+  "rear_contacts_unchanged": true,
+  "factory_paste_exclusion_errors": [],
+  "assembly_counts": {
+    "JLCPCB": 75,
+    "PCB_ONLY": 5,
+    "HAND": 3,
+    "DNP": 1
+  },
+  "all_jlc_parts_on_front": true,
+  "track_count": 859,
+  "via_count": 193,
+  "duplicate_track_uuids": [],
+  "body_intersections": [],
+  "body_other_pad_intersections": [],
+  "manufacturing_release": false,
+  "notes": [
+    "Courtyard overlaps are retained as native DRC findings; a body model does not waive assembly courtyards.",
+    "Nominal and conservative body envelopes do not certify supplier placement, mold flash or stencil-cut tolerances.",
+    "The copper-sliver warning, if present, remains visible for CAM review."
+  ],
+  "digital_design_checks_pass": true
+}

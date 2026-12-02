@@ -1,0 +1,441 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "date_jst": "2026-11-30",
+  "passed_required_checks": true,
+  "release_status": "engineering_review_not_manufacturing_approval",
+  "pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "source_baseline_pcb_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "source_project_settings_byte_unchanged": true,
+  "erc": 0,
+  "parity": 0,
+  "unconnected": 0,
+  "courtyard": 116,
+  "sliver": 1,
+  "native_drc_types": {
+    "courtyards_overlap": 116,
+    "copper_sliver": 1
+  },
+  "component_count": 84,
+  "connected_nets": 59,
+  "physical_numbered_pads": 315,
+  "unique_pin_nets_checked": 308,
+  "assembly_counts": {
+    "JLCPCB": 75,
+    "PCB_ONLY": 5,
+    "HAND": 3,
+    "DNP": 1
+  },
+  "bom_cpl_rows": 75,
+  "final_cpl_native_coordinates_verified": true,
+  "u2_mask_openings_verified_in_native_and_gerber": 39,
+  "u2_mask_expansion_mm": 0.05,
+  "preservation": {
+    "moved_footprints": [
+      {
+        "ref": "C209",
+        "before": {
+          "xy": [
+            7.325,
+            8.95
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            7.375,
+            8.975
+          ],
+          "rotation": 180.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "R201",
+        "before": {
+          "xy": [
+            15.45,
+            15.2
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            8.6,
+            16.7
+          ],
+          "rotation": 180.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C206",
+        "before": {
+          "xy": [
+            9.75,
+            7.4
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            9.75,
+            7.3
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C203",
+        "before": {
+          "xy": [
+            14.73,
+            9.0
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            14.78,
+            9.0
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C202",
+        "before": {
+          "xy": [
+            9.4,
+            18.45
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            10.55,
+            17.45
+          ],
+          "rotation": -90.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C208",
+        "before": {
+          "xy": [
+            7.0,
+            6.9
+          ],
+          "rotation": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            7.0,
+            7.125
+          ],
+          "rotation": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C201",
+        "before": {
+          "xy": [
+            9.6,
+            17.3
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            8.7,
+            17.65
+          ],
+          "rotation": 180.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C205",
+        "before": {
+          "xy": [
+            9.925,
+            8.925
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            10.025,
+            8.925
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      {
+        "ref": "C204",
+        "before": {
+          "xy": [
+            12.55,
+            8.95
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy": [
+            12.65,
+            8.95
+          ],
+          "rotation": 0.0,
+          "side": "F.Cu"
+        }
+      }
+    ],
+    "changed_board_graphics": [
+      "4bf96bb9-2ed6-5155-987e-b09e360be6db",
+      "5f67d4e8-3184-5421-8261-856d24a49f30",
+      "8905ae19-9f0e-5222-9f7b-19a0dc92b288",
+      "a9739b50-3793-591d-a02c-608aeac9d34b",
+      "d0497299-636d-500a-aee6-1212ece8ae3d",
+      "d206987c-18af-5af3-8d3e-46437d374358",
+      "ebb4fde5-8ec1-5101-9f36-a1ee080ee614",
+      "ebd85b31-9ae7-5d19-b09c-1c979960bdd7",
+      "ef80ece8-b9ca-5e7b-b042-89099a807f2b",
+      "f383f9c7-7ae7-557f-87aa-0077a75011cc"
+    ],
+    "removed_track_uuids": [
+      "09a78a46-117f-4627-bb12-b44c57587894",
+      "1c6b8b1e-70f4-49b5-ac75-f85125fa39ec",
+      "1d14a3ce-db61-4e01-9eb6-50e7fd22a29e",
+      "2101ba81-2c7a-4b68-bbb4-30f3707dd142",
+      "2194c4a7-284d-4910-b024-04f2b2a03d55",
+      "2424f0f8-fd2d-45f1-9322-6e31ebb084ee",
+      "2456c550-9437-4549-aa35-c932e496c9c4",
+      "2f7bc304-5563-431b-a558-399e01c46cfa",
+      "30d5247f-752d-493a-8cb5-d0773fed9759",
+      "332167b0-76b7-4dbd-81ae-ef4e1a7da092",
+      "46d2264f-4bff-45b3-825d-108a6d4cebdb",
+      "4b550c8e-ff68-453f-a5d4-3cd73f60293f",
+      "4b613634-3145-4fdb-8952-f88129a8509f",
+      "51bd6384-0c34-4df2-85a8-37469fab6e78",
+      "5ba716b0-62d0-4114-ac07-cbf08259e4f4",
+      "64d293a2-5429-4436-990d-5f6c8f595438",
+      "657cc13d-988c-4223-9ff0-6f596bbc117b",
+      "6591fed6-80ed-4594-8ba7-4c5d5d497953",
+      "7cbf4404-8c56-589e-a000-006e3b634808",
+      "7f53b0b2-0d4c-4e8a-b5c4-4ad14ef00d2a",
+      "81ef08bb-7c10-4240-a606-bdbcc5c6e4af",
+      "92b3e533-f4be-4d08-bd0f-6101be1629d8",
+      "93bdfaf4-563d-4bf4-8fc7-8b85cab48274",
+      "945dbbdc-077b-486b-8eb3-2dabdeb71dd5",
+      "98127f30-c1bb-4b5f-b609-81fb079ac140",
+      "9d17ed44-8b43-4ca6-b891-547fac110421",
+      "a7993d93-c4c6-4eca-a5f3-925d9789e4d3",
+      "a93659bd-4764-41d0-bf7b-4f52da6ee569",
+      "acf1c6ed-166e-4a24-b952-fcd2a25c7d01",
+      "bb4e1887-1741-4a8c-80cf-210ca1cb366b",
+      "ca6b0b63-1dac-4b57-a69b-cb9d182642bc",
+      "caab3bb1-aa37-497d-b164-33b8f6b5db69",
+      "cc6dd53a-ac5c-4a8a-b759-50beca2e96d0",
+      "cdb0b5fb-7efa-4fa8-9b4a-58ddb0267de6",
+      "d51db418-e386-4e73-85e8-58fb28fc48d7",
+      "d6bdb118-fe20-432b-a7f1-a05cdd201578",
+      "dd266a97-7865-40de-8b39-70ddd6bb0d78",
+      "e5e8c461-cb67-4bd9-ab07-bc1d8a384285",
+      "e86c7fbc-c0c4-4018-8237-c2c3f1121772",
+      "f0f759c4-d2fa-40ac-a9a6-be61f1727939",
+      "f175cbc5-405a-428a-ab10-76a9beade3c3",
+      "f53cfd36-013c-4eb1-88c1-ecec0ec52db9",
+      "f9bdbeb3-c962-4243-b36b-ba757a481419",
+      "fa723108-3d94-497e-abee-6b45e1f7e6a2"
+    ],
+    "added_track_uuids": [
+      "0896ea2e-1fda-40c9-bba1-b12a418ed996",
+      "090dc016-bb56-45d2-a833-2e7ea0a77f39",
+      "0f7a325d-72d1-4801-8ffb-1664932485d0",
+      "16e90695-4055-4ada-8d2d-c367b078af47",
+      "1bad6831-a809-459b-a4f5-423920e8f74c",
+      "20bc78ba-bcdd-4188-b80d-4aa0b41349d0",
+      "298bc826-1420-4f76-a2ed-508acd0cbc9a",
+      "2c53eddc-e80f-4823-be63-bcacdfbd5077",
+      "411ad765-97b3-4203-92b5-24c1b4122755",
+      "57f02aab-2109-4a1c-99fa-273b1fe85fb6",
+      "5971ffb1-1bb3-4302-98dd-5007a12f3646",
+      "604b9f54-6c80-464f-ad12-de1abf8aa946",
+      "62334e0d-c52f-43b5-833d-becfc001846b",
+      "647d9b06-0c2d-4447-b085-393580f0d474",
+      "688ff74a-37f6-4471-9219-3f8d9065031b",
+      "6c85bc92-8ed3-480f-b9f0-61de868cfed8",
+      "774d38c1-7415-4b6a-a2cb-734b9b3bd2c8",
+      "919a6dd3-0842-499b-836e-1ce685bf3cfa",
+      "922ab4c8-2171-42bb-8e56-c858ae35915e",
+      "938ed3d0-accd-4e6a-8bdf-1c746964b2af",
+      "93d3f417-fa1b-4f98-86ac-078baa7ee812",
+      "960f6629-d75e-433e-a9b5-16be60cefe0d",
+      "97e57925-43b3-43c2-b267-3d0ffbd313be",
+      "af499db3-5c09-46ff-9f6f-9a3221e5fc17",
+      "af8c02a3-8309-423e-9e0c-792fda734fdf",
+      "b44dca67-1bf8-475f-891e-171cb3cbf186",
+      "b9762363-2754-4070-bdda-291a083fd9e5",
+      "bf707daa-173b-4880-ad66-57820ab64823",
+      "c6dca950-c020-4325-907a-49e39f56c8d6",
+      "c9c785df-e5d1-44af-8529-692bcc93dfb6",
+      "cf6baeae-79ff-4950-8dcc-ef38b594aadf",
+      "d6b17682-f01e-480a-824b-615c3b112b4a",
+      "df2f4d88-a5d0-4f1e-8ff4-deae0ecec669",
+      "e0e0c03f-e242-4157-8aee-8b2de59ab3b5",
+      "e45cbdb2-791d-4bef-a288-d817c62902f5",
+      "e57a9669-3ecd-4f44-883a-3c91030ce571",
+      "e9f40655-b466-4bf1-b20d-087b494360d6",
+      "f5c69b86-b5e7-4e40-bb4a-0ced7204be27",
+      "f60106b4-cda5-4213-90aa-b00e664b893f",
+      "fd692835-d366-40bb-937f-1bfee279135a"
+    ],
+    "changed_track_uuids": [
+      "1e47dde2-f76c-481c-873a-e86ff3098964",
+      "371f4dcc-52f2-4573-a91e-bd38e1c85b32",
+      "60228a72-4c00-4fe1-994b-872515a4ecc8",
+      "6d586b4c-b428-4bf6-87a0-c6d1ef101fbe",
+      "82e71f79-3368-4744-972a-38699516eeb8",
+      "860343a0-a7a4-4a55-bf91-fc550e812a52",
+      "897f0fae-148e-4f41-8dbb-0af818b92816",
+      "9ec8e926-12ff-4a43-9521-339e626eba37",
+      "a40fe25d-0036-49a3-a4ed-3675d601ba35",
+      "cf82292d-31fc-4937-9bad-e01d727bf9bd",
+      "d0e50627-82b5-4a98-8c48-3cc8568ebfcc",
+      "d4386301-3a60-4cd9-900a-c15e3a7908af"
+    ],
+    "errors": []
+  },
+  "physical": {
+    "body_intersections": [],
+    "body_other_pad_intersections": [],
+    "clearances_at_or_below_0p15mm": [
+      {
+        "a": "R105",
+        "b": "L101",
+        "gap_mm": 0.125
+      },
+      {
+        "a": "U3",
+        "b": "L301",
+        "gap_mm": 0.1
+      },
+      {
+        "a": "U3",
+        "b": "C301",
+        "gap_mm": 0.1
+      }
+    ],
+    "method": "Transform the verified RP1/S2 conservative body envelopes with native new placements; compare independently to actual native pad bounding boxes. Placement/process tolerance is not certified."
+  },
+  "stencil_independent_checks": 287,
+  "stencil_pattern_count": 4,
+  "stencil_paste_apertures": 188,
+  "stencil_ep_coverage_percent": 64.74841195253939,
+  "stencil_minimum_metal_border_mm": 0.17999999999999972,
+  "stencil_validation_source_hash_matches_final_pcb": true,
+  "stencil_pdf_review": {
+    "status": "PASS",
+    "pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "method": "Final three-page PDF rendered with Poppler at 1800 pixels; each page visually inspected for geometry, current source hash, rounded EP windows, updated C202 and whole-contour clearances, readable notes and clipping.",
+    "pdf_sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976",
+    "rendered_page_sha256": {
+      "1": "0d86296b21660e455c5ff40358c30aaf948c9547373afa63d3007e82c234db43",
+      "2": "345c1a825acee3b6305c0642a81cde585a2c12e06802b4fb44faba8dc57c1ece",
+      "3": "7fac7d6930269ea67f85438e2b051b3a2eeb7d80a00bd6221db0bd87d8cf6fef"
+    }
+  },
+  "routing_table_rows": [
+    [
+      "VCP / U2.31 → C208.1",
+      "10.20 mm / via 2",
+      "3.09 mm / via 2"
+    ],
+    [
+      "CPO / U2.32 → C209.1",
+      "2.98 mm / via 0",
+      "2.73 mm / via 0"
+    ],
+    [
+      "CPI / U2.33 → C209.2",
+      "3.93 mm / via 2",
+      "3.86 mm / via 0"
+    ],
+    [
+      "IREF / U2.3 → R201.1",
+      "9.97 mm / via 2",
+      "1.32 mm / via 0"
+    ],
+    [
+      "VDD1V8 / U2.5 → C202.1",
+      "3.75 mm / via 0",
+      "1.36 mm / via 0"
+    ],
+    [
+      "VCC_IO / U2.4 → C201.1",
+      "2.24 mm / via 0",
+      "2.32 mm / via 0"
+    ],
+    [
+      "C201 GND（比較終点が異なる）",
+      "4.94 mm / EP境界まで",
+      "0.44 mm / 局所ビアまで"
+    ],
+    [
+      "C202 GND（比較終点が異なる）",
+      "6.24 mm / EP境界まで",
+      "0.25 mm / 局所ビアまで"
+    ]
+  ],
+  "routing_method": "Read-only track-centerline graph; physical via vertical length excluded. Straight within-pad links. GND plane spreading is not represented as routing distance; ground comparison stops at an EP boundary or local via center.",
+  "ground_comparison_qualification": "Before length stops at first EP boundary. After length ends at nearby GND-plane via; not an impedance or equal-terminal path comparison.",
+  "stencil_acceptance_text": "手用は100 × 100 × 0.10 mmの原板1枚に4組を配置し、3切欠き・14頂点の小片4枚へ完全に切り分けて納品する見積条件です。開口から切断輪郭までの最小金属縁は0.180 mmです。C202のパッドからの余裕は0.225 mm、パッド外へ0.10 mm広がると仮定したフィレットからは0.125 mmです。全体ではR205の仮定フィレット余裕0.050 mmが最小となります。これらは幾何値であり、配置・切断・位置合わせの公差を含みません。端面処理、平坦性、保持治具を含めて製造者の受入確認が必要です。",
+  "firmware_implemented": false,
+  "hardware_verified": false,
+  "order_placed": false,
+  "final_source_hashes": {
+    "cad/TMC6460_R2_01.kicad_pcb": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+    "TMC6460_R2_01_RP1_S2_T1_schematic.pdf": "876f06d24bf87bde2de23ed625d4ad1be852b15fa9b7db70781328eafdc6dd48",
+    "TMC6460_R2_01_RP1_S2_T1_cost_and_parts.xlsx": "b2baab4a6d57f84a7c1cccafd251f0c9afd1355a25345fd94ce848f281309047",
+    "stencil/validation.json": "21ec3ae98493918200e4b8dd87ca47ab7dd394d253867bc81b0d7054fd1f8b3a",
+    "review/tmc_t1/before_after_paths.json": "4fceb2f56d2ae9b15dcc188528530279067c6d4dbbe8d909ddda403882e0281d",
+    "TMC6460_R2_01_RP1_S2_T1_review.pdf": "fed0b2895af22dcb20a14590ddddc6d8da7277a8f49b96ca5780e39791cd22d6",
+    "TMC6460_R2_01_stencil_fit_review.pdf": "c25aea2a3f7f90be4df27282f4165c743961e3189a8d56ec563e58b7a9056489",
+    "TMC6460_R2_01_stencil_fit.png": "332a28e044d9871670223115afdd5a30183e1c8f91bd946a527ffd8a577022ab",
+    "review/stencil_t1_fit_audit.json": "df367c635462d2c2fc6df599ba99b7471225a590cc76163af3d141b5249730cf"
+  },
+  "latest_cost_workbook_source_sha256": "cab8cae23ae44fbe26998ecfd62be8250f5ab33ffae152b1d036daec0db8fb1d",
+  "latest_parallel_attachment_review": "2026-11-30T04:10:03.998Z CUT-QUOTE-C2 reviewed; current T1 geometry retained",
+  "latest_stencil_fit_review": {
+    "revision": "T1 fit-review supplement",
+    "record": "review/stencil_t1_integration.json",
+    "readonly_audit": "review/stencil_t1_fit_audit.json",
+    "readonly_audit_checks": 20,
+    "readonly_audit_passed": 20,
+    "existing_stencil_validation_checks_retained": 287,
+    "existing_stencil_validator_rerun": false,
+    "factory_assembled_components": 75,
+    "geometry_obstacle_references": 76,
+    "extra_reference_note": "JBOOT PCB contact, not an assembled component.",
+    "protected_T1_data_byte_identical": true,
+    "old_C2_geometry_incompatible": true,
+    "manufacturing_approval": false
+  }
+}

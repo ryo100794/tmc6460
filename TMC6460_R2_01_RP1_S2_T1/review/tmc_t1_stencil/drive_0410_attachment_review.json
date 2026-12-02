@@ -1,0 +1,77 @@
+{
+  "status": "REVIEWED; no unincorporated substantive quote/assembly conditions",
+  "source_archive": "source/drive_0410_updates/TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip",
+  "source_archive_sha256": "5a445f0cf23c7e2dfe07f0ceb8e94dae2e145f2f52db24623f7cb30bde65f9fe",
+  "reported_Drive_update_UTC": "2026-11-30T04:10:03Z",
+  "source_pcb_sha256_in_latest_attachment": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "current_T1_source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "latest_attachment_files": [
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_100x100_SHEET_Edge_Cuts.gm1",
+      "bytes": 651,
+      "sha256": "efdf6f97688ab1194370d43ae43399084486e3feae2a58ff1e71c297b4f8f2dc"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_FINISHED_FOUR_PIECE_CUT.dxf",
+      "bytes": 1425,
+      "sha256": "66ef3f96910bbf2710ba2763da8a4c974ada2400ffb5ddf460314dd6e3eeefee"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_FINISHED_FOUR_PIECE_CUT.gm1",
+      "bytes": 2371,
+      "sha256": "99fb57f6b9f359ddb6407d264fd372d964d2456c0894529f97654147ffaab5d5"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_F_Paste.gtp",
+      "bytes": 5692,
+      "sha256": "6201d108fec68703b2c2a03aa1ad41fac5f0888ac409576ad03e946fa9335766"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_README.txt",
+      "bytes": 5451,
+      "sha256": "6fac516464f019943ad9eccd167ffef8c0a5e8f8023c7fd5416020b5a7586fe4"
+    },
+    {
+      "path": "TMC6460_R2_01_manual_stencil_review_drawing.pdf",
+      "bytes": 70058,
+      "sha256": "66f62c32c920ac837192c89810e21cbb087fe3fea1a02780929f7d50526be6c9"
+    }
+  ],
+  "actual_latest_attachment_geometry": {
+    "finished_DXF_vertices_per_piece": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "paste_flash_count": 188,
+    "EP_aperture_definition": "%ADD12R,1.550000X0.950000*%",
+    "README_EP_coverage_percent": 64.843,
+    "README_minimum_metal_border_mm": 0.155
+  },
+  "relationship_to_current_T1": "This update corrects the earlier C1 rectangles to the older RP1 S2 ten-vertex southeast/west notched contour. It still uses the prior RP1 S2 board 0e23f170... and rectangular EP windows. Current T1 already supersedes this with fourteen vertices, a C202 south relief and R0.05 EP windows.",
+  "conditions_already_in_T1": [
+    "One 100 x 100 x 0.10 mm frameless stainless source panel, four identical patterns, no mirroring.",
+    "Four fully separated notched pieces, one use plus three spares; precision cutting, edge finishing and protective packing.",
+    "Retained-metal dimensions, supplier kerf compensation, requested outline tolerance, flatness, edge quality and tiny-piece handling review.",
+    "No uncut-sheet fulfillment, retained tabs, extra holes or foil text; limitations and alternatives must be stated separately.",
+    "No factory U2 paste; separate hand stencil, microscope alignment and external holder, no fixture/process qualification.",
+    "Nine EP vias require epoxy fill, planarization and copper caps; manufactured finish must be inspected.",
+    "USD 3.10 raw-panel indication is historical, complete cut-piece price remains unconfirmed."
+  ],
+  "new_file_format_only": "The updated attachment adds a finished-contour Gerber representing four obsolete ten-vertex outlines alongside its DXF. Current T1 already provides the required current four-piece fourteen-vertex DXF in the same lower-left coordinate system; adding the obsolete Gerber is neither needed nor appropriate. No new user requirement to supply this extra representation was found.",
+  "decision": "Record the review only. Preserve current T1 geometry, PDF, quote conditions and archives unchanged.",
+  "current_T1_preserved": {
+    "EP_corner_radius_mm": 0.05,
+    "EP_coverage_percent": 64.74841195253939,
+    "finished_vertices_per_piece": 14,
+    "paste_apertures": 188,
+    "separated_pieces_requested": 4,
+    "minimum_aperture_border_mm": 0.17999999999999972,
+    "quote_zip_sha256": "9b8444556849b561e0e3238991094cd185491da318ba1ec40bede6846a6648a0",
+    "pdf_sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976"
+  },
+  "main_PCB_modified": false,
+  "stencil_files_modified": false,
+  "order_placed": false
+}

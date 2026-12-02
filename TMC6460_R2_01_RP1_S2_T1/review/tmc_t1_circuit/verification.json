@@ -1,0 +1,341 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "component_count": 84,
+  "connected_net_count": 59,
+  "nc_net_count": 26,
+  "exact_net_names_and_pin_sets_unchanged": true,
+  "wire_label_junction_nc_geometry": [
+    {
+      "sheet": "TMC6460_R2_01.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_Clock_Debug.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_Host_Feedback.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_MCU_Power.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_Motor_Power.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_Power.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_RS485.kicad_sch",
+      "electrical_graphics_unchanged": true
+    },
+    {
+      "sheet": "TMC6460_R2_01_USB.kicad_sch",
+      "electrical_graphics_unchanged": true
+    }
+  ],
+  "rp1_requirement_fields_retained": [
+    "mcu",
+    "source",
+    "initialization_order",
+    "gpio24_guaranteed_high_check",
+    "measurements_required",
+    "vm_adc"
+  ],
+  "rp1_requirement_fields_changed": [],
+  "native_schematic_required_notes_missing": [],
+  "erc_violation_count": 0,
+  "native_parity_violation_count": 0,
+  "unconnected_item_count": 0,
+  "all_expected_pcb_pad_nets_checked": 308,
+  "component_manifest_pin_net_mismatches": [],
+  "pcb_pad_net_mismatches": [],
+  "unexpected_numbered_pad_keys": [],
+  "tmc_pin_count": 39,
+  "tmc_pin_connections": [
+    {
+      "pin": 1,
+      "net": "TMC_CSN",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_CSN"
+      ]
+    },
+    {
+      "pin": 2,
+      "net": "TMC_SLEEPN",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_SLEEPN"
+      ]
+    },
+    {
+      "pin": 3,
+      "net": "IREF",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/IREF"
+      ]
+    },
+    {
+      "pin": 4,
+      "net": "+3V3",
+      "pcb_net": [
+        "+3V3"
+      ]
+    },
+    {
+      "pin": 5,
+      "net": "TMC_1V8",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/TMC_1V8"
+      ]
+    },
+    {
+      "pin": 6,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 7,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 8,
+      "net": null,
+      "pcb_net": [
+        "unconnected-(U2B-UART_TXD-Pad8)"
+      ]
+    },
+    {
+      "pin": 9,
+      "net": "+3V3",
+      "pcb_net": [
+        "+3V3"
+      ]
+    },
+    {
+      "pin": 10,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 11,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 12,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 13,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 14,
+      "net": "ENC_A",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/ENC_A"
+      ]
+    },
+    {
+      "pin": 15,
+      "net": "ENC_B",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/ENC_B"
+      ]
+    },
+    {
+      "pin": 16,
+      "net": "ENC_N",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/ENC_N"
+      ]
+    },
+    {
+      "pin": 17,
+      "net": "HALL_U",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/HALL_U"
+      ]
+    },
+    {
+      "pin": 18,
+      "net": "HALL_V",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/HALL_V"
+      ]
+    },
+    {
+      "pin": 19,
+      "net": "HALL_W",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/HALL_W"
+      ]
+    },
+    {
+      "pin": 20,
+      "net": "+3V3",
+      "pcb_net": [
+        "+3V3"
+      ]
+    },
+    {
+      "pin": 21,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 22,
+      "net": "MOTOR_W",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/MOTOR_W"
+      ]
+    },
+    {
+      "pin": 23,
+      "net": "VM",
+      "pcb_net": [
+        "VM"
+      ]
+    },
+    {
+      "pin": 24,
+      "net": "VM",
+      "pcb_net": [
+        "VM"
+      ]
+    },
+    {
+      "pin": 25,
+      "net": "MOTOR_V",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/MOTOR_V"
+      ]
+    },
+    {
+      "pin": 26,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 27,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    },
+    {
+      "pin": 28,
+      "net": "MOTOR_U",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/MOTOR_U"
+      ]
+    },
+    {
+      "pin": 29,
+      "net": "VM",
+      "pcb_net": [
+        "VM"
+      ]
+    },
+    {
+      "pin": 30,
+      "net": null,
+      "pcb_net": [
+        "unconnected-(U2B-NC-Pad30)"
+      ]
+    },
+    {
+      "pin": 31,
+      "net": "VCP",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/VCP"
+      ]
+    },
+    {
+      "pin": 32,
+      "net": "CPO",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/CPO"
+      ]
+    },
+    {
+      "pin": 33,
+      "net": "CPI",
+      "pcb_net": [
+        "/3  TMC6460 power stage and motor/CPI"
+      ]
+    },
+    {
+      "pin": 34,
+      "net": "TMC_EN",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_EN"
+      ]
+    },
+    {
+      "pin": 35,
+      "net": "TMC_nFAULT",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_nFAULT"
+      ]
+    },
+    {
+      "pin": 36,
+      "net": "TMC_SCLK",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_SCLK"
+      ]
+    },
+    {
+      "pin": 37,
+      "net": "TMC_SDI",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_SDI"
+      ]
+    },
+    {
+      "pin": 38,
+      "net": "TMC_SDO",
+      "pcb_net": [
+        "/4  RP2354A to TMC6460 / encoder/TMC_SDO"
+      ]
+    },
+    {
+      "pin": 39,
+      "net": "GND",
+      "pcb_net": [
+        "GND"
+      ]
+    }
+  ],
+  "reviewed_pcb_snapshot_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "current_components_sha256": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5",
+  "native_symbol_library_matches_baseline": true,
+  "retained_board_drc_findings": 117,
+  "board_drc_scope": "Reported for context; PCB geometry changes belong to the separate layout task.",
+  "firmware_status": "Requirements only; no firmware source, binary, or bench result was changed or produced.",
+  "pass": true
+}

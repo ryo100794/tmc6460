@@ -1,0 +1,58 @@
+{
+  "manifest_verified": 304,
+  "components": 84,
+  "assembly_rows": 75,
+  "catalog_part_count": 44,
+  "max_cpl_pcb_anchor_delta_um": 0.001,
+  "native_rotation_matches": 75,
+  "top_paste_native_pad_count": 271,
+  "top_paste_center_matches": 271,
+  "missing": [],
+  "excluded": [
+    {
+      "Reference": "TP1",
+      "MPN": "",
+      "Assembly": "PCB_ONLY"
+    },
+    {
+      "Reference": "TP2",
+      "MPN": "",
+      "Assembly": "PCB_ONLY"
+    },
+    {
+      "Reference": "TP3",
+      "MPN": "",
+      "Assembly": "PCB_ONLY"
+    },
+    {
+      "Reference": "TP4",
+      "MPN": "",
+      "Assembly": "PCB_ONLY"
+    },
+    {
+      "Reference": "U2",
+      "MPN": "TMC6460ATU+T",
+      "Assembly": "HAND"
+    },
+    {
+      "Reference": "J2",
+      "MPN": "1751248",
+      "Assembly": "HAND"
+    },
+    {
+      "Reference": "J3",
+      "MPN": "1751251",
+      "Assembly": "HAND"
+    },
+    {
+      "Reference": "JBOOT",
+      "MPN": "",
+      "Assembly": "PCB_ONLY"
+    },
+    {
+      "Reference": "R403",
+      "MPN": "0402WGF0000TCE",
+      "Assembly": "DNP"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "component_count": 84,
+  "connected_net_count": 59,
+  "nc_net_count": 26,
+  "exact_net_names_and_pin_sets_unchanged": true,
+  "rp1_requirement_fields_retained": [
+    "mcu",
+    "source",
+    "initialization_order",
+    "gpio24_guaranteed_high_check",
+    "measurements_required",
+    "vm_adc"
+  ],
+  "rp1_requirement_fields_changed": [],
+  "native_schematic_required_notes_missing": [],
+  "erc_violation_count": 0,
+  "native_parity_violation_count": 0,
+  "unconnected_item_count": 0,
+  "all_expected_pcb_pad_nets_checked": 308,
+  "component_manifest_pin_net_mismatches": [],
+  "pcb_pad_net_mismatches": [],
+  "unexpected_numbered_pad_keys": [],
+  "tmc_pin_count": 39,
+  "reviewed_pcb_snapshot_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "current_components_sha256": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5",
+  "native_symbol_library_matches_baseline": true,
+  "retained_board_drc_findings": 119,
+  "board_drc_scope": "Reported for context; PCB geometry changes belong to the separate layout task.",
+  "firmware_status": "Requirements only; no firmware source, binary, or bench result was changed or produced.",
+  "pass": true
+}

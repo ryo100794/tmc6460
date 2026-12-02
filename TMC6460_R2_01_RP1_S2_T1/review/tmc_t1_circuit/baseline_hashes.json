@@ -1,0 +1,70 @@
+[
+  {
+    "path": "engineering/build_schematic.py",
+    "sha256": "4d24c4cf633bbd99f3763848bd9473acbbac8c940599fdb4b22cfc75502a37d9"
+  },
+  {
+    "path": "review/firmware_requirements.json",
+    "sha256": "8f4652ddaab692453970023f60c73a1cd1e5df7fb88feefe5dc413da69287b66"
+  },
+  {
+    "path": "review/components.json",
+    "sha256": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5"
+  },
+  {
+    "path": "review/schematic.net.xml",
+    "sha256": "f586b2bf6b1ebd3e813fc4f0dc69f1e8d7e10d140857fec02e696a1bf5ed0b4a"
+  },
+  {
+    "path": "review/schematic_netlist_check.json",
+    "sha256": "d67bb2ea8b825480345db7c224330904a0f767d34a2c0a75ee87a20b930c59b7"
+  },
+  {
+    "path": "cad/TMC6460_R2_01.kicad_sch",
+    "sha256": "2e878134be18e9b66abb05cb7194d1589575e1a9812862d8cb28354f1d47c59d"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_RS485.kicad_sch",
+    "sha256": "7fe1b45b4f0b13ca43e4f96bf1aa1ebdfc85c61e7dd752e89f7ac365b20152f9"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_USB.kicad_sch",
+    "sha256": "d03f9e5cd0463b40b36f86697944d153507ef039d2f01aaefd4569175ba09f9f"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_Host_Feedback.kicad_sch",
+    "sha256": "636529867ddaaf293c978b1091ea8b5485a0b8c6d61d048e50292ccc2c9b206d"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_Clock_Debug.kicad_sch",
+    "sha256": "b2af5df1d73aa32fe4c27404473fb434178de1725df11d2871f761118b9320b4"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_Motor_Power.kicad_sch",
+    "sha256": "33aa7c6b4dadda637b8363756bedc7c7466990d99daa7550c25d22b3a57b3f74"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_Power.kicad_sch",
+    "sha256": "2feef77214d7498e13f2655b9dc76139741df2097ede8dabb4d5e4edea98ab8b"
+  },
+  {
+    "path": "cad/TMC6460_R2_01_MCU_Power.kicad_sch",
+    "sha256": "31abe7785fcac81aea94fe156f3e70bc808746e78cd3dbf599034222e99b0c94"
+  },
+  {
+    "path": "cad/R2_Schematic.kicad_sym",
+    "sha256": "afae7f12e8609895d2029e4bb66a17f8cc08352d70895aa722f4ab5dcef07286"
+  },
+  {
+    "path": "cad/sym-lib-table",
+    "sha256": "ebfc0e05161b2b6ac669794b94c28bc789d9b71793131c4c40048a120da1f41e"
+  },
+  {
+    "path": "cad/TMC6460_R2_01.kicad_pro",
+    "sha256": "c3373186b097647379623da83637a6bf0eee67a2233b0b72d1b66b39cb116ec0"
+  },
+  {
+    "path": "cad/TMC6460_R2_01.kicad_pcb",
+    "sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643"
+  }
+]

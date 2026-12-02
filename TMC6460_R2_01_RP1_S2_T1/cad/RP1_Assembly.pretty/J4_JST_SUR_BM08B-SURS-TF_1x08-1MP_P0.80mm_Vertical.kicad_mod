@@ -1,0 +1,250 @@
+(footprint "J4_JST_SUR_BM08B-SURS-TF_1x08-1MP_P0.80mm_Vertical"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "JST SUR series connector, BM08B-SURS-TF (http://www.jst-mfg.com/product/pdf/eng/eSUR.pdf), generated with kicad-footprint-generator")
+	(tags "connector JST SUR vertical")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "82eb5ef0-fa3b-42cb-892f-03f257eee9c1")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "ENCODER 3V3"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a272194e-4a6c-43c0-9d14-87cbf7cd4e14")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80a3ce14-5741-4276-af2a-efd83dcd9cb3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68aea4c8-728b-4d55-9c2d-7221a7f1a0e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.2 -1.9)
+		(end -5.2 1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0de1c23-e2d9-4993-8cc0-74e35ecfa032")
+	)
+	(fp_line
+		(start -5.2 1.9)
+		(end 5.2 1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6bec255d-706c-49ab-a147-790c65780ba3")
+	)
+	(fp_line
+		(start 5.2 -1.9)
+		(end -5.2 -1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4bfdf95f-b7cd-4b98-8bdc-55370ffcb649")
+	)
+	(fp_line
+		(start 5.2 1.9)
+		(end 5.2 -1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "37c0c47d-c33c-4a55-a09c-0f27de293253")
+	)
+	(fp_line
+		(start -4.3 -1.1)
+		(end 4.3 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "102213f5-82bc-4341-94be-abb3af802f46")
+	)
+	(fp_line
+		(start -4.3 0.9)
+		(end -4.3 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "982e9756-d965-40ea-b258-b608bbb22544")
+	)
+	(fp_line
+		(start -4.3 0.9)
+		(end 4.3 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0af52e88-b8c3-4043-b4f6-a61e97d2fbba")
+	)
+	(fp_line
+		(start -3.3 0.9)
+		(end -2.8 0.192893)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ea3b7ba1-b1b9-4864-93a7-9f144fac53f3")
+	)
+	(fp_line
+		(start -2.8 0.192893)
+		(end -2.3 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f8fd328-d5d6-42c3-b0d2-ae68782941a4")
+	)
+	(fp_line
+		(start 4.3 0.9)
+		(end 4.3 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "368965c4-5d8a-4c53-b275-4ee02bb54879")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.4 0)
+		(layer "F.Fab")
+		(uuid "9cec4525-c05a-413d-9c9a-6aa4eb5cd06f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.8 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "cced13df-be98-4cbb-b212-863cb58cedd4")
+	)
+	(pad "2" smd roundrect
+		(at -2 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "0b76e165-123c-4a78-bdb4-f3e8142db190")
+	)
+	(pad "3" smd roundrect
+		(at -1.2 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d586f6b9-2767-4656-8082-6008783874e1")
+	)
+	(pad "4" smd roundrect
+		(at -0.4 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "41e9e25f-63a8-42db-8bfd-4d85e6b8431f")
+	)
+	(pad "5" smd roundrect
+		(at 0.4 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "58520c75-7cb4-4d06-85e4-850066316946")
+	)
+	(pad "6" smd roundrect
+		(at 1.2 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "91ce0152-c9a5-447e-ae9f-d3d4697a6f40")
+	)
+	(pad "7" smd roundrect
+		(at 2 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "703677ed-a21c-4415-9c56-e72cbe372385")
+	)
+	(pad "8" smd roundrect
+		(at 2.8 0.85)
+		(size 0.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9dc5952b-350a-4ad8-bfb0-18d5ed1bc1e1")
+	)
+	(pad "MP" smd roundrect
+		(at -4.1 -0.55)
+		(size 1.2 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.208333)
+		(uuid "b036c7e7-c853-4ad9-b5a6-b7bc31196e4e")
+	)
+	(pad "MP" smd roundrect
+		(at 4.1 -0.55)
+		(size 1.2 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.208333)
+		(uuid "a296a172-cc13-4aa5-9c45-32fa8ba3911e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SUR_BM08B-SURS-TF_1x08-1MP_P0.80mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

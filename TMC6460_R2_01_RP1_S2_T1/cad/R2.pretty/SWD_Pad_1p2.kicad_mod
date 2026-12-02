@@ -1,0 +1,1 @@
+(footprint "SWD_Pad_1p2" (version 20241229) (generator pcbnew) (layer "F.Cu") (attr smd) (property "Reference" "REF**" (at 0 -4 0) (layer "F.SilkS") (effects (font (size .7 .7) (thickness .1)))) (property "Value" "SWD_Pad_1p2" (at 0 4 0) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1)))) (pad "1" smd rect (at 0 0) (size 1.2 1.2)  (layers "F.Cu" "F.Mask")) )

@@ -1,0 +1,698 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_38_canonical_periphery_apertures_unchanged": true,
+    "all_152_sheet_periphery_apertures_unchanged": true,
+    "nine_EP_windows_retain_centres_extents_rotation": true,
+    "all_36_EP_windows_are_R0_05_roundrect": true,
+    "exact_window_area_from_independent_formula": true,
+    "exact_window_area_ratio_from_independent_formula": true,
+    "exact_EP_coverage_including_rounded_corners": true,
+    "EP_coverage_50_to_80_percent_and_all_area_ratios_above_0_66": true,
+    "exact_four_centres_and_0_10mm_foil": true,
+    "one_sheet_four_identical_patterns_and_no_registration_holes": true,
+    "P1_is_pure_translation_of_canonical_pattern": true,
+    "P2_is_pure_translation_of_canonical_pattern": true,
+    "P3_is_pure_translation_of_canonical_pattern": true,
+    "P4_is_pure_translation_of_canonical_pattern": true,
+    "188_native_apertures": true,
+    "native_matches_all_sheet_apertures": true,
+    "native_paste_only_no_drills_or_tracks": true,
+    "stock_outline_is_100x100_only": true,
+    "four_fourteen_vertex_guides": true,
+    "local_has_exact_47_current_apertures": true,
+    "local_metal_outline_matches_fourteen_vertices": true,
+    "all_188_sheet_gerber_flashes_exact": true,
+    "sheet_gerber_no_cutting_guides_or_regions": true,
+    "all_47_local_gerber_flashes_exact": true,
+    "dxf_mm_closed_fourteen_vertex_outline": true,
+    "all_openings_inside_new_metal": true,
+    "minimum_border_independently_matches": true,
+    "positive_metal_border_recalculated_from_actual_outline": true,
+    "every_fitted_front_component_has_body_and_pad_envelopes": true,
+    "C101_fitted_body_outside_metal": true,
+    "C101_fitted_pads_outside_metal": true,
+    "C101_assumed_fillet_envelopes_outside_metal": true,
+    "C102_fitted_body_outside_metal": true,
+    "C102_fitted_pads_outside_metal": true,
+    "C102_assumed_fillet_envelopes_outside_metal": true,
+    "C103_fitted_body_outside_metal": true,
+    "C103_fitted_pads_outside_metal": true,
+    "C103_assumed_fillet_envelopes_outside_metal": true,
+    "C104_fitted_body_outside_metal": true,
+    "C104_fitted_pads_outside_metal": true,
+    "C104_assumed_fillet_envelopes_outside_metal": true,
+    "C105_fitted_body_outside_metal": true,
+    "C105_fitted_pads_outside_metal": true,
+    "C105_assumed_fillet_envelopes_outside_metal": true,
+    "C110_fitted_body_outside_metal": true,
+    "C110_fitted_pads_outside_metal": true,
+    "C110_assumed_fillet_envelopes_outside_metal": true,
+    "C111_fitted_body_outside_metal": true,
+    "C111_fitted_pads_outside_metal": true,
+    "C111_assumed_fillet_envelopes_outside_metal": true,
+    "C112_fitted_body_outside_metal": true,
+    "C112_fitted_pads_outside_metal": true,
+    "C112_assumed_fillet_envelopes_outside_metal": true,
+    "C113_fitted_body_outside_metal": true,
+    "C113_fitted_pads_outside_metal": true,
+    "C113_assumed_fillet_envelopes_outside_metal": true,
+    "C114_fitted_body_outside_metal": true,
+    "C114_fitted_pads_outside_metal": true,
+    "C114_assumed_fillet_envelopes_outside_metal": true,
+    "C115_fitted_body_outside_metal": true,
+    "C115_fitted_pads_outside_metal": true,
+    "C115_assumed_fillet_envelopes_outside_metal": true,
+    "C116_fitted_body_outside_metal": true,
+    "C116_fitted_pads_outside_metal": true,
+    "C116_assumed_fillet_envelopes_outside_metal": true,
+    "C117_fitted_body_outside_metal": true,
+    "C117_fitted_pads_outside_metal": true,
+    "C117_assumed_fillet_envelopes_outside_metal": true,
+    "C118_fitted_body_outside_metal": true,
+    "C118_fitted_pads_outside_metal": true,
+    "C118_assumed_fillet_envelopes_outside_metal": true,
+    "C119_fitted_body_outside_metal": true,
+    "C119_fitted_pads_outside_metal": true,
+    "C119_assumed_fillet_envelopes_outside_metal": true,
+    "C120_fitted_body_outside_metal": true,
+    "C120_fitted_pads_outside_metal": true,
+    "C120_assumed_fillet_envelopes_outside_metal": true,
+    "C201_fitted_body_outside_metal": true,
+    "C201_fitted_pads_outside_metal": true,
+    "C201_assumed_fillet_envelopes_outside_metal": true,
+    "C202_fitted_body_outside_metal": true,
+    "C202_fitted_pads_outside_metal": true,
+    "C202_assumed_fillet_envelopes_outside_metal": true,
+    "C203_fitted_body_outside_metal": true,
+    "C203_fitted_pads_outside_metal": true,
+    "C203_assumed_fillet_envelopes_outside_metal": true,
+    "C204_fitted_body_outside_metal": true,
+    "C204_fitted_pads_outside_metal": true,
+    "C204_assumed_fillet_envelopes_outside_metal": true,
+    "C205_fitted_body_outside_metal": true,
+    "C205_fitted_pads_outside_metal": true,
+    "C205_assumed_fillet_envelopes_outside_metal": true,
+    "C206_fitted_body_outside_metal": true,
+    "C206_fitted_pads_outside_metal": true,
+    "C206_assumed_fillet_envelopes_outside_metal": true,
+    "C207_fitted_body_outside_metal": true,
+    "C207_fitted_pads_outside_metal": true,
+    "C207_assumed_fillet_envelopes_outside_metal": true,
+    "C208_fitted_body_outside_metal": true,
+    "C208_fitted_pads_outside_metal": true,
+    "C208_assumed_fillet_envelopes_outside_metal": true,
+    "C209_fitted_body_outside_metal": true,
+    "C209_fitted_pads_outside_metal": true,
+    "C209_assumed_fillet_envelopes_outside_metal": true,
+    "C301_fitted_body_outside_metal": true,
+    "C301_fitted_pads_outside_metal": true,
+    "C301_assumed_fillet_envelopes_outside_metal": true,
+    "C302_fitted_body_outside_metal": true,
+    "C302_fitted_pads_outside_metal": true,
+    "C302_assumed_fillet_envelopes_outside_metal": true,
+    "C303_fitted_body_outside_metal": true,
+    "C303_fitted_pads_outside_metal": true,
+    "C303_assumed_fillet_envelopes_outside_metal": true,
+    "C304_fitted_body_outside_metal": true,
+    "C304_fitted_pads_outside_metal": true,
+    "C304_assumed_fillet_envelopes_outside_metal": true,
+    "C307_fitted_body_outside_metal": true,
+    "C307_fitted_pads_outside_metal": true,
+    "C307_assumed_fillet_envelopes_outside_metal": true,
+    "C308_fitted_body_outside_metal": true,
+    "C308_fitted_pads_outside_metal": true,
+    "C308_assumed_fillet_envelopes_outside_metal": true,
+    "C309_fitted_body_outside_metal": true,
+    "C309_fitted_pads_outside_metal": true,
+    "C309_assumed_fillet_envelopes_outside_metal": true,
+    "C401_fitted_body_outside_metal": true,
+    "C401_fitted_pads_outside_metal": true,
+    "C401_assumed_fillet_envelopes_outside_metal": true,
+    "D101_fitted_body_outside_metal": true,
+    "D101_fitted_pads_outside_metal": true,
+    "D101_assumed_fillet_envelopes_outside_metal": true,
+    "D102_fitted_body_outside_metal": true,
+    "D102_fitted_pads_outside_metal": true,
+    "D102_assumed_fillet_envelopes_outside_metal": true,
+    "D301_fitted_body_outside_metal": true,
+    "D301_fitted_pads_outside_metal": true,
+    "D301_assumed_fillet_envelopes_outside_metal": true,
+    "D303_fitted_body_outside_metal": true,
+    "D303_fitted_pads_outside_metal": true,
+    "D303_assumed_fillet_envelopes_outside_metal": true,
+    "D304_fitted_body_outside_metal": true,
+    "D304_fitted_pads_outside_metal": true,
+    "D304_assumed_fillet_envelopes_outside_metal": true,
+    "D401_fitted_body_outside_metal": true,
+    "D401_fitted_pads_outside_metal": true,
+    "D401_assumed_fillet_envelopes_outside_metal": true,
+    "J1_fitted_body_outside_metal": true,
+    "J1_fitted_pads_outside_metal": true,
+    "J1_assumed_fillet_envelopes_outside_metal": true,
+    "J4_fitted_body_outside_metal": true,
+    "J4_fitted_pads_outside_metal": true,
+    "J4_assumed_fillet_envelopes_outside_metal": true,
+    "J5_fitted_body_outside_metal": true,
+    "J5_fitted_pads_outside_metal": true,
+    "J5_assumed_fillet_envelopes_outside_metal": true,
+    "JBOOT_fitted_body_outside_metal": true,
+    "JBOOT_fitted_pads_outside_metal": true,
+    "JBOOT_assumed_fillet_envelopes_outside_metal": true,
+    "L101_fitted_body_outside_metal": true,
+    "L101_fitted_pads_outside_metal": true,
+    "L101_assumed_fillet_envelopes_outside_metal": true,
+    "L301_fitted_body_outside_metal": true,
+    "L301_fitted_pads_outside_metal": true,
+    "L301_assumed_fillet_envelopes_outside_metal": true,
+    "Q101_fitted_body_outside_metal": true,
+    "Q101_fitted_pads_outside_metal": true,
+    "Q101_assumed_fillet_envelopes_outside_metal": true,
+    "Q301_fitted_body_outside_metal": true,
+    "Q301_fitted_pads_outside_metal": true,
+    "Q301_assumed_fillet_envelopes_outside_metal": true,
+    "R101_fitted_body_outside_metal": true,
+    "R101_fitted_pads_outside_metal": true,
+    "R101_assumed_fillet_envelopes_outside_metal": true,
+    "R102_fitted_body_outside_metal": true,
+    "R102_fitted_pads_outside_metal": true,
+    "R102_assumed_fillet_envelopes_outside_metal": true,
+    "R103_fitted_body_outside_metal": true,
+    "R103_fitted_pads_outside_metal": true,
+    "R103_assumed_fillet_envelopes_outside_metal": true,
+    "R104_fitted_body_outside_metal": true,
+    "R104_fitted_pads_outside_metal": true,
+    "R104_assumed_fillet_envelopes_outside_metal": true,
+    "R105_fitted_body_outside_metal": true,
+    "R105_fitted_pads_outside_metal": true,
+    "R105_assumed_fillet_envelopes_outside_metal": true,
+    "R106_fitted_body_outside_metal": true,
+    "R106_fitted_pads_outside_metal": true,
+    "R106_assumed_fillet_envelopes_outside_metal": true,
+    "R107_fitted_body_outside_metal": true,
+    "R107_fitted_pads_outside_metal": true,
+    "R107_assumed_fillet_envelopes_outside_metal": true,
+    "R108_fitted_body_outside_metal": true,
+    "R108_fitted_pads_outside_metal": true,
+    "R108_assumed_fillet_envelopes_outside_metal": true,
+    "R109_fitted_body_outside_metal": true,
+    "R109_fitted_pads_outside_metal": true,
+    "R109_assumed_fillet_envelopes_outside_metal": true,
+    "R112_fitted_body_outside_metal": true,
+    "R112_fitted_pads_outside_metal": true,
+    "R112_assumed_fillet_envelopes_outside_metal": true,
+    "R113_fitted_body_outside_metal": true,
+    "R113_fitted_pads_outside_metal": true,
+    "R113_assumed_fillet_envelopes_outside_metal": true,
+    "R120_fitted_body_outside_metal": true,
+    "R120_fitted_pads_outside_metal": true,
+    "R120_assumed_fillet_envelopes_outside_metal": true,
+    "R121_fitted_body_outside_metal": true,
+    "R121_fitted_pads_outside_metal": true,
+    "R121_assumed_fillet_envelopes_outside_metal": true,
+    "R122_fitted_body_outside_metal": true,
+    "R122_fitted_pads_outside_metal": true,
+    "R122_assumed_fillet_envelopes_outside_metal": true,
+    "R201_fitted_body_outside_metal": true,
+    "R201_fitted_pads_outside_metal": true,
+    "R201_assumed_fillet_envelopes_outside_metal": true,
+    "R202_fitted_body_outside_metal": true,
+    "R202_fitted_pads_outside_metal": true,
+    "R202_assumed_fillet_envelopes_outside_metal": true,
+    "R203_fitted_body_outside_metal": true,
+    "R203_fitted_pads_outside_metal": true,
+    "R203_assumed_fillet_envelopes_outside_metal": true,
+    "R204_fitted_body_outside_metal": true,
+    "R204_fitted_pads_outside_metal": true,
+    "R204_assumed_fillet_envelopes_outside_metal": true,
+    "R205_fitted_body_outside_metal": true,
+    "R205_fitted_pads_outside_metal": true,
+    "R205_assumed_fillet_envelopes_outside_metal": true,
+    "R301_fitted_body_outside_metal": true,
+    "R301_fitted_pads_outside_metal": true,
+    "R301_assumed_fillet_envelopes_outside_metal": true,
+    "R302_fitted_body_outside_metal": true,
+    "R302_fitted_pads_outside_metal": true,
+    "R302_assumed_fillet_envelopes_outside_metal": true,
+    "R401_fitted_body_outside_metal": true,
+    "R401_fitted_pads_outside_metal": true,
+    "R401_assumed_fillet_envelopes_outside_metal": true,
+    "R402_fitted_body_outside_metal": true,
+    "R402_fitted_pads_outside_metal": true,
+    "R402_assumed_fillet_envelopes_outside_metal": true,
+    "U1_fitted_body_outside_metal": true,
+    "U1_fitted_pads_outside_metal": true,
+    "U1_assumed_fillet_envelopes_outside_metal": true,
+    "U3_fitted_body_outside_metal": true,
+    "U3_fitted_pads_outside_metal": true,
+    "U3_assumed_fillet_envelopes_outside_metal": true,
+    "U5_fitted_body_outside_metal": true,
+    "U5_fitted_pads_outside_metal": true,
+    "U5_assumed_fillet_envelopes_outside_metal": true,
+    "U6_fitted_body_outside_metal": true,
+    "U6_fitted_pads_outside_metal": true,
+    "U6_assumed_fillet_envelopes_outside_metal": true,
+    "U7_fitted_body_outside_metal": true,
+    "U7_fitted_pads_outside_metal": true,
+    "U7_assumed_fillet_envelopes_outside_metal": true,
+    "Y101_fitted_body_outside_metal": true,
+    "Y101_fitted_pads_outside_metal": true,
+    "Y101_assumed_fillet_envelopes_outside_metal": true,
+    "all_envelope_positions_match_source_PCB": true,
+    "all_body_envelopes_reconstructed_from_source_positions": true,
+    "all_pad_envelopes_match_actual_source_pads": true,
+    "all_fillet_envelopes_are_exact_pad_plus_0_10mm": true,
+    "Samsung_max_body_dimensions_used": true,
+    "TE_CPF0402_max_body_dimensions_used": true,
+    "all_reported_body_pad_and_fillet_margins_match_independent_geometry": true,
+    "reported_minimum_fillet_clearance_matches": true,
+    "D303_max_body_at_least_0_100mm_allowance": true,
+    "C202_pad_at_least_0_225mm_allowance": true,
+    "R205_pad_at_least_0_150mm_allowance": true,
+    "factory_tmc_stays_no_paste": true,
+    "source_hash_matches": true,
+    "U2_copper_and_peripheral_area_ratio_preserved": true,
+    "nine_GND_thermal_vias_and_fill_cap_required": true,
+    "finished_panel_DXF_four_closed_14_vertex_contours_in_mm": true,
+    "all_four_finished_DXF_contours_match_current_notches": true,
+    "cut_delivery_scope_inherited_without_old_rectangle_geometry": true,
+    "stock_zip_crc_ok": true,
+    "cut_quote_zip_has_seven_required_files": true,
+    "stock_zip_paste_matches": true,
+    "stock_zip_pdf_matches": true,
+    "cut_quote_zip_DXF_matches": true,
+    "cut_quote_manifest_hashes_match": true,
+    "separate_local_cut_zip_crc_ok": true,
+    "all_local_cut_zip_entries_match_current_files": true,
+    "local_cut_zip_paste_has_current_rounded_EP_windows": true,
+    "review_pdf_has_three_pages": true,
+    "source_unchanged_during_validation": true,
+    "final_verified_cut_quote_zip_matches_all_current_files": true
+  },
+  "source_pcb": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/cad/TMC6460_R2_01.kicad_pcb",
+  "source_snapshot": "tmc6460_r2_rp1_s2_t1/working/stencil/source_snapshot.kicad_pcb",
+  "source_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "minimum_metal_border_mm": 0.17999999999999972,
+  "nominal_obstacle_clearances": {
+    "C101": {
+      "body_mm": 11.71,
+      "minimum_pad_mm": 11.735000000000003,
+      "minimum_assumed_fillet_mm": 11.635000000000002
+    },
+    "C102": {
+      "body_mm": 12.649999999999999,
+      "minimum_pad_mm": 12.675,
+      "minimum_assumed_fillet_mm": 12.575
+    },
+    "C103": {
+      "body_mm": 11.899999999999999,
+      "minimum_pad_mm": 11.700000000000003,
+      "minimum_assumed_fillet_mm": 11.600000000000001
+    },
+    "C104": {
+      "body_mm": 2.5021790503479155,
+      "minimum_pad_mm": 2.3463855181960223,
+      "minimum_assumed_fillet_mm": 2.207832647643387
+    },
+    "C105": {
+      "body_mm": 0.4499999999999993,
+      "minimum_pad_mm": 0.25000000000000355,
+      "minimum_assumed_fillet_mm": 0.15000000000000213
+    },
+    "C110": {
+      "body_mm": 8.139465584422602,
+      "minimum_pad_mm": 7.93892310077381,
+      "minimum_assumed_fillet_mm": 7.810537753573698
+    },
+    "C111": {
+      "body_mm": 2.120000000000001,
+      "minimum_pad_mm": 1.9100000000000001,
+      "minimum_assumed_fillet_mm": 1.8100000000000023
+    },
+    "C112": {
+      "body_mm": 7.18,
+      "minimum_pad_mm": 6.969999999999999,
+      "minimum_assumed_fillet_mm": 6.870000000000001
+    },
+    "C113": {
+      "body_mm": 11.637065781372899,
+      "minimum_pad_mm": 11.617594415368444,
+      "minimum_assumed_fillet_mm": 11.514447446577714
+    },
+    "C114": {
+      "body_mm": 10.042454879161767,
+      "minimum_pad_mm": 9.838013010765946,
+      "minimum_assumed_fillet_mm": 9.714139179567074
+    },
+    "C115": {
+      "body_mm": 5.449999999999999,
+      "minimum_pad_mm": 5.239999999999998,
+      "minimum_assumed_fillet_mm": 5.140000000000001
+    },
+    "C116": {
+      "body_mm": 6.476951443387547,
+      "minimum_pad_mm": 6.28351016550463,
+      "minimum_assumed_fillet_mm": 6.149837396224394
+    },
+    "C117": {
+      "body_mm": 3.5500000000000007,
+      "minimum_pad_mm": 3.34,
+      "minimum_assumed_fillet_mm": 3.240000000000002
+    },
+    "C118": {
+      "body_mm": 8.8,
+      "minimum_pad_mm": 8.59,
+      "minimum_assumed_fillet_mm": 8.490000000000002
+    },
+    "C119": {
+      "body_mm": 4.8431394776529,
+      "minimum_pad_mm": 4.658690803219291,
+      "minimum_assumed_fillet_mm": 4.520995465602683
+    },
+    "C120": {
+      "body_mm": 1.3148764200486682,
+      "minimum_pad_mm": 1.1268096556206821,
+      "minimum_assumed_fillet_mm": 0.9897979591815715
+    },
+    "C201": {
+      "body_mm": 1.0,
+      "minimum_pad_mm": 0.9749999999999979,
+      "minimum_assumed_fillet_mm": 0.875
+    },
+    "C202": {
+      "body_mm": 0.47169905660282896,
+      "minimum_pad_mm": 0.22500000000000142,
+      "minimum_assumed_fillet_mm": 0.125
+    },
+    "C203": {
+      "body_mm": 0.5,
+      "minimum_pad_mm": 0.4900000000000002,
+      "minimum_assumed_fillet_mm": 0.39000000000000057
+    },
+    "C204": {
+      "body_mm": 0.09500000000000064,
+      "minimum_pad_mm": 0.3750000000000018,
+      "minimum_assumed_fillet_mm": 0.27500000000000213
+    },
+    "C205": {
+      "body_mm": 0.120000000000001,
+      "minimum_pad_mm": 0.40000000000000036,
+      "minimum_assumed_fillet_mm": 0.3000000000000007
+    },
+    "C206": {
+      "body_mm": 1.325000000000001,
+      "minimum_pad_mm": 1.6000000000000014,
+      "minimum_assumed_fillet_mm": 1.5
+    },
+    "C207": {
+      "body_mm": 1.7250000000000014,
+      "minimum_pad_mm": 2.0,
+      "minimum_assumed_fillet_mm": 1.9000000000000004
+    },
+    "C208": {
+      "body_mm": 1.825000000000001,
+      "minimum_pad_mm": 1.450000000000001,
+      "minimum_assumed_fillet_mm": 1.3499999999999996
+    },
+    "C209": {
+      "body_mm": 0.3750000000000018,
+      "minimum_pad_mm": 0.3500000000000014,
+      "minimum_assumed_fillet_mm": 0.2500000000000018
+    },
+    "C301": {
+      "body_mm": 1.375,
+      "minimum_pad_mm": 1.6499999999999995,
+      "minimum_assumed_fillet_mm": 1.5499999999999998
+    },
+    "C302": {
+      "body_mm": 4.857131355028398,
+      "minimum_pad_mm": 5.177895325322829,
+      "minimum_assumed_fillet_mm": 5.061877122175133
+    },
+    "C303": {
+      "body_mm": 12.075,
+      "minimum_pad_mm": 12.350972633764519,
+      "minimum_assumed_fillet_mm": 12.25012346876553
+    },
+    "C304": {
+      "body_mm": 0.4500000000000002,
+      "minimum_pad_mm": 0.4400000000000004,
+      "minimum_assumed_fillet_mm": 0.33999999999999986
+    },
+    "C307": {
+      "body_mm": 5.1,
+      "minimum_pad_mm": 5.09,
+      "minimum_assumed_fillet_mm": 4.99
+    },
+    "C308": {
+      "body_mm": 2.8151376520518507,
+      "minimum_pad_mm": 2.6965162710430683,
+      "minimum_assumed_fillet_mm": 2.5603124809288436
+    },
+    "C309": {
+      "body_mm": 5.064785286663197,
+      "minimum_pad_mm": 5.402892743706836,
+      "minimum_assumed_fillet_mm": 5.281216715871446
+    },
+    "C401": {
+      "body_mm": 0.1999999999999993,
+      "minimum_pad_mm": 0.1899999999999995,
+      "minimum_assumed_fillet_mm": 0.08999999999999986
+    },
+    "D101": {
+      "body_mm": 5.899999999999999,
+      "minimum_pad_mm": 5.879999999999999,
+      "minimum_assumed_fillet_mm": 5.779999999999998
+    },
+    "D102": {
+      "body_mm": 2.915758906356973,
+      "minimum_pad_mm": 3.373262515725687,
+      "minimum_assumed_fillet_mm": 3.231857051294195
+    },
+    "D301": {
+      "body_mm": 3.2250000000000005,
+      "minimum_pad_mm": 3.500000000000001,
+      "minimum_assumed_fillet_mm": 3.4000000000000004
+    },
+    "D303": {
+      "body_mm": 0.09999999999999964,
+      "minimum_pad_mm": 0.2999999999999998,
+      "minimum_assumed_fillet_mm": 0.20000000000000018
+    },
+    "D304": {
+      "body_mm": 3.953637565584381,
+      "minimum_pad_mm": 4.196724913548659,
+      "minimum_assumed_fillet_mm": 4.067247226319049
+    },
+    "D401": {
+      "body_mm": 8.878178304134245,
+      "minimum_pad_mm": 9.805,
+      "minimum_assumed_fillet_mm": 9.667317363157167
+    },
+    "J1": {
+      "body_mm": 1.7950000000000017,
+      "minimum_pad_mm": 2.3200000000000003,
+      "minimum_assumed_fillet_mm": 2.219999999999999
+    },
+    "J4": {
+      "body_mm": 2.875,
+      "minimum_pad_mm": 3.6846166693429576,
+      "minimum_assumed_fillet_mm": 3.5542087727087726
+    },
+    "J5": {
+      "body_mm": 12.080341468683741,
+      "minimum_pad_mm": 12.661946927704287,
+      "minimum_assumed_fillet_mm": 12.549856572885608
+    },
+    "JBOOT": {
+      "body_mm": 8.275,
+      "minimum_pad_mm": 8.700000000000001,
+      "minimum_assumed_fillet_mm": 8.600000000000001
+    },
+    "L101": {
+      "body_mm": 13.475000000000001,
+      "minimum_pad_mm": 13.75,
+      "minimum_assumed_fillet_mm": 13.650000000000002
+    },
+    "L301": {
+      "body_mm": 0.6174544517614236,
+      "minimum_pad_mm": 2.06155281280883,
+      "minimum_assumed_fillet_mm": 1.9313207915827968
+    },
+    "Q101": {
+      "body_mm": 1.125,
+      "minimum_pad_mm": 1.5749999999999993,
+      "minimum_assumed_fillet_mm": 1.4750000000000014
+    },
+    "Q301": {
+      "body_mm": 3.875,
+      "minimum_pad_mm": 4.15,
+      "minimum_assumed_fillet_mm": 4.05
+    },
+    "R101": {
+      "body_mm": 11.579999999999998,
+      "minimum_pad_mm": 11.559999999999999,
+      "minimum_assumed_fillet_mm": 11.459999999999997
+    },
+    "R102": {
+      "body_mm": 12.45,
+      "minimum_pad_mm": 12.43,
+      "minimum_assumed_fillet_mm": 12.329999999999998
+    },
+    "R103": {
+      "body_mm": 2.8500000000000014,
+      "minimum_pad_mm": 2.8750000000000036,
+      "minimum_assumed_fillet_mm": 2.775000000000002
+    },
+    "R104": {
+      "body_mm": 13.75,
+      "minimum_pad_mm": 13.55,
+      "minimum_assumed_fillet_mm": 13.45
+    },
+    "R105": {
+      "body_mm": 14.149999999999999,
+      "minimum_pad_mm": 13.920000000000002,
+      "minimum_assumed_fillet_mm": 13.82
+    },
+    "R106": {
+      "body_mm": 0.1999999999999993,
+      "minimum_pad_mm": 0.17999999999999972,
+      "minimum_assumed_fillet_mm": 0.08000000000000007
+    },
+    "R107": {
+      "body_mm": 14.149999999999999,
+      "minimum_pad_mm": 13.920000000000002,
+      "minimum_assumed_fillet_mm": 13.82
+    },
+    "R108": {
+      "body_mm": 13.727436031539176,
+      "minimum_pad_mm": 13.497214527449728,
+      "minimum_assumed_fillet_mm": 13.382630533643226
+    },
+    "R109": {
+      "body_mm": 13.61221877579111,
+      "minimum_pad_mm": 13.381360170027559,
+      "minimum_assumed_fillet_mm": 13.272558155834163
+    },
+    "R112": {
+      "body_mm": 15.36465098855161,
+      "minimum_pad_mm": 15.290676898031688,
+      "minimum_assumed_fillet_mm": 15.17052405159426
+    },
+    "R113": {
+      "body_mm": 14.899999999999999,
+      "minimum_pad_mm": 14.879999999999999,
+      "minimum_assumed_fillet_mm": 14.779999999999998
+    },
+    "R120": {
+      "body_mm": 2.4060133000463644,
+      "minimum_pad_mm": 2.2138202275704315,
+      "minimum_assumed_fillet_mm": 2.0729206448873025
+    },
+    "R121": {
+      "body_mm": 5.289697533886034,
+      "minimum_pad_mm": 5.098431131240278,
+      "minimum_assumed_fillet_mm": 4.957620396924315
+    },
+    "R122": {
+      "body_mm": 14.149999999999999,
+      "minimum_pad_mm": 13.920000000000002,
+      "minimum_assumed_fillet_mm": 13.82
+    },
+    "R201": {
+      "body_mm": 0.22500000000000142,
+      "minimum_pad_mm": 0.17999999999999972,
+      "minimum_assumed_fillet_mm": 0.0799999999999983
+    },
+    "R202": {
+      "body_mm": 0.5500000000000007,
+      "minimum_pad_mm": 0.3200000000000003,
+      "minimum_assumed_fillet_mm": 0.21999999999999886
+    },
+    "R203": {
+      "body_mm": 3.5556293395122043,
+      "minimum_pad_mm": 3.443080016496857,
+      "minimum_assumed_fillet_mm": 3.3128235691023433
+    },
+    "R204": {
+      "body_mm": 0.1999999999999993,
+      "minimum_pad_mm": 0.17999999999999972,
+      "minimum_assumed_fillet_mm": 0.08000000000000007
+    },
+    "R205": {
+      "body_mm": 0.16999999999999993,
+      "minimum_pad_mm": 0.15000000000000036,
+      "minimum_assumed_fillet_mm": 0.05000000000000071
+    },
+    "R301": {
+      "body_mm": 5.92,
+      "minimum_pad_mm": 5.9,
+      "minimum_assumed_fillet_mm": 5.8
+    },
+    "R302": {
+      "body_mm": 5.92,
+      "minimum_pad_mm": 5.9,
+      "minimum_assumed_fillet_mm": 5.8
+    },
+    "R401": {
+      "body_mm": 5.899999999999999,
+      "minimum_pad_mm": 5.879999999999999,
+      "minimum_assumed_fillet_mm": 5.779999999999998
+    },
+    "R402": {
+      "body_mm": 0.8949999999999996,
+      "minimum_pad_mm": 1.1750000000000007,
+      "minimum_assumed_fillet_mm": 1.0749999999999993
+    },
+    "U1": {
+      "body_mm": 3.3249999999999993,
+      "minimum_pad_mm": 3.599999999999998,
+      "minimum_assumed_fillet_mm": 3.5
+    },
+    "U3": {
+      "body_mm": 1.0249999999999995,
+      "minimum_pad_mm": 1.2999999999999998,
+      "minimum_assumed_fillet_mm": 1.1999999999999993
+    },
+    "U5": {
+      "body_mm": 0.7750000000000004,
+      "minimum_pad_mm": 1.2950000000000017,
+      "minimum_assumed_fillet_mm": 1.1950000000000038
+    },
+    "U6": {
+      "body_mm": 10.525000000000002,
+      "minimum_pad_mm": 10.675,
+      "minimum_assumed_fillet_mm": 10.575
+    },
+    "U7": {
+      "body_mm": 0.7749999999999995,
+      "minimum_pad_mm": 1.25,
+      "minimum_assumed_fillet_mm": 1.1499999999999995
+    },
+    "Y101": {
+      "body_mm": 0.1750000000000007,
+      "minimum_pad_mm": 0.25,
+      "minimum_assumed_fillet_mm": 0.15000000000000213
+    }
+  },
+  "minimum_border_note": "Conservative rectangle bounds; minimum falls on a straight aperture edge. No combination of assembly, cutting or manual alignment tolerances is claimed.",
+  "pdf_visual_review": {
+    "status": "PASS",
+    "pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "method": "Final three-page PDF rendered with Poppler at 1800 pixels; each page visually inspected for geometry, current source hash, rounded EP windows, updated C202 and whole-contour clearances, readable notes and clipping.",
+    "pdf_sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976",
+    "rendered_page_sha256": {
+      "1": "0d86296b21660e455c5ff40358c30aaf948c9547373afa63d3007e82c234db43",
+      "2": "345c1a825acee3b6305c0642a81cde585a2c12e06802b4fb44faba8dc57c1ece",
+      "3": "7fac7d6930269ea67f85438e2b051b3a2eeb7d80a00bd6221db0bd87d8cf6fef"
+    }
+  },
+  "peripheral_apertures_unchanged": true,
+  "EP_windows_rounded_to_R0_05_mm": true,
+  "exact_EP_coverage_percent": 64.74841195253939,
+  "orders_placed": false
+}

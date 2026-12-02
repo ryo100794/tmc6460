@@ -1,0 +1,72 @@
+{
+  "input_catalog_sha256": "2f89d32ca9725874c5a04a2f5c8dce0d2289df52dbca7e4aafb48e50a797df7d",
+  "input_pcb_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ and https://easyeda.com",
+  "catalog_url": "https://easyeda.com/api/products/C5143397/components",
+  "rotation_matches_deg": 270,
+  "rotation_fits": {
+    "0": [
+      2.6614545526823052,
+      [
+        7.279999999999943,
+        5.0275025999999645
+      ]
+    ],
+    "90": [
+      3.763865123689575,
+      [
+        9.532497400000036,
+        7.279999999999942
+      ]
+    ],
+    "180": [
+      2.6614545526823057,
+      [
+        7.280000000000058,
+        9.532497400000036
+      ]
+    ],
+    "270": [
+      5.157518783750543e-05,
+      [
+        5.0275025999999645,
+        7.280000000000058
+      ]
+    ]
+  },
+  "signal_pad_count": 12,
+  "signal_rms_mm": 5.157518783750543e-05,
+  "head_as_board_xy_mm": [
+    5.0275025999999645,
+    7.280000000000058
+  ],
+  "pcb_anchor_mm": [
+    3.6,
+    7.28
+  ],
+  "native_fab_body_center_mm": [
+    3.6,
+    7.28
+  ],
+  "exact_catalog_layer99_body_center_mm": [
+    3.599997199999941,
+    7.279974600000007
+  ],
+  "exact_catalog_raw_bbox_center_mm": [
+    3.8474947999999562,
+    7.270094000000004
+  ],
+  "head_minus_native_anchor_mm": [
+    1.4275025999999644,
+    5.773159728050814e-14
+  ],
+  "mouth": "Faces PCB left edge on native design and exact catalog pose",
+  "locator_holes_max_delta_mm": 1.2713772053443017e-05,
+  "shell_pads_max_delta_mm": 5.8137767915655685e-06,
+  "recommendation": "Retain existing manufacturing-review CPL J1 row; no JLC placement preview has verified their actual machine pickup datum. API Head is Ref-like, not physical body midpoint. Do not shift by +1.4275 mm to equal Head.",
+  "exporter_references": [
+    "https://docs.easyeda.com/en/PCB/Export-Coordinate/index.html",
+    "https://prodocs.easyeda.com/en/pcb/export-pick-and-place-file/",
+    "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly"
+  ]
+}

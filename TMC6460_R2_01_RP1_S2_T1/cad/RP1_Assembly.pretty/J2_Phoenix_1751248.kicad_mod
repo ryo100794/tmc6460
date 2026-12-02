@@ -1,0 +1,94 @@
+(footprint "J2_Phoenix_1751248"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c0216dcb-4912-4fe5-9fb5-064ae9b7edc6")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "12V POWER"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b558f9d9-724a-47f9-bd8c-ebb53fce9012")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d994a91e-cfd4-4e8e-ba4a-2096700f2c38")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b8bf77a-3b3a-42a9-9fa2-2fc01871b2f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -4 -3.85)
+		(end 4 3.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d7e3e74a-01fe-4841-9271-80e10a45c96f")
+	)
+	(fp_rect
+		(start -3.75 -3.6)
+		(end 3.75 3.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3edd8333-0f13-4e2f-ba1c-a2dcb939362e")
+	)
+	(pad "1" thru_hole oval
+		(at -1.75 0)
+		(size 2 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d04570d8-1a71-40c2-9227-5254a6c1f361")
+	)
+	(pad "2" thru_hole oval
+		(at 1.75 0)
+		(size 2 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7ceec059-b362-498c-91ab-39cc7953155b")
+	)
+	(embedded_fonts no)
+)

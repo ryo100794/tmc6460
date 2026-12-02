@@ -1,0 +1,49 @@
+{
+  "review": {
+    "path": "TMC6460_R2_01_RP1_S2_T1_review.pdf",
+    "sha256": "fed0b2895af22dcb20a14590ddddc6d8da7277a8f49b96ca5780e39791cd22d6",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "status": "PASS",
+    "method": "Original four-page T1 review retained as pages 1-4 with extracted text verified unchanged. Report author rendered and visually reviewed the new fit supplement, now pages 5-6; current T1 and old C2 lines, dimensions and 75 factory components plus JBOOT terminology verified.",
+    "source_four_page_pdf_sha256": "08401e8b954fb5d1cd2227a3f6c20d001d76ce711d8b4b286c221413f26630c3",
+    "new_fit_pdf": "TMC6460_R2_01_stencil_fit_review.pdf",
+    "new_fit_pdf_sha256": "c25aea2a3f7f90be4df27282f4165c743961e3189a8d56ec563e58b7a9056489"
+  },
+  "schematic": {
+    "path": "TMC6460_R2_01_RP1_S2_T1_schematic.pdf",
+    "sha256": "876f06d24bf87bde2de23ed625d4ad1be852b15fa9b7db70781328eafdc6dd48",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "status": "PASS",
+    "method": "All pages rendered with Poppler and visually checked as page/contact images. Circuit specialist also reviewed schematic pages 3 and 4 individually."
+  },
+  "original_four_page_review": {
+    "path": "TMC6460_R2_01_RP1_S2_T1_review.pdf",
+    "sha256": "08401e8b954fb5d1cd2227a3f6c20d001d76ce711d8b4b286c221413f26630c3",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "status": "PASS",
+    "method": "All pages rendered with Poppler and visually checked as page/contact images. Circuit specialist also reviewed schematic pages 3 and 4 individually.",
+    "source_status": "Historical T1 source report before the two-page fit supplement; preserved as pages 1-4 of current report.",
+    "source_package_sha256": "35766af3f18d10339131ddd6ea3583de5b2b0ed3826e5129e664a1deb30c0c45"
+  }
+}

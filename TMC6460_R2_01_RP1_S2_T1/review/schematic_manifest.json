@@ -1,0 +1,27 @@
+{
+  "source_sha256": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5",
+  "components": 84,
+  "instances": 96,
+  "page_count": 8,
+  "wire_segments": 465,
+  "files": [
+    "cad/TMC6460_R2_01.kicad_sch",
+    "cad/TMC6460_R2_01_Power.kicad_sch",
+    "cad/TMC6460_R2_01_Motor_Power.kicad_sch",
+    "cad/TMC6460_R2_01_Host_Feedback.kicad_sch",
+    "cad/TMC6460_R2_01_MCU_Power.kicad_sch",
+    "cad/TMC6460_R2_01_Clock_Debug.kicad_sch",
+    "cad/TMC6460_R2_01_USB.kicad_sch",
+    "cad/TMC6460_R2_01_RS485.kicad_sch"
+  ],
+  "sheet_wire_segments": {
+    "Power": 81,
+    "Motor_Power": 82,
+    "Host_Feedback": 44,
+    "MCU_Power": 91,
+    "Clock_Debug": 65,
+    "USB": 57,
+    "RS485": 45
+  },
+  "presentation": "Functional multi-unit devices; component pins joined by real schematic wires. Local labels name drawn nets; only common supplies cross sheets."
+}

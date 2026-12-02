@@ -1,0 +1,317 @@
+{
+  "revision": "R2-01 RP1 S2",
+  "generated_utc": "2026-11-30T01:46:26.250686+00:00",
+  "scope": "USB supply and VM_SENSE circuit design, ADC placement/routing, independent final pin/BOM comparison, and eight-sheet schematic visual QA.",
+  "status": "INDEPENDENT_PIN_CONNECTIVITY_AND_PDF_QA_PASS; CONDITIONAL_DESIGN_CHECK",
+  "authoritative_files": {
+    "pcb": {
+      "path": "/workspace/scratch/46fe8e443577/work/rpfix_project/output/cad/TMC6460_R2_01.kicad_pcb",
+      "sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643"
+    },
+    "bom": {
+      "path": "/workspace/scratch/46fe8e443577/work/rpfix_project/output/review/components.json",
+      "sha256": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5"
+    },
+    "netlist": {
+      "path": "/workspace/scratch/46fe8e443577/work/rpfix_project/output/review/schematic.net.xml",
+      "sha256": "f586b2bf6b1ebd3e813fc4f0dc69f1e8d7e10d140857fec02e696a1bf5ed0b4a"
+    },
+    "schematic_pdf": {
+      "path": "/workspace/scratch/46fe8e443577/work/rpfix_project/output/pdf/TMC6460_R2_01_schematic.pdf",
+      "sha256": "afd69dcfe76beafeebfc979ce500a9765e4e4d19da43433a83eb283788839268"
+    }
+  },
+  "independent_pin_audit": {
+    "status": "PASS",
+    "checked_reference_count": 14,
+    "checked_references": [
+      "U7",
+      "Q301",
+      "Q101",
+      "D102",
+      "D303",
+      "D304",
+      "U3",
+      "C308",
+      "C309",
+      "R120",
+      "R121",
+      "C120",
+      "R201",
+      "U1"
+    ],
+    "errors": [],
+    "report": {
+      "path": "/workspace/scratch/46fe8e443577/work/rpfix_adc/final_pin_check.json",
+      "sha256": "cb122b437f2fd8ed1abf736a348c0978baf3f7166a3d1003560fcd6728939659"
+    },
+    "method": "Compared official manufacturer pin roles with final components.json, actual numbered PCB pads, and native schematic XML. Sheet prefixes alone are removed for net-name comparison. MPN/JLC identity and footprint IDs are checked.",
+    "critical_results": [
+      "U7: 1 VCAP, 2 GND, 3 EN=USB_VBUS, 4 CATHODE=BUCK_VIN, 5 GATE, 6 ANODE=USB_VBUS.",
+      "Q301: D=1/2/5/6, G=3, S=4. Exposed D and S are duplicate pads 1 and 4; there are no electrical pins 7/8.",
+      "C309 connects VCAP to USB_VBUS/ANODE; C308 connects USB_VBUS to GND.",
+      "D303 remains the VM-side diode: pin 2 anode=VM, pin 1 cathode=BUCK_VIN.",
+      "Q101: 1 gate=+3V3, 2 source=VM_SENSE, 3 drain=VM_SENSE_RAW. R120=220k, R121=10k; C120=10nF is on the drain side.",
+      "D102: pin 1 cathode=VM_SENSE, pin 2 anode=GND. U1 GPIO26_ADC0 pin 40 connects VM_SENSE.",
+      "D302 and C121 are absent as intended."
+    ]
+  },
+  "pdf_visual_qa": {
+    "page_count": 8,
+    "review_resolution_dpi": {
+      "Power_page_2": 150,
+      "Clock_Debug_page_6": 150,
+      "other_six_pages": 80,
+      "R201_detail_page_3": 216
+    },
+    "status": "PASS: Power and Clock_Debug reviewed at 150 dpi; all eight pages reviewed for major overlap/clipping; the final page 3 R201 correction confirmed at 216 dpi.",
+    "display_fixes": [
+      "D301 Reference/Value moved clear of its wire.",
+      "D304 visible label shortened to 5.5 V TVS using Display_Value; original Value, MPN and BOM properties retained.",
+      "Q101 Reference/Value moved clear of VM_SENSE_RAW wire.",
+      "R201 Reference/Value moved above adjacent +3V3 label; symbol pins, value and wires unchanged."
+    ],
+    "generator": "/workspace/scratch/46fe8e443577/work/rpfix_project/build_schematic.py",
+    "generator_syntax": "PASS; AST parsed after display-only edits.",
+    "images_directory": "/workspace/scratch/46fe8e443577/work/rpfix_adc/final_qa",
+    "reviewed_pdf_sha256": "afd69dcfe76beafeebfc979ce500a9765e4e4d19da43433a83eb283788839268",
+    "final_page_3_images": [
+      "/workspace/scratch/46fe8e443577/work/rpfix_adc/final_qa/sheet-3-final.png",
+      "/workspace/scratch/46fe8e443577/work/rpfix_adc/final_qa/r201_detail_final.png"
+    ],
+    "remaining_observed_text_overlaps": [],
+    "scope_limit": "A visual presentation check; it does not replace electrical netlist verification or manufacturer/assembly qualification.",
+    "generator_sha256": "4d24c4cf633bbd99f3763848bd9473acbbac8c940599fdb4b22cfc75502a37d9"
+  },
+  "adc_layout_handoff": {
+    "final_positions_x_y_mm_angle_deg": {
+      "Q101": [
+        17.65,
+        16.15,
+        270
+      ],
+      "D102": [
+        17.9,
+        18.95,
+        90
+      ],
+      "R120": [
+        16.95,
+        18.0,
+        90
+      ],
+      "R121": [
+        18.1,
+        20.9,
+        90
+      ],
+      "R201": [
+        15.45,
+        15.2,
+        0
+      ],
+      "R205": [
+        15.45,
+        16.0,
+        0
+      ],
+      "C120": [
+        16.1,
+        17.25,
+        90
+      ],
+      "R203": [
+        4.7,
+        19.7,
+        0
+      ]
+    },
+    "assembly_side": "F.Cu for all added/moved assembled components; existing rear SWD lands remain PCB-only.",
+    "integrated_by_parent": true,
+    "superseded_intermediate_board": "/workspace/scratch/46fe8e443577/work/rpfix_adc/adc_final.kicad_pcb",
+    "patch_manifest": "/workspace/scratch/46fe8e443577/work/rpfix_adc/adc_patch_manifest.json",
+    "body_review": "/workspace/scratch/46fe8e443577/work/rpfix_adc/adc_body_independent.json",
+    "body_review_scope": "Independent maximum-body check on ADC integration stage; retained positions are the eight entries above. It is not a whole-board manufacturing clearance approval.",
+    "minimum_body_to_body_gap_mm": 0.175,
+    "minimum_body_to_other_pad_gap_mm": 0.125,
+    "measured_copper_gaps_mm": {
+      "R201_R205": 0.16,
+      "R205_C120": 0.17,
+      "C120_C104": 0.14,
+      "R121_C119": 0.17
+    },
+    "low_speed_routing": "ADC, IREF, nFAULT, moved SLEEPN pullup, 3V3 branches and ground branches were reconnected. ENC_A uses In3; HALL_V/ENC_B use B.Cu via-preserving paths supplied by the layout agent.",
+    "root_final_drc": "Parent owns the integrated final DRC/ERC/native parity records; do not substitute the superseded ADC-stage DRC.",
+    "final_root_record": "Parent final_verification.json records 84 refs, 59 nets, 315 actual pads and native parity 0. Legacy output/review status files are excluded by parent from final package."
+  },
+  "design_acceptance_conditions": {
+    "scope": "Normal power-up/down and USB/VM changeover; not arbitrary instantaneous shorts on +3V3.",
+    "adc": {
+      "normal_VM_V": [
+        10.8,
+        13.2
+      ],
+      "nominal_VM_divisor": 23,
+      "ADC_at_12V_V": 0.5217391304347826,
+      "IOVDD_min_V": 3.15,
+      "firmware_wait_after_IOVDD_valid_ms": 20,
+      "firmware": "Disable GPIO26 digital input enable, pulls and output; configure ADC and reject samples during settling or rail transitions.",
+      "qualification_limits": {
+        "total_3V3_capacitance_effective_min_F": 1e-05,
+        "3V3_discharge_current_max_A": 0.5,
+        "3V3_fall_slew_max_V_per_s": 49999.99999999999,
+        "source_node_lag_capacitance_max_F": 1e-10,
+        "source_drain_coupling_capacitance_budget_F": 1e-10,
+        "source_gate_coupling_capacitance_budget_F": 2e-10,
+        "total_positive_leakage_budget_A": 1.5e-05,
+        "C120_effective_min_F": 5e-09,
+        "C120_effective_max_F": 1.265e-08,
+        "VM_stress_max_V": 24.4,
+        "ambient_C": [
+          -40,
+          85
+        ]
+      },
+      "conditional_max_ADC_minus_IOVDD_V": 0.22634904281882912,
+      "off_state_leakage_budget_output_V": 0.15254999999999996,
+      "qualification_note": "MOS capacitance/leakage over the actual bias and temperature, source-node capacitance, 3V3 effective C, and discharge slew remain board acceptance conditions. No unconditional powered-off IC or arbitrary instantaneous-rail-short guarantee is claimed."
+    },
+    "usb": {
+      "qualification_limits": {
+        "VBUS_min_at_board_V": 4.35,
+        "USB_input_current_max_A": 0.5,
+        "Q301_effective_Ron_max_ohm_over_temperature": 0.2,
+        "USB_power_trace_resistance_max_ohm": 0.1,
+        "buck_efficiency_floor_for_current_budget": 0.8,
+        "USB_3V3_output_current_budget_A": 0.45
+      },
+      "minimum_BUCK_VIN_V": 4.2,
+      "AP63200_headroom_V": 0.40000000000000036,
+      "C309_effective_min_nF": 100,
+      "C308_effective_min_nF": 22,
+      "C301_effective_min_nF": 100,
+      "VM_reverse_stress_max_V": 24.4,
+      "qualification_note": "USB attach inrush, transient source droop, allowable USB current, hot MOS on-resistance, power-trace resistance, and assembled thermal behavior require measurement. LM74700 is not an inrush limiter. Typical capacitor DC-bias curves do not establish guaranteed lot minima."
+    },
+    "VM_D303": {
+      "qualification_converter_input_current_max_A": 0.22,
+      "forward_drop_budget_V": 0.6,
+      "power_budget_W": 0.132,
+      "thermal_note": "The 1 A headline applies at specified solder-point temperature; it is not an 85 C board current guarantee. This diode supplies only the converter, not motor current."
+    }
+  },
+  "supporting_artifacts": {
+    "wiring_and_bom": "/workspace/scratch/46fe8e443577/work/rpfix_power/wiring_and_bom.json",
+    "design_delta": "/workspace/scratch/46fe8e443577/work/rpfix_power/components_delta.json",
+    "worst_case_calculations": "/workspace/scratch/46fe8e443577/work/rpfix_power/worst_case_calculations.json",
+    "manufacturer_source_manifest": "/workspace/scratch/46fe8e443577/work/rpfix_power/source_manifest.json",
+    "design_notes": "/workspace/scratch/46fe8e443577/work/rpfix_power/design_notes_ja.txt",
+    "firmware_conditions": "/workspace/scratch/46fe8e443577/work/rpfix_power/firmware_conditions_ja.txt",
+    "capacitor_dc_bias": "/workspace/scratch/46fe8e443577/work/rpfix_power/capacitor_dc_bias.json"
+  },
+  "manufacturer_references": [
+    {
+      "part": "LM74700-Q1",
+      "manufacturer": "Texas Instruments",
+      "revision": "SNOSD17G, December2020",
+      "url": "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/lm74700-q1.pdf",
+      "sections": "p3 DBV pins; p5 voltage limits; pp6-7 electrical; p17 capacitances; p22 ORing; p23 layout",
+      "sha256": "e16b3a8c0023201fafa5825436f5f2dd6f885b92b84e65602b3f50d741c58b6f"
+    },
+    {
+      "part": "DMT6012LFDF-7",
+      "manufacturer": "Diodes Incorporated",
+      "revision": "DS41142Rev4-2, February2020",
+      "url": "https://www.diodes.com/assets/Datasheets/DMT6012LFDF.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/DMT6012LFDF.pdf",
+      "sections": "p1 bottom-view pinout; p3 ratings/electrical; pp4-5 typical characteristics; p7 land pattern",
+      "sha256": "3da4b5fe0ae65aad5ef3a77173b2d64185ac84bda54c389ce8963171ae90c349"
+    },
+    {
+      "part": "NX3020NAKW,115",
+      "manufacturer": "Nexperia",
+      "revision": "29October2013, Nexperia branding2017",
+      "url": "https://assets.nexperia.com/documents/data-sheet/NX3020NAKW.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/NX3020NAKW.pdf",
+      "sections": "p2 pins; p5 IDSS; p6 Ron/Ciss/Qg",
+      "sha256": "592b7730aa058920768883d6b73815126a4fa705f936ccb4a2d97fbd448b1227"
+    },
+    {
+      "part": "RB751S40T1G",
+      "manufacturer": "onsemi",
+      "revision": "Rev9, July2024",
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/rb751s40t1-d.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/rb751s40t1-d.pdf",
+      "sections": "p1 pins; p2 Vf/leakage/capacitance",
+      "sha256": "7a291a496ac54f22d29eee5f1c3e8e0d742791eb7602ad88c86dafc51f1e4ed1"
+    },
+    {
+      "part": "PMEG4010CEJ,115",
+      "manufacturer": "Nexperia",
+      "revision": "1October2022",
+      "url": "https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/PMEG4010CEJ.pdf",
+      "sections": "p1 pins; p2 thermal/current ratings; p3 electrical",
+      "sha256": "378861b96f1aa490dca0818999999db0b460da2441fb7170b3c75699c156524f"
+    },
+    {
+      "part": "TPD1E10B06DPYR",
+      "manufacturer": "Texas Instruments",
+      "revision": "SLLSEB1G, August2024",
+      "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/tpd1e10b06.pdf",
+      "sections": "p3 pins; p4 5.5V operation; p5 clamp; p11 layout; DPY0002A package drawing",
+      "sha256": "62f83175c720f1b81789501a5b895f9ea5817647bf5bd639ee39bfbfebb43db3"
+    },
+    {
+      "part": "AP63200WU-7",
+      "manufacturer": "Diodes Incorporated",
+      "revision": "DS41326Rev3-2, November2024",
+      "url": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/ap63200.pdf",
+      "sections": "p4 input3.8..32V; p5 CCM FB0.792..0.808V and soft-start4ms typical",
+      "sha256": "ef99daa3789d835bc025dfcb4c605c5c2e6d3e7223e86d40b33e6b497ea5a722"
+    },
+    {
+      "part": "CL10B224KB8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "revision": "Issued30August2021",
+      "url": "https://product.samsungsem.com/mlcc/CL10B224KB8NNN.do",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/CL10B224KB8NNN_spec.pdf",
+      "sections": "pp1-2 dimensions/tolerance/X7R; officialPOST/part/download.do masterKey=CL10B224KB8NNN&type=specsheet",
+      "sha256": "ad5a9d77d80c7c214965bb24b485816b7619deee1856fd464cd9b3c65fe5e1d7"
+    },
+    {
+      "part": "CL21A226MOQNNNE",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "revision": "Issued13November2025",
+      "url": "https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_power/sources/CL21A226MOQNNN_spec.pdf",
+      "sections": "pp1-2 dimensions/tolerance/X5R; officialPOST/part/download.do masterKey=CL21A226MOQNNN&type=specsheet; currentpage NRND",
+      "sha256": "7e3311b51d8eecd5248cb47998b579c426109291d53d8d9c6494e842cc4f5f58"
+    },
+    {
+      "part": "RP2354A/RP2350",
+      "manufacturer": "Raspberry Pi",
+      "revision": "Release9,build19November2026",
+      "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+      "file": "/workspace/scratch/46fe8e443577/inputs/rp2350_datasheet.pdf",
+      "sections": "p1332 ADC0pin40; p1335 GPIO abs; p1336 leakage; pp1358-1359 E9;12.4.3 ADC"
+    },
+    {
+      "part": "CPF0402B60K4E1 / TE 1879216-9",
+      "manufacturer": "TE Connectivity",
+      "url": "https://www.te.com/en/product-1879216-9.html",
+      "file": "/workspace/scratch/46fe8e443577/work/rpfix_adc/te_cpf0402_drawing.pdf",
+      "sections": "Drawing 1879216 Rev BA, 16 February 2005; 0402 maximum body 1.05 x 0.55 mm. CPF series data: 60.4 kohm, 0.1%, 25 ppm/K.",
+      "supplier_url": "https://jlcpcb.com/partdetail/TEConnectivity-CPF0402B60K4E1/C2080681"
+    }
+  ],
+  "release_state": {
+    "bench_test_performed": false,
+    "order_placed": false,
+    "manufacturing_release": false,
+    "interpretation": "Connectivity and presentation are independently checked. Conditional calculations and unresolved board acceptance limits are engineering review evidence, not a production qualification."
+  }
+}

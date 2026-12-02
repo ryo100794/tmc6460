@@ -1,0 +1,393 @@
+{
+  "pcb": "/workspace/scratch/46fe8e443577/work/rpfix_project/output/cad/TMC6460_R2_01.kicad_pcb",
+  "sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "segment_lengths_mm": {
+    "RP_USB_DP | MCU to 27 ohm resistor": 1.4388225099390857,
+    "RP_USB_DM | MCU to 27 ohm resistor": 2.3533805746188334,
+    "USB_DP | paired USB main route, L5 reference": 6.164948397441021,
+    "USB_DM | paired USB main route, L5 reference": 7.661419661993606,
+    "USB_DP | paired connector to ESD route": 3.609924240492738,
+    "USB_DM | paired connector to ESD route": 2.755538238691624,
+    "USB_DP | USB-C duplicate D+ contacts": 2.3182337649086286,
+    "USB_DM | USB-C duplicate D- contacts": 2.3600000000000003
+  },
+  "primary_track_path_mm": {
+    "USB_DP": 11.213695147872844,
+    "USB_DM": 12.770338475304063
+  },
+  "primary_copper_length_skew_mm": 1.5566433274312192,
+  "usb_via_counts": {
+    "USB_DP": 4,
+    "USB_DM": 4
+  },
+  "plane_sampling_mm": 0.025,
+  "plane_sample_offsets": "centre and both trace edges",
+  "transition_exclusion_mm": 0.4,
+  "plane_sampling_note": "Only local regions within 0.40 mm of USB through-vias are treated as transitions; all other samples require filled ground copper on the immediately adjacent layer. This tests planar reference continuity, not a 3D impedance field solution.",
+  "plane_samples": {
+    "In1.Cu": {
+      "sample_count": 1314,
+      "reference_copper_present": 1117,
+      "local_signal_via_transition": 197
+    },
+    "In4.Cu": {
+      "sample_count": 2313,
+      "reference_copper_present": 1950,
+      "local_signal_via_transition": 363
+    }
+  },
+  "unexpected_reference_gaps": [],
+  "u6": {
+    "reference": "U6",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPD2EUSB30ADRTR",
+    "jlc_part": "C94934",
+    "footprint": "Package_TO_SOT_SMD:Texas_DRT-3",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf",
+    "pins": {
+      "1": {
+        "name": "D+",
+        "net": "USB_DP"
+      },
+      "2": {
+        "name": "D-",
+        "net": "USB_DM"
+      },
+      "3": {
+        "name": "GND",
+        "net": "GND"
+      }
+    },
+    "placement_mm": [
+      8.6,
+      27.45
+    ],
+    "rotation_deg": 180,
+    "pad_positions_mm": {
+      "1": [
+        8.95,
+        27.025
+      ],
+      "2": [
+        8.25,
+        27.025
+      ],
+      "3": [
+        8.6,
+        27.875
+      ]
+    },
+    "pad_size_mm": [
+      0.3,
+      0.3
+    ],
+    "body_size_mm": [
+      1.0,
+      0.8
+    ],
+    "note": "VBUS clamp replaced separately by parent. Procurement must use TI C94934, not TECH PUBLIC C3011197."
+  },
+  "uniform_main_width_gap_mm": [
+    0.14,
+    0.14
+  ],
+  "connector_neck_width_gap_mm": [
+    0.13,
+    0.14
+  ],
+  "actual_usb_paths": [
+    {
+      "net": "RP_USB_DP",
+      "purpose": "MCU to 27 ohm resistor",
+      "layer": "F.Cu",
+      "from": [
+        "U1",
+        52
+      ],
+      "to": [
+        "R101",
+        1
+      ],
+      "length_mm": 1.4388225099390857,
+      "track_uuids": [
+        "2dc6769e-d762-410e-a194-abfb96f1f2b3",
+        "0ecae6ae-89b4-49eb-940e-03bc1e48882f",
+        "a219f5a4-d88b-4e4d-b122-c494bbb59579"
+      ]
+    },
+    {
+      "net": "RP_USB_DM",
+      "purpose": "MCU to 27 ohm resistor",
+      "layer": "F.Cu",
+      "from": [
+        "U1",
+        51
+      ],
+      "to": [
+        "R102",
+        1
+      ],
+      "length_mm": 2.3533805746188334,
+      "track_uuids": [
+        "d0dd60ed-4fdf-430e-9f2b-07e891137c32",
+        "7f8d2397-a73c-452d-a804-fa917f786a9a",
+        "11162d77-cb61-47e6-88c1-2a9915897ff9",
+        "14105f1f-4c67-4dac-8b06-ba42844c95a0",
+        "f18bf367-4827-495f-a720-0c5a444dc014"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "purpose": "paired USB main route, L5 reference",
+      "layer": "B.Cu",
+      "from": [
+        "R101",
+        2
+      ],
+      "to": [
+        "U6",
+        1
+      ],
+      "length_mm": 6.164948397441021,
+      "track_uuids": [
+        "f5955b45-4823-4814-ba12-5c9b3ae1a24e",
+        "1bce6f7e-45b9-40a5-a11c-ffe3be44d2fb",
+        "aff22ed2-cb2c-41b7-aa4d-2b15192e43c7",
+        "91e30a44-2e49-4b72-aa08-47170546dade",
+        "3267d256-003f-49f0-a7ab-6c48733f673b"
+      ]
+    },
+    {
+      "net": "USB_DM",
+      "purpose": "paired USB main route, L5 reference",
+      "layer": "B.Cu",
+      "from": [
+        "R102",
+        2
+      ],
+      "to": [
+        "U6",
+        2
+      ],
+      "length_mm": 7.661419661993606,
+      "track_uuids": [
+        "280468ca-e429-4773-bd33-b42de9a14171",
+        "d5a8de4d-c257-4fc5-9654-1e9e5537f184",
+        "59b47312-9326-4711-97d9-7a7079d6ebb8",
+        "259b3ad4-b1c8-47f4-ab96-de3257f9cdd0",
+        "30ecbe26-33ec-4150-9908-b45ab3d7609b",
+        "d382814e-8198-4a1f-96fb-6c91832e8482",
+        "3340299e-5a38-45ad-aa65-98e5870da417",
+        "323089cb-165c-4cd3-aa96-57abccca29e5"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "purpose": "paired connector to ESD route",
+      "layer": "F.Cu",
+      "from": [
+        "J1",
+        "A6"
+      ],
+      "to": [
+        "U6",
+        1
+      ],
+      "length_mm": 3.609924240492738,
+      "track_uuids": [
+        "6868640f-014b-40c0-999a-49b6fb9bed16",
+        "16f2af37-3853-443f-a26d-154974579555",
+        "41205575-b0bd-44b7-acb6-4d835e0e3a29",
+        "e42e3efd-83ad-445f-b433-455468f94d18",
+        "08d5350b-6fca-40f8-8585-643b88b87d2c",
+        "e66efbba-bb04-418a-8036-76319f97bc10",
+        "172d7eb9-bccc-4398-884d-b52862678eb5"
+      ]
+    },
+    {
+      "net": "USB_DM",
+      "purpose": "paired connector to ESD route",
+      "layer": "F.Cu",
+      "from": [
+        "J1",
+        "A7"
+      ],
+      "to": [
+        "U6",
+        2
+      ],
+      "length_mm": 2.755538238691624,
+      "track_uuids": [
+        "3f334d25-5705-4af3-a142-613955566df9",
+        "aec947e3-63c1-4b07-a202-e56b8051ce76",
+        "5ec537ac-653f-4776-a030-95bcd2be873e",
+        "6646d587-1d06-49a7-9960-7e306bef454c"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "purpose": "USB-C duplicate D+ contacts",
+      "layer": "B.Cu",
+      "from": [
+        "J1",
+        "A6"
+      ],
+      "to": [
+        "J1",
+        "B6"
+      ],
+      "length_mm": 2.3182337649086286,
+      "track_uuids": [
+        "8bacb8b5-885d-46f0-afe4-22fb033d1f42",
+        "585f6a21-17ad-47af-b50b-d36aa1bc4e6d",
+        "5d3f6c41-85b0-4273-8285-8097e5c7ca6b",
+        "3a232727-7817-4728-8f27-474a59e468d6",
+        "e191ab90-92d4-43a9-964d-62cea55a9b67"
+      ]
+    },
+    {
+      "net": "USB_DM",
+      "purpose": "USB-C duplicate D- contacts",
+      "layer": "B.Cu",
+      "from": [
+        "J1",
+        "A7"
+      ],
+      "to": [
+        "J1",
+        "B7"
+      ],
+      "length_mm": 2.3600000000000003,
+      "track_uuids": [
+        "03943404-eb6e-46bf-9cd6-88664b041824",
+        "84803f64-f7e7-4a4f-94a1-be7a85b7d3f0",
+        "53f2a406-90fd-4688-9f0d-e47dd75ccbba"
+      ]
+    }
+  ],
+  "native_net_names": {
+    "RP_USB_DM": "/7  USB-C interface/RP_USB_DM",
+    "RP_USB_DP": "/7  USB-C interface/RP_USB_DP",
+    "USB_DP": "/7  USB-C interface/USB_DP",
+    "USB_DM": "/7  USB-C interface/USB_DM"
+  },
+  "net_name_resolution": "The basename after the last / is used for matching the four uniquely named USB nets; native hierarchy names are recorded above.",
+  "usb_vias": [
+    {
+      "net": "USB_DP",
+      "position_mm": [
+        7.28,
+        24.47
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "a1c11ecc-00f9-48ac-93f5-bf027875d931"
+    },
+    {
+      "net": "USB_DP",
+      "position_mm": [
+        8.95,
+        27.025
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "cde36eef-1f22-4abe-99f1-177faa0aac8f"
+    },
+    {
+      "net": "USB_DP",
+      "position_mm": [
+        14.31,
+        28.08
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "d65ebae1-d07f-404c-ac19-170f6598e5e1"
+    },
+    {
+      "net": "USB_DP",
+      "position_mm": [
+        7.28,
+        25.47
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "e4e998d8-ace5-4a61-8c72-756e6abca763"
+    },
+    {
+      "net": "USB_DM",
+      "position_mm": [
+        8.25,
+        27.025
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "04192391-1262-4550-9837-aed8368f7ed9"
+    },
+    {
+      "net": "USB_DM",
+      "position_mm": [
+        14.29,
+        28.95
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "0b5bcf23-a7a6-4647-b58c-a4282e3c46e1"
+    },
+    {
+      "net": "USB_DM",
+      "position_mm": [
+        7.28,
+        23.97
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "8f297220-4943-484c-9290-a19d0a0cd807"
+    },
+    {
+      "net": "USB_DM",
+      "position_mm": [
+        7.28,
+        24.97
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "uuid": "97b0cbfc-86ae-46e2-904a-d4cd59016b36"
+    }
+  ],
+  "measured_uniform_sections": [
+    {
+      "section": "main_back_horizontal",
+      "layer": "B.Cu",
+      "Dplus_width_mm": 0.14,
+      "Dminus_width_mm": 0.14,
+      "edge_gap_mm": 0.14,
+      "parallel_overlap_mm": 3.614
+    },
+    {
+      "section": "main_back_vertical",
+      "layer": "B.Cu",
+      "Dplus_width_mm": 0.14,
+      "Dminus_width_mm": 0.14,
+      "edge_gap_mm": 0.14,
+      "parallel_overlap_mm": 0.354
+    },
+    {
+      "section": "connector_front_neck",
+      "layer": "F.Cu",
+      "Dplus_width_mm": 0.13,
+      "Dminus_width_mm": 0.13,
+      "edge_gap_mm": 0.14,
+      "parallel_overlap_mm": 1.275
+    }
+  ],
+  "extra_usb_track_ids_outside_intended_paths": [],
+  "uuid_lineage_note": "USB metrics and coverage use actual native connectivity and geometry; the integrator may regenerate original patch UUIDs.",
+  "drc_path": "work/rpfix_usb/final_native_drc.json",
+  "drc_counts": {
+    "courtyards_overlap": 118,
+    "copper_sliver": 1
+  },
+  "unconnected_count": 0,
+  "temporary_root_owned_electrical_findings": [],
+  "other_electrical_findings": []
+}

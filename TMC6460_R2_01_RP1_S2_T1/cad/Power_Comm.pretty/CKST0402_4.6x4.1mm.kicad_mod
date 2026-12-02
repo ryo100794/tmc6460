@@ -1,0 +1,13 @@
+(footprint "CKST0402_4.6x4.1mm" (version 20240108) (generator pcbnew)
+ (layer "F.Cu")
+ (descr "CENKER CKST0402 manufacturer 2023-07-25 p3 H=3.7 I=1.26 J=2.0; body4.6x4.1x2max")
+ (tags "CENKER CKST0402 4.7uH C3002596") (attr smd)
+ 
+ (fp_text value "4.7uH" (at 0 2.9) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+ (fp_rect (start -2.3 -2.05) (end 2.3 2.05) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+ 
+ 
+ (fp_rect (start -2.75 -2.5) (end 2.75 2.5) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+ (pad "1" smd rect (at -1.85 0) (size 1.26 2.0) (layers "F.Cu" "F.Paste" "F.Mask"))
+ (pad "2" smd rect (at 1.85 0) (size 1.26 2.0) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

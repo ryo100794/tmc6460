@@ -1,0 +1,17 @@
+{
+    "accessId": "c72876e6-7ca6-4e9e-8fa2-1a1dc7289427",
+    "impedance_calc_error_msg": "",
+    "impedance_calc_mark": "DiffEdgeCoupledCoatedMicrostrip1B",
+    "impedance_calc_result": {
+        "dCer": 0,
+        "dDelay": 5775.92226685,
+        "dErEff": 2.99836298024,
+        "dImpedance": 84.8602496047,
+        "dInductance": 0,
+        "dResultValid": 1
+    },
+    "impedance_calc_status": 0,
+    "impedance_calc_time": 63,
+    "paramMd5": "5b6e311603245555329d71d7962e44e9",
+    "uuid": "77b3b574-823b-4424-acb9-7d5a6d501f26"
+}

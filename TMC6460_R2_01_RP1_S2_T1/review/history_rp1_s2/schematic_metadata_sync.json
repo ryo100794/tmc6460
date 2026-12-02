@@ -1,0 +1,139 @@
+{
+  "before_pcb_sha256": "bcb325ff3de3ca09db10a9a05570f4167a40805f2e5f4fba35241892b8623077",
+  "after_pcb_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "net_renames": [],
+  "attribute_changes": [],
+  "explicit_nc_pads": [
+    {
+      "ref": "J1",
+      "pin": "A8",
+      "native_net_name": "unconnected-(J1-SBU1-PadA8)"
+    },
+    {
+      "ref": "J1",
+      "pin": "B8",
+      "native_net_name": "unconnected-(J1-SBU2-PadB8)"
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "native_net_name": "unconnected-(U1A-GPIO0-Pad2)"
+    },
+    {
+      "ref": "U1",
+      "pin": "3",
+      "native_net_name": "unconnected-(U1A-GPIO1-Pad3)"
+    },
+    {
+      "ref": "U1",
+      "pin": "4",
+      "native_net_name": "unconnected-(U1A-GPIO2-Pad4)"
+    },
+    {
+      "ref": "U1",
+      "pin": "5",
+      "native_net_name": "unconnected-(U1A-GPIO3-Pad5)"
+    },
+    {
+      "ref": "U1",
+      "pin": "12",
+      "native_net_name": "unconnected-(U1A-GPIO8-Pad12)"
+    },
+    {
+      "ref": "U1",
+      "pin": "13",
+      "native_net_name": "unconnected-(U1A-GPIO9-Pad13)"
+    },
+    {
+      "ref": "U1",
+      "pin": "14",
+      "native_net_name": "unconnected-(U1A-GPIO10-Pad14)"
+    },
+    {
+      "ref": "U1",
+      "pin": "17",
+      "native_net_name": "unconnected-(U1A-GPIO13-Pad17)"
+    },
+    {
+      "ref": "U1",
+      "pin": "19",
+      "native_net_name": "unconnected-(U1A-GPIO15-Pad19)"
+    },
+    {
+      "ref": "U1",
+      "pin": "27",
+      "native_net_name": "unconnected-(U1A-GPIO16-Pad27)"
+    },
+    {
+      "ref": "U1",
+      "pin": "28",
+      "native_net_name": "unconnected-(U1A-GPIO17-Pad28)"
+    },
+    {
+      "ref": "U1",
+      "pin": "29",
+      "native_net_name": "unconnected-(U1A-GPIO18-Pad29)"
+    },
+    {
+      "ref": "U1",
+      "pin": "31",
+      "native_net_name": "unconnected-(U1A-GPIO19-Pad31)"
+    },
+    {
+      "ref": "U1",
+      "pin": "37",
+      "native_net_name": "unconnected-(U1A-GPIO25-Pad37)"
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "native_net_name": "unconnected-(U1A-GPIO27_ADC1-Pad41)"
+    },
+    {
+      "ref": "U1",
+      "pin": "42",
+      "native_net_name": "unconnected-(U1A-GPIO28_ADC2-Pad42)"
+    },
+    {
+      "ref": "U1",
+      "pin": "43",
+      "native_net_name": "unconnected-(U1A-GPIO29_ADC3-Pad43)"
+    },
+    {
+      "ref": "U1",
+      "pin": "56",
+      "native_net_name": "unconnected-(U1C-QSPI_SCLK-Pad56)"
+    },
+    {
+      "ref": "U1",
+      "pin": "57",
+      "native_net_name": "unconnected-(U1C-QSPI_SD0-Pad57)"
+    },
+    {
+      "ref": "U1",
+      "pin": "59",
+      "native_net_name": "unconnected-(U1C-QSPI_SD1-Pad59)"
+    },
+    {
+      "ref": "U1",
+      "pin": "58",
+      "native_net_name": "unconnected-(U1C-QSPI_SD2-Pad58)"
+    },
+    {
+      "ref": "U1",
+      "pin": "55",
+      "native_net_name": "unconnected-(U1C-QSPI_SD3-Pad55)"
+    },
+    {
+      "ref": "U2",
+      "pin": "30",
+      "native_net_name": "unconnected-(U2B-NC-Pad30)"
+    },
+    {
+      "ref": "U2",
+      "pin": "8",
+      "native_net_name": "unconnected-(U2B-UART_TXD-Pad8)"
+    }
+  ],
+  "note": "Only schematic net names, singleton NC names, values and intended DNP state changed; no copper, placement, connected pin partition or zone refill."
+}

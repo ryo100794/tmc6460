@@ -1,0 +1,33 @@
+{
+  "classification": "Typical manufacturer curves only",
+  "curves": {
+    "C309_CL10B224KB8NNNC": {
+      "0": {
+        "typical_change_percent": 0.0,
+        "typical_capacitance_F": 2.2e-07
+      },
+      "13.9": {
+        "typical_change_percent": -23.72544647809932,
+        "typical_capacitance_F": 1.678040177481815e-07
+      },
+      "15": {
+        "typical_change_percent": -26.358642893751647,
+        "typical_capacitance_F": 1.6201098563374638e-07
+      }
+    },
+    "C302_C303_each_CL21A226MOQNNNE": {
+      "0": {
+        "typical_change_percent": 0.0,
+        "typical_capacitance_F": 2.2e-05
+      },
+      "3.3": {
+        "typical_change_percent": -44.4692493503351,
+        "typical_capacitance_F": 1.2216765142926278e-05
+      },
+      "3.6": {
+        "typical_change_percent": -48.539755191029705,
+        "typical_capacitance_F": 1.1321253857973463e-05
+      }
+    }
+  }
+}

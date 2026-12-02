@@ -1,0 +1,21 @@
+{
+  "source": "sources/cpl_rotation_review_rp1_s2/",
+  "source_drive_id": "1NkfdxbBXEqKWCu2vVHyOZu8t13aF8-KM",
+  "source_modified_utc": "2026-11-30T03:48:11.750Z",
+  "source_zip_sha256": "6d62c94b08588baf3ab4c3184702dd2ee0406eea8e3a4b1457cb058b5cb6c837",
+  "rotation_offsets_from_native_degrees": {
+    "D101": 180,
+    "D401": 180,
+    "J4": 180,
+    "J5": 180,
+    "Q101": 180,
+    "U3": 180,
+    "U5": 270,
+    "U6": 270,
+    "U7": 270
+  },
+  "all_xy_reexported_from_current_native_board": true,
+  "J1_body_center_preserved": true,
+  "Q301_electrode_mapping_and_factory_preview": "pending",
+  "factory_accepted": false
+}

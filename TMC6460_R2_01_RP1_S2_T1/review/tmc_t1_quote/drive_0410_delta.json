@@ -1,0 +1,174 @@
+{
+  "paths": {
+    "earlier": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/source/drive_0345_updates/TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx",
+    "latest": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/source/drive_0410_updates/TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx",
+    "t1": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/TMC6460_R2_01_RP1_S2_T1_cost_and_parts.xlsx"
+  },
+  "hashes": {
+    "earlier": "f5d555a7ef7f2e76c286726f2792134843ebfc6c5eb984229aea7c3833b62749",
+    "latest": "cab8cae23ae44fbe26998ecfd62be8250f5ab33ffae152b1d036daec0db8fb1d",
+    "t1": "e4742c8ad81e979eecbf04c5528dd03b9c2797eb6cda2bf4a8924feb31cb6f35"
+  },
+  "changes": [
+    {
+      "sheet": "見積",
+      "cell": "H28",
+      "before": "業者側で8.40 × 6.40 mmに完全切断し、4片すべてを納品。単価・加工可否は未確認。",
+      "after": "外接8.40 × 6.40 mm、2か所切欠き付き10頂点外形で4片を完全切断。\n形状・バリ処理・保護梱包を含めて見積。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "3 切欠き・14 頂点の輪郭で 4 片を完全分離。切断・端面処理・保護梱包を含め再見積。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H35",
+      "before": "切断費は28行の見積対象です。8.40 × 6.40 mm各片の加工可否・公差・バリ・平坦性を確認します。",
+      "after": "実装済み基板に合わせた切欠き外形を指定。公称余白は67〜68行。\n公差・位置合わせ・保持治具は未確認。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "切断・端面処理・保護梱包は 28 行の見積対象。最終輪郭の公差・バリ・平坦性を確認。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H54",
+      "before": "各組を外形8.40 × 6.40 mmの小片へ完全に切断し、全4片を納品する条件で見積。",
+      "after": "外接寸法は8.40 × 6.40 mm。R201/R205とD303を避ける。\n実カットは2か所切欠き付き10頂点外形とし、全4片を同一外形で納品する。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "原板 1 枚から切欠き付きの 4 片を完全に分離し、端面処理と保護梱包をして全 4 片を納品。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H56",
+      "before": "カット輪郭はペースト開口と別図面・別レイヤーで指定。任意ガイドから見積必須項目へ変更。",
+      "after": "既存設計の切欠き外形を別図面・別レイヤーで指定。\nペースト188開口は保持し、前版の単純な矩形では切断しない。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "3 切欠き・14 頂点の局所輪郭を 4 組。詳細寸法は最終カット図で指定し、この表では固定しない。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H57",
+      "before": "切断公差、切りしろの補正、バリ処理、平坦性を見積に含め、対応条件を回答してもらう。",
+      "after": "切断公差、切りしろ補正、バリ処理、平坦性、保護梱包を見積に含め、対応条件と費用を回答してもらう。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "切断公差、切りしろ補正、端面のバリ処理、平坦性、保護梱包を含め、対応条件を確認。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H58",
+      "before": "8.40 × 6.40 mmの極小片を製作できるか確認。外形の変更が必要なら寸法と追加費用の回答を求める。",
+      "after": "切欠き付き10頂点の極小片を製作できるか確認。外形の変更が必要なら寸法と追加費用の回答を求める。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "最終確定する T1 の切欠き輪郭で加工可否を確認。寸法変更が必要な場合は変更案と追加費を確認。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H59",
+      "before": "原板代と切断費を分けて提示する。28行は未回答を0 USDにせず、回答後に単価を入力する。",
+      "after": "原板代と、形状込みの切断・バリ処理・保護梱包費を分けて提示。\n28行の未回答費用を0 USDとせず、回答後に単価を入力する。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "原板代と分離・仕上げ・保護梱包費を分けて提示。28 行の未回答を 0 USD とせず、回答後に入力。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H62",
+      "before": "8.40 × 6.40 mmに1 USD/片が適用されるかは未確認。参考計算だけに使用。",
+      "after": "外接8.40 × 6.40 mmの切欠き外形に1 USD/片が適用されるかは未確認。参考計算だけに使用。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "T1 の切欠き輪郭に 1 USD/片が適用されるかは未確認。参考計算だけに使用。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H63",
+      "before": "4片に最低区分が適用されると仮定した参考額。28行と主合計へは加算しない。",
+      "after": "4片に最低区分が適用されると仮定した参考額。形状加算などは未確定。28行と主合計へは加算しない。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "4片に最低区分が適用されると仮定した参考額。28行と主合計へは加算しない。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H66",
+      "before": "2026-11-30。カット指示を見積の必須項目に追加。正式見積は未取得。",
+      "after": "2026-11-30。実装済み基板を避ける切欠き外形を見積へ反映。正式見積は未取得。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": "T1：U2 マスク +0.05 mm、EP 窓 0.95×1.55 mm・R0.05、開口率 64.7484%。BOM 変更なし。",
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "B67",
+      "before": null,
+      "after": "金属縁の幅（公称）",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": null,
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H67",
+      "before": null,
+      "after": "開口から切断外形までの金属縁は最小0.155 mm、西側0.180 mm。製作精度を含む保証値ではない。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": null,
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "B68",
+      "before": null,
+      "after": "部品との余白（公称）",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": null,
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H68",
+      "before": null,
+      "after": "D303の最大本体外形から0.100 mm、R201のパッドから0.100 mm。実装ずれなどを含む保証値ではない。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": null,
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "B69",
+      "before": null,
+      "after": "公差・治具の確認",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": null,
+      "current_t1_formula": ""
+    },
+    {
+      "sheet": "見積",
+      "cell": "H69",
+      "before": null,
+      "after": "実装公差、切断公差、位置合わせを含む適合保証は未確認。\n保持治具も未検証で、完成基板への適合は未確定。",
+      "formula_before": "",
+      "formula_after": "",
+      "current_t1": null,
+      "current_t1_formula": ""
+    }
+  ]
+}

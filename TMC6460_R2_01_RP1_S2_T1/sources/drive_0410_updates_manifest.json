@@ -1,0 +1,29 @@
+[
+  {
+    "tag": "cost",
+    "name": "TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx",
+    "size": 17666,
+    "id": "1HB1ymNvhAvxNakrX7XXiCiGRyBf_oZrp",
+    "modified": "2026-11-30T04:09:53.967Z",
+    "sha256": "cab8cae23ae44fbe26998ecfd62be8250f5ab33ffae152b1d036daec0db8fb1d",
+    "path": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/source/drive_0410_updates/TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx"
+  },
+  {
+    "tag": "stencil",
+    "name": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip",
+    "size": 68840,
+    "id": "1dzfffa_7Kp6_c-ZmR24PgnpOV7Rd-2rg",
+    "modified": "2026-11-30T04:10:03.998Z",
+    "sha256": "5a445f0cf23c7e2dfe07f0ceb8e94dae2e145f2f52db24623f7cb30bde65f9fe",
+    "path": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/source/drive_0410_updates/TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip"
+  },
+  {
+    "tag": "review",
+    "name": "TMC6460_R2_01_RP1_S2_review.pdf",
+    "size": 1030515,
+    "id": "1J0_lfHTDYeC7_ehmj_o2V2Ifrtj27CDX",
+    "modified": "2026-11-30T04:09:57.447Z",
+    "sha256": "3e68ec34d8a61842beda7ce44fdc43f54e56d25afbc0ffa98442a4418c86926a",
+    "path": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/source/drive_0410_updates/TMC6460_R2_01_RP1_S2_review.pdf"
+  }
+]

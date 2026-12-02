@@ -1,0 +1,49 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "scope": "TMC6460 native schematic annotations and firmware requirements only. Main PCB, components.json, placement, BOM, CPL and stencil were not edited by this task.",
+  "changes": [
+    "Six compact notes on Motor_Power sheet 3",
+    "Nine compact notes on Host_Feedback sheet 4",
+    "Revision text on all eight sheets",
+    "TMC requirements added while retaining all previous RP1 functional fields unchanged",
+    "Portable schematic regeneration repaired: bundled RP2354A pin definitions; removed unused missing CSV input; corrected package-root/default paths"
+  ],
+  "firmware": "Requirements only. No source code or binary implemented, compiled, executed or hardware-tested.",
+  "visual_review": {
+    "pages": [
+      3,
+      4
+    ],
+    "result": "Native PDF rendered and visually inspected. Notes do not overlap wires or title blocks; revision field shortened to RP1 S2 T1 to fit."
+  },
+  "verification": {
+    "pass": true,
+    "component_count": 84,
+    "connected_net_count": 59,
+    "nc_net_count": 26,
+    "exact_net_names_and_pin_sets_unchanged": true,
+    "erc_violation_count": 0,
+    "native_parity_violation_count": 0,
+    "unconnected_item_count": 0,
+    "all_expected_pcb_pad_nets_checked": 308,
+    "tmc_pin_count": 39,
+    "native_symbol_library_matches_baseline": true,
+    "reviewed_pcb_snapshot_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827"
+  },
+  "pdf": {
+    "path": "TMC6460_R2_01_RP1_S2_T1_schematic.pdf",
+    "sha256": "876f06d24bf87bde2de23ed625d4ad1be852b15fa9b7db70781328eafdc6dd48"
+  },
+  "retained_rp1_fields": [
+    "mcu",
+    "source",
+    "initialization_order",
+    "gpio24_guaranteed_high_check",
+    "measurements_required",
+    "vm_adc"
+  ],
+  "regeneration": "python engineering/build_schematic.py --components review/components.json --cad-dir cad",
+  "independent_check": "python review/tmc_t1_circuit/check_tmc_t1_circuit.py",
+  "refresh_note": "If another task changes component values/footprints or the PCB, regenerate and repeat the parity check against the final integrated PCB before packaging.",
+  "final_integration_verification": "Root reran the independent ERC, pin/net and native parity check on the final T1 PCB. The schematic electrical graph and PDF remain unchanged after the annotation edit."
+}

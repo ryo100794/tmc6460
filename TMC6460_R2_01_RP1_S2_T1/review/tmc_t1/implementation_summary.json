@@ -1,0 +1,219 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "baseline_pcb_sha256": "0e23f17045c149e17de456d6ce9314fd2f7409a04c16d66e4181f65647b13643",
+  "final_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "native_drc_counts": {
+    "courtyards_overlap": 116,
+    "copper_sliver": 1
+  },
+  "unconnected_count": 0,
+  "electrical_or_mask_violations": [],
+  "board_copper_layers": 6,
+  "outline_box_mm": [
+    -0.025,
+    -0.025,
+    22.05,
+    32.05
+  ],
+  "protected_footprints": {
+    "U1": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    },
+    "U2": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    },
+    "J1": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    },
+    "TP1": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    },
+    "TP2": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    },
+    "TP3": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    },
+    "TP4": {
+      "position_unchanged": true,
+      "rotation_unchanged": true,
+      "pad_positions_unchanged": true
+    }
+  },
+  "final_moved_positions": {
+    "C201": {
+      "position_mm": [
+        8.7,
+        17.65
+      ],
+      "rotation_deg": 180.0,
+      "uuid": "da9b6087-109f-4137-a54d-a07d5b3bd772"
+    },
+    "C202": {
+      "position_mm": [
+        10.55,
+        17.45
+      ],
+      "rotation_deg": -90.0,
+      "uuid": "b05ffa87-7b37-4a96-9017-bc9cbb73cdca"
+    },
+    "C203": {
+      "position_mm": [
+        14.78,
+        9.0
+      ],
+      "rotation_deg": 0.0,
+      "uuid": "74cfa335-d90e-4cc1-b4a8-b37105e8a164"
+    },
+    "C204": {
+      "position_mm": [
+        12.65,
+        8.95
+      ],
+      "rotation_deg": 0.0,
+      "uuid": "fcc9926c-e189-45b2-a9a3-eab981445025"
+    },
+    "C205": {
+      "position_mm": [
+        10.025,
+        8.925
+      ],
+      "rotation_deg": 0.0,
+      "uuid": "ed2c6e87-203c-4bce-8366-477b01edac36"
+    },
+    "C206": {
+      "position_mm": [
+        9.75,
+        7.3
+      ],
+      "rotation_deg": 0.0,
+      "uuid": "304e8ed0-947f-44ad-bcde-901db6b93643"
+    },
+    "C208": {
+      "position_mm": [
+        7.0,
+        7.125
+      ],
+      "rotation_deg": 90.0,
+      "uuid": "be6f2116-cb34-46e6-b9dc-7a43c60fab1f"
+    },
+    "C209": {
+      "position_mm": [
+        7.375,
+        8.975
+      ],
+      "rotation_deg": 180.0,
+      "uuid": "20514512-f2f3-4f59-8971-35c485c9d1d9"
+    },
+    "R201": {
+      "position_mm": [
+        8.6,
+        16.7
+      ],
+      "rotation_deg": 180.0,
+      "uuid": "2d6e549d-7c9d-4a08-84bf-fbedfb8cc045"
+    }
+  },
+  "pad_network_changes": [],
+  "component_count": 84,
+  "project_file_byte_identical_to_baseline": true,
+  "project_sha256": "c3373186b097647379623da83637a6bf0eee67a2233b0b72d1b66b39cb116ec0",
+  "ground_planes": [
+    {
+      "layer": "In1.Cu",
+      "filled": true,
+      "solid_connection": true,
+      "outline_count": 1,
+      "filled_area_mm2": 589.309321203882,
+      "new_local_ground_vias_in_fill": {
+        "(7.6, 17.35)": true,
+        "(10.725, 18.4)": true,
+        "(8.4, 16.325)": true
+      }
+    },
+    {
+      "layer": "In4.Cu",
+      "filled": true,
+      "solid_connection": true,
+      "outline_count": 1,
+      "filled_area_mm2": 593.364491308802,
+      "new_local_ground_vias_in_fill": {
+        "(7.6, 17.35)": true,
+        "(10.725, 18.4)": true,
+        "(8.4, 16.325)": true
+      }
+    }
+  ],
+  "added_pad_vias_requiring_fill_planarization_copper_cap": [
+    {
+      "ref": "C201.2",
+      "xy_mm": [
+        7.6,
+        17.35
+      ]
+    },
+    {
+      "ref": "C202.2",
+      "xy_mm": [
+        10.725,
+        18.4
+      ]
+    },
+    {
+      "ref": "R201.2",
+      "xy_mm": [
+        8.4,
+        16.325
+      ],
+      "note": "Drill overlaps pad corner; copper and short lead connect locally."
+    },
+    {
+      "ref": "C208.1",
+      "xy_mm": [
+        7,
+        7.9
+      ]
+    }
+  ],
+  "new_pad_via_diameter_drill_mm": [
+    0.4,
+    0.2
+  ],
+  "routing_notes": [
+    "C201 supply centerline is0.081mm longer; ground return is localized from approximately4.939mm before EP entry to0.442mm before the local plane via.",
+    "C202 supply is shortened and has a local plane via.",
+    "C208 VCP uses two near-terminal vias and In3.Cu. Its voltage-supply return is now same-side with no vias in the measured path.",
+    "C209 CPO/CPI and R201 IREF are via-free F.Cu routes.",
+    "One0.4mm In3.Cu VM segment was replaced by a same-width dogleg to clear the VCP via. Motor-output copper widths/via geometry were not changed.",
+    "The prior long C201/C202 ground stubs were removed where they conflicted with C202. Existing C105 ground remains tied to EP; C111 ground reaches the nearby GND plane through C202 ground copper and its local via.",
+    "The pre-existing+3V3 via at(8.825,17.3) was reduced from0.50 to0.40mm copper diameter;0.20mm drill and all incident connectivity are retained, satisfying0.10mm annular width.",
+    "R202 pull-up supply was locally rerouted; no RP2354A pin function or component value was changed."
+  ],
+  "source_requirements": {
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/tmc6460.pdf",
+    "revision": "Rev.0,03/26",
+    "pages": [
+      22,
+      24
+    ],
+    "interpretation": "Implement specified bypass values with shorter complete local loops; match EVK mask clearance. No numeric ADI maximum routing length or via prohibition was assumed."
+  },
+  "limitations": [
+    "116 native courtyard overlaps and one pre-existing B.Cu sliver remain. This is not a blanketDRC0 claim.",
+    "No hardware temperature/current/EMC qualification;3Arms continuous capability is not certified.",
+    "Via-in-pad manufacturing/process must be part of the supplier quote.",
+    "The project file was temporarily overwritten by pcbnew SaveBoard when an isolated snapshot lacked its companion project; the exact original project bytes were restored and verified, with no rule relaxation in the final board."
+  ]
+}

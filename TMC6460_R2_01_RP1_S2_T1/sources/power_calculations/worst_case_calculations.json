@@ -1,0 +1,217 @@
+{
+  "status": "CONDITIONAL_DESIGN_CHECK; no bench test, no order, no manufacturing release",
+  "revision": "RP_POWER_FIX1_2026-11-30",
+  "scope": "Normal power-up/down and USB/VM changeover; not arbitrary instantaneous shorts on +3V3.",
+  "guarantee_classes": {
+    "manufacturer_limit": "Value is limited in the cited datasheet under its stated test conditions.",
+    "typical_reference": "Manufacturer typical curve; not a guaranteed lot bound.",
+    "qualification_limit": "Design acceptance condition imposed here, to be established on the integrated board."
+  },
+  "adc": {
+    "parts": {
+      "Q101": "NX3020NAKW,115",
+      "R120": "220kohm +/-1%",
+      "R121": "10kohm +/-1%",
+      "C120": "10nF50V drain-side only",
+      "D102": "RB751S40T1G ground-to-ADC clamp"
+    },
+    "manufacturer_limits": {
+      "Q101_VDS_V": 30,
+      "Q101_VGS_abs_V": 20,
+      "Q101_IDSS_max_A_25C_at_VDS30_VGS0": 1e-06,
+      "Q101_IDSS_max_A_150C_at_VDS30_VGS0": 1e-05,
+      "Q101_Ron_max_ohm_25C_at_VGS2p5_ID10mA": 13.0,
+      "Q101_Ciss_max_F_25C_at_VDS10_VGS0_1MHz": 2e-11,
+      "Q101_total_gate_charge_max_C_at_VDS15_VGS4p5_25C": 4.4e-10,
+      "D102_C_max_F_25C_at_reverse1V": 2.5e-12,
+      "D102_Vf_max_V_at1mA_25C": 0.37,
+      "D102_reverse_current_max_A_at30V_25C": 5e-07,
+      "RP_standard_GPIO_abs_positive_V": "IOVDD+0.5",
+      "RP_standard_GPIO_abs_negative_V": -0.5,
+      "RP_GPIO_input_leakage_max_A_operating": 1e-06
+    },
+    "normal_measurement": {
+      "VM_range_assumed_V": [
+        10.8,
+        13.2
+      ],
+      "IOVDD_min_V": 3.15,
+      "resistor_total_design_fraction_tolerance_each": 0.017,
+      "resistor_tolerance_basis": "1% initial plus rounded100ppm/K times65K allowance; total1.7% each in opposite directions.",
+      "nominal_scale_VM_per_ADC": 23.0,
+      "nominal_ADC_V_at_VM12": 0.5217391304347826,
+      "ADC_V_at_VM12_with_resistor_tolerance_and_25C_Ron": [
+        0.5050025044630817,
+        0.5389745175109304
+      ],
+      "max_ADC_V_in_normal_VM_range_resistor_tolerance": 0.5928719692620235,
+      "min_VGS_in_normal_range_V": 2.5571280307379762,
+      "Q101_25C_Ron_fraction_of_total_divider": 5.6518544604000646e-05,
+      "ADC_counts_nominal_at12V_12bit_Vref3p3": 647.4308300395257,
+      "leakage_note": "FET, clamp and MCU leakage plus ADC gain/offset remain measurement errors; this is a VM monitor, not a precision calibrated voltmeter.",
+      "firmware_wait_after_IOVDD_valid_s": 0.02,
+      "startup_discharge_estimate_s_25C_model_at_VM24p4": 0.004201473096705076,
+      "linear_settling_tau_max_s": 0.00012305699999999998,
+      "startup_note": "C120 can charge to VM during off state. Follower action limits restart voltage to below the gate supply; ignore early ADC values. 20ms is an acceptance condition, not a datasheet timing guarantee."
+    },
+    "poweroff_static": {
+      "ADC_V_from_IDSS25C_only_max": 0.010169999999999998,
+      "ADC_V_from_IDSS150C_only_max": 0.10169999999999998,
+      "ADC_V_from_total_design_leakage_budget": 0.15254999999999996,
+      "VM_stress_V": 24.4,
+      "Q101_drain_voltage_margin_to30V": 5.600000000000001,
+      "interpretation": "No intentional diode clamp into3V3. Source-to-drain body diode faces toward raw/VM; gate leakage is not claimed zero."
+    },
+    "normal_ramp_envelope": {
+      "qualification_limits": {
+        "total_3V3_capacitance_effective_min_F": 1e-05,
+        "3V3_discharge_current_max_A": 0.5,
+        "3V3_fall_slew_max_V_per_s": 49999.99999999999,
+        "source_node_lag_capacitance_max_F": 1e-10,
+        "source_drain_coupling_capacitance_budget_F": 1e-10,
+        "source_gate_coupling_capacitance_budget_F": 2e-10,
+        "total_positive_leakage_budget_A": 1.5e-05,
+        "C120_effective_min_F": 5e-09,
+        "C120_effective_max_F": 1.265e-08,
+        "VM_stress_max_V": 24.4,
+        "ambient_C": [
+          -40,
+          85
+        ]
+      },
+      "raw_drain_external_positive_slew_max_V_per_s": 22565.43050032368,
+      "positive_source_current_budget_A": 2.2256543050032366e-05,
+      "R121_sink_current_at_ADC_minus_IOVDD0p5_A": 4.916420845624386e-05,
+      "ADC_minus_IOVDD_boundary_bound_V": 0.22634904281882912,
+      "positive_abs_margin_V": 0.2736509571811709,
+      "negative_capacitive_bound_without_D102_V": -0.12464904281882916,
+      "negative_abs_margin_without_D102_V": 0.37535095718117084,
+      "method": "At Vs>=Vg, Vgs<=0. The input can only receive the leakage and displacement-current budget. R121 removes more current at the+0.5V boundary than this sum, so that boundary is not crossed if initial conditions and slew/capacitance limits hold. D102 additionally shunts negative current to ground.",
+      "unverified_items": [
+        "Capacitance budgets across actual MOS voltage/temperature must be confirmed; Ciss20pF is specified only at its stated condition.",
+        "The15uA total leakage budget is an engineering envelope; IDSS10uA is specified at150C, and intermediate supply behavior is inferred from the discrete MOS circuit, not an IC powered-off guarantee.",
+        "Samsung curves are typical. Establish total effective3V3 C>=10uF and raw C120>=5nF.",
+        "No direct rail-short/fault or unlimited-dv/dt assertion is made."
+      ]
+    }
+  },
+  "usb": {
+    "parts": {
+      "U7": "LM74700QDBVRQ1",
+      "Q301": "DMT6012LFDF-7",
+      "D303": "PMEG4010CEJ,115",
+      "C308": "100nF50V0402",
+      "C309": "220nF50V0603 VCAP-to-ANODE",
+      "D304": "TPD1E10B06DPYR"
+    },
+    "manufacturer_limits": {
+      "LM74700_POR_rising_max_V": 3.9,
+      "LM74700_recommended_CATHODE_max_V": 60,
+      "LM74700_abs_CATHODE_minus_ANODE_max_V": 75,
+      "LM74700_charge_pump_turnoff_max_V": 13.9,
+      "LM74700_forward_regulation_max_V": 0.029,
+      "LM74700_full_conduction_threshold_max_V": 0.057,
+      "LM74700_reverse_turnoff_max_s_test_condition_12V": 7.5e-07,
+      "LM74700_chargepump_cap_effective_min_F": 1e-07,
+      "LM74700_ANODE_cap_effective_min_F": 2.2e-08,
+      "LM74700_CATHODE_cap_effective_min_F": 1e-07,
+      "Q301_VDS_V": 60,
+      "Q301_VGS_abs_V": 20,
+      "Q301_Ron_max_ohm_at_VGS4p5_25C": 0.021,
+      "Q301_Ron_max_ohm_at_VGS10_25C": 0.014,
+      "Q301_body_diode_continuous_A": 2.1,
+      "Q301_body_diode_Vf_max_V_at1A_25C": 1.2,
+      "Q301_RthetaJA_K_per_W_standard_pad": 131,
+      "D304_reverse_standoff_V": 5.5,
+      "D304_clamp_max_V_at1A8_20us": 10,
+      "D304_clamp_max_V_at5A8_20us": 14,
+      "AP63200_operating_input_min_V": 3.8,
+      "AP63200_CCM_FB_min_V": 0.792,
+      "AP63200_CCM_FB_max_V": 0.808
+    },
+    "qualification_limits": {
+      "VBUS_min_at_board_V": 4.35,
+      "USB_input_current_max_A": 0.5,
+      "Q301_effective_Ron_max_ohm_over_temperature": 0.2,
+      "USB_power_trace_resistance_max_ohm": 0.1,
+      "buck_efficiency_floor_for_current_budget": 0.8,
+      "USB_3V3_output_current_budget_A": 0.45
+    },
+    "minimum_BUCK_VIN_V": 4.2,
+    "headroom_above_AP63200_min_V": 0.40000000000000036,
+    "Q301_worst_loss_in_design_envelope_W": 0.05,
+    "Q301_temperature_rise_estimate_K": 6.550000000000001,
+    "3V3_feedback_nominal_V": 3.329032258064516,
+    "3V3_design_budget_min_V_ref2pct_res1p7pct": 3.1795928569162943,
+    "3V3_design_budget_max_V_ref2pct_res1p7pct": 3.484836543825682,
+    "3V3_budget_note": "2% reference allowance used as conservative engineering budget; datasheet CCM FB limit is1%, not2%. Resistor1.7% includes initial1% and temperature allowance.",
+    "USB_input_estimate_for_output_budget_A": 0.4669191799766538,
+    "USB_input_margin_below0p5A": 0.033080820023346225,
+    "VM_transient_reverse_stress_at_USB0_V": 24.4,
+    "Q301_VDS_stress_margin_V": 35.6,
+    "LM74700_cathode_recommended_stress_margin_V": 35.6,
+    "Q301_VGS_rating_margin_to_chargepump_max_V": 6.1,
+    "startup_note": "At4.35V the controller exceeds3.9V startup max. The external body diode can initially leave AP63200 below3.8V; charge-pump-driven MOS conduction then raises BUCK_VIN. Do not assert full3V3 regulation before gate establishment.",
+    "reverse_note": "No intentional DC power feed from VM/BUCK_VIN toUSB. Semiconductor reverse leakage and finite switching transients remain; do not call leakage exactly zero.",
+    "inrush_note": "LM74700 plus oneMOS is not an inrush limiter. Verify USB attach inrush and source voltage droop, and use allowed USB current only after enumeration/type-C current determination.",
+    "unverified_items": [
+      "Q301 temperature Ron0.2ohm acceptance envelope; datasheet max21mohm is25C only.",
+      "USB power/current, switching transient and inrush must be measured on board.",
+      "TVS ratings are component waveform ratings, not an assembled-board IEC compliance claim."
+    ]
+  },
+  "vm_diode": {
+    "D303": "PMEG4010CEJ,115",
+    "pin1": "BUCK_VIN cathode",
+    "pin2": "VM anode",
+    "manufacturer_reverse_rating_V": 40,
+    "manufacturer_nominal_current_A_at_Tsp_le55C": 1,
+    "manufacturer_Vf_max_V_at0p5A25C": 0.49,
+    "qualification_input_current_max_A": 0.22,
+    "qualification_forward_drop_budget_V": 0.6,
+    "power_budget_W": 0.132,
+    "junction_temperature_estimate_C_at85C_standard_pad": 131.2,
+    "margin_to150C_junction_K": 18.80000000000001,
+    "caution": "The1A headline is not a1A-at85C board rating. D303 carries only converter input current, never motor VM current. Thermal resistance assumes stated manufacturer reference footprint; verify integrated layout."
+  },
+  "capacitors": {
+    "source": "Manufacturer Samsung product pages, embedded datasheetData retrieved2026-11-30.",
+    "typical_curves": {
+      "C309_CL10B224KB8NNNC": {
+        "0": {
+          "typical_change_percent": 0.0,
+          "typical_capacitance_F": 2.2e-07
+        },
+        "13.9": {
+          "typical_change_percent": -23.72544647809932,
+          "typical_capacitance_F": 1.678040177481815e-07
+        },
+        "15": {
+          "typical_change_percent": -26.358642893751647,
+          "typical_capacitance_F": 1.6201098563374638e-07
+        }
+      },
+      "C302_C303_each_CL21A226MOQNNNE": {
+        "0": {
+          "typical_change_percent": 0.0,
+          "typical_capacitance_F": 2.2e-05
+        },
+        "3.3": {
+          "typical_change_percent": -44.4692493503351,
+          "typical_capacitance_F": 1.2216765142926278e-05
+        },
+        "3.6": {
+          "typical_change_percent": -48.539755191029705,
+          "typical_capacitance_F": 1.1321253857973463e-05
+        }
+      }
+    },
+    "sorting_note": "Manufacturer point arrays include appended out-of-order points. Points sorted numerically before interpolation.",
+    "C309_estimate_with_tolerance_X7R_10pct_aging_reserve_F": 1.1553306621962296e-07,
+    "C309_margin_over100nF_estimate_F": 1.5533066219622963e-08,
+    "C302_plus_C303_estimate_3p6V_tolerance_X5R_10pct_aging_reserve_F": 1.3857214722159522e-05,
+    "C302_plus_C303_margin_over10uF_estimate_F": 3.857214722159521e-06,
+    "interpretation": "Combining typical DC-bias curves with tolerance/temperature reserves is an engineering estimate, not an unconditional supplier worst-case guarantee. Effective-capacitance acceptance limits remain explicit.",
+    "existing_C302_C303_lifecycle": "Samsung listsCL21A226MOQNNN asNRND and recommendsCL21A226MOYNNN. No automatic substitution in this patch."
+  }
+}

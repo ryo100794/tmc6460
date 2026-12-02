@@ -1,0 +1,41 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "release_status": "engineering_review_not_fabrication_release",
+  "outline_mm": [
+    22,
+    32
+  ],
+  "copper_layers": 6,
+  "component_count": 84,
+  "jlc_placements": 75,
+  "bom_cpl_rows": 75,
+  "assembly_counts": {
+    "JLCPCB": 75,
+    "PCB_ONLY": 5,
+    "HAND": 3,
+    "DNP": 1
+  },
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "source_components_sha256": "d25b580a8f25460e61a32825109f9a3998f7f7b04853ea99047f847cd533fcb5",
+  "gerber_files": [
+    "README_NOT_FOR_FAB.txt",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-B_Cu.gbl",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-B_Mask.gbs",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-B_Paste.gbp",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-B_Silkscreen.gbo",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-Edge_Cuts.gm1",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-F_Cu.gtl",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-F_Mask.gts",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-F_Paste.gtp",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-F_Silkscreen.gto",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-In1_Cu.g1",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-In2_Cu.g2",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-In3_Cu.g3",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-In4_Cu.g4",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-NPTH.drl",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-PTH.drl",
+    "TMC6460_R2_01_RP1_S2_T1_REVIEW_NOT_FOR_FAB-job.gbrjob"
+  ],
+  "gerber_zip_sha256": "a87a0c1099a30a218bc03d5360707558dea32d5b8a319fc7be44b7290509392b",
+  "no_order_placed": true
+}

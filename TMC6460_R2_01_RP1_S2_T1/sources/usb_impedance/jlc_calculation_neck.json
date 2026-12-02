@@ -1,0 +1,23 @@
+[
+  {
+    "width_mm": 0.13,
+    "gap_mm": 0.14,
+    "response": {
+      "accessId": "da116b7f-9eed-4ac2-825f-9d2fa5491139",
+      "impedance_calc_error_msg": "",
+      "impedance_calc_mark": "DiffEdgeCoupledCoatedMicrostrip1B",
+      "impedance_calc_result": {
+        "dCer": 0,
+        "dDelay": 5784.82537351,
+        "dErEff": 3.00761356155,
+        "dImpedance": 91.7855278988,
+        "dInductance": 0,
+        "dResultValid": 1
+      },
+      "impedance_calc_status": 0,
+      "impedance_calc_time": 78,
+      "paramMd5": "d0528bca87a114da308797e1cee5dbde",
+      "uuid": "d1a08880-c6d9-423e-b5e0-9e303bebf905"
+    }
+  }
+]

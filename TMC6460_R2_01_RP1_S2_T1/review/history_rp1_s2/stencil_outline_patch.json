@@ -1,0 +1,435 @@
+{
+  "source": "work/rpfix_project/output/cad/TMC6460_R2_01.kicad_pcb",
+  "output": "work/rpfix_stencil/final_with_guide.kicad_pcb",
+  "source_sha256": "35d3075c3cea9c816ef014e8709306b4ac6053938ca38ce6c316fc777ca59268",
+  "output_sha256": "6c713fedde90bf7c3de4cc8299e3357b8a89b5756437f164221d68c77c8d4284",
+  "removed_uuids": [
+    "94f1c4f9-764f-48a7-beeb-586491b4afcf",
+    "b7d783b1-873f-452d-a6af-9b4da9a8f42d",
+    "e073ea1d-8332-4927-a421-10492f39fb7a",
+    "d21644b3-80eb-4cfa-a9d1-a630ea9ab646"
+  ],
+  "added_uuids": [
+    "8905ae19-9f0e-5222-9f7b-19a0dc92b288",
+    "ef80ece8-b9ca-5e7b-b042-89099a807f2b",
+    "ebd85b31-9ae7-5d19-b09c-1c979960bdd7",
+    "f383f9c7-7ae7-557f-87aa-0077a75011cc",
+    "d206987c-18af-5af3-8d3e-46437d374358",
+    "d0497299-636d-500a-aee6-1212ece8ae3d",
+    "a9739b50-3793-591d-a02c-608aeac9d34b",
+    "ebb4fde5-8ec1-5101-9f36-a1ee080ee614",
+    "5f67d4e8-3184-5421-8261-856d24a49f30",
+    "4bf96bb9-2ed6-5155-987e-b09e360be6db"
+  ],
+  "local_contour_board_mm": [
+    [
+      6.8,
+      9.8
+    ],
+    [
+      15.2,
+      9.8
+    ],
+    [
+      15.2,
+      14.78
+    ],
+    [
+      14.52,
+      14.78
+    ],
+    [
+      14.52,
+      16.2
+    ],
+    [
+      6.8,
+      16.2
+    ],
+    [
+      6.8,
+      14.45
+    ],
+    [
+      7.025,
+      14.45
+    ],
+    [
+      7.025,
+      12.45
+    ],
+    [
+      6.8,
+      12.45
+    ]
+  ],
+  "layer": "Dwgs.User",
+  "electrical_changes": false,
+  "all_other_top_level_blocks_byte_identical": true,
+  "other_top_level_block_count": 1286,
+  "reason": "R201/R205 and D303 move into the previous rectangular local hand stencil; two notches retain all U2 paste apertures.",
+  "proposal": {
+    "contour": [
+      [
+        6.8,
+        9.8
+      ],
+      [
+        15.2,
+        9.8
+      ],
+      [
+        15.2,
+        14.78
+      ],
+      [
+        14.52,
+        14.78
+      ],
+      [
+        14.52,
+        16.2
+      ],
+      [
+        6.8,
+        16.2
+      ],
+      [
+        6.8,
+        14.45
+      ],
+      [
+        7.025,
+        14.45
+      ],
+      [
+        7.025,
+        12.45
+      ],
+      [
+        6.8,
+        12.45
+      ]
+    ],
+    "southeast": {
+      "left_x": 14.52,
+      "top_y": 14.78,
+      "width_mm": 0.68,
+      "height_mm": 1.42
+    },
+    "west": {
+      "right_x": 7.025,
+      "top_y": 12.45,
+      "bottom_y": 14.45,
+      "width_mm": 0.225,
+      "height_mm": 2.0
+    },
+    "nominal_allowances_mm": {
+      "pad_to_southeast_horizontal": 0.1,
+      "pad_to_southeast_vertical": 0.15,
+      "D303_max_body_to_west_cut": 0.1
+    },
+    "obstacles": [
+      {
+        "reference": "R201",
+        "position_mm": [
+          15.45,
+          15.2
+        ],
+        "rotation_deg": 0.0,
+        "body_polygon": [
+          [
+            14.924999999999999,
+            14.924999999999999
+          ],
+          [
+            15.975,
+            14.924999999999999
+          ],
+          [
+            15.975,
+            15.475
+          ],
+          [
+            14.924999999999999,
+            15.475
+          ]
+        ],
+        "body_size_mm": [
+          1.05,
+          0.55
+        ],
+        "body_basis": "conservative 0402 envelope; exact per-MPN mechanical tolerance not fully audited",
+        "pads": [
+          {
+            "number": "1",
+            "polygon": [
+              [
+                14.67,
+                14.879999999999999
+              ],
+              [
+                15.209999999999999,
+                14.879999999999999
+              ],
+              [
+                15.209999999999999,
+                15.52
+              ],
+              [
+                14.67,
+                15.52
+              ]
+            ]
+          },
+          {
+            "number": "2",
+            "polygon": [
+              [
+                15.690000000000001,
+                14.879999999999999
+              ],
+              [
+                16.23,
+                14.879999999999999
+              ],
+              [
+                16.23,
+                15.52
+              ],
+              [
+                15.690000000000001,
+                15.52
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "reference": "R205",
+        "position_mm": [
+          15.45,
+          16.0
+        ],
+        "rotation_deg": 0.0,
+        "body_polygon": [
+          [
+            14.924999999999999,
+            15.725
+          ],
+          [
+            15.975,
+            15.725
+          ],
+          [
+            15.975,
+            16.275
+          ],
+          [
+            14.924999999999999,
+            16.275
+          ]
+        ],
+        "body_size_mm": [
+          1.05,
+          0.55
+        ],
+        "body_basis": "conservative 0402 envelope; exact per-MPN mechanical tolerance not fully audited",
+        "pads": [
+          {
+            "number": "1",
+            "polygon": [
+              [
+                14.67,
+                15.68
+              ],
+              [
+                15.209999999999999,
+                15.68
+              ],
+              [
+                15.209999999999999,
+                16.32
+              ],
+              [
+                14.67,
+                16.32
+              ]
+            ]
+          },
+          {
+            "number": "2",
+            "polygon": [
+              [
+                15.690000000000001,
+                15.68
+              ],
+              [
+                16.23,
+                15.68
+              ],
+              [
+                16.23,
+                16.32
+              ],
+              [
+                15.690000000000001,
+                16.32
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "reference": "D303",
+        "position_mm": [
+          6.25,
+          13.45
+        ],
+        "rotation_deg": 90.0,
+        "body_polygon": [
+          [
+            5.575,
+            14.35
+          ],
+          [
+            5.575,
+            12.549999999999999
+          ],
+          [
+            6.925,
+            12.549999999999999
+          ],
+          [
+            6.925,
+            14.35
+          ]
+        ],
+        "body_size_mm": [
+          1.8,
+          1.35
+        ],
+        "body_basis": "Nexperia PMEG4010CEJ datasheet 2022-10-01 Figure 5 maximum body; table 3 nominal dimensions are not used",
+        "pads": [
+          {
+            "number": "1",
+            "polygon": [
+              [
+                6.0,
+                14.8
+              ],
+              [
+                6.0,
+                14.3
+              ],
+              [
+                6.5,
+                14.3
+              ],
+              [
+                6.5,
+                14.8
+              ]
+            ]
+          },
+          {
+            "number": "2",
+            "polygon": [
+              [
+                6.0,
+                12.6
+              ],
+              [
+                6.0,
+                12.1
+              ],
+              [
+                6.5,
+                12.1
+              ],
+              [
+                6.5,
+                12.6
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "reference": "C120",
+        "position_mm": [
+          16.1,
+          17.25
+        ],
+        "rotation_deg": 90.0,
+        "body_polygon": [
+          [
+            15.825000000000001,
+            17.775
+          ],
+          [
+            15.825000000000001,
+            16.725
+          ],
+          [
+            16.375,
+            16.725
+          ],
+          [
+            16.375,
+            17.775
+          ]
+        ],
+        "body_size_mm": [
+          1.05,
+          0.55
+        ],
+        "body_basis": "conservative 0402 MLCC envelope",
+        "pads": [
+          {
+            "number": "1",
+            "polygon": [
+              [
+                15.790000000000001,
+                18.01
+              ],
+              [
+                15.790000000000001,
+                17.45
+              ],
+              [
+                16.41,
+                17.45
+              ],
+              [
+                16.41,
+                18.01
+              ]
+            ]
+          },
+          {
+            "number": "2",
+            "polygon": [
+              [
+                15.790000000000001,
+                17.05
+              ],
+              [
+                15.790000000000001,
+                16.49
+              ],
+              [
+                16.41,
+                16.49
+              ],
+              [
+                16.41,
+                17.05
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

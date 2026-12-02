@@ -1,0 +1,258 @@
+{
+  "revision": "R2-01 RP1 S2 T1",
+  "status": "Firmware integration requirements only; no firmware source or executable binary is supplied, modified, compiled, or hardware-tested",
+  "mcu": "RP2354A",
+  "source": "RP2350 Datasheet Release 9, Table 909 p717, Table 1683 pp1336-1337",
+  "initialization_order": [
+    "Initialize output latches before enabling output direction. Keep GPIO12 TMC_EN low and GPIO22 RS485_DE low during initialization.",
+    "Use GPIO23 as an ordinary GPIO controlling SLEEPN. Do not assign UART1 RTS to GPIO23 or UART1 CTS to GPIO22.",
+    "For GPIO24 USB_VBUS_SENSE clear PUE and PDE, enable IE and clear ISO before using the digital input. Do not read VBUS using the reset pull-down state.",
+    "For GPIO26 ADC0 disable digital input and internal pull-up/pull-down, clear pad isolation, and select ADC channel 0 only after 3.3 V and ADC_AVDD are valid.",
+    "Configure SPI0 GPIO4 RX, GPIO5 CSn, GPIO6 SCK, GPIO7 TX. Keep CSn inactive high before assigning the peripheral.",
+    "Configure UART1 GPIO20 TX and GPIO21 RX. Use GPIO22 as the common DE/nRE control; leave it low for receive until a complete transmit transaction is ready.",
+    "Confirm valid VM and motor configuration before asserting TMC_EN. Hardware protection added in RP1 must not depend on firmware running."
+  ],
+  "gpio24_guaranteed_high_check": {
+    "vbus_min_V": 4.35,
+    "divider_top_ohm": 100000,
+    "divider_bottom_ohm": 100000,
+    "resistor_tolerance": 0.01,
+    "input_leakage_A": 1e-06,
+    "voltage_worst_V": 2.103,
+    "VIH_min_V": 2.0,
+    "internal_pulls": "disabled"
+  },
+  "measurements_required": [
+    "3.3 V and 1.1 V startup and shutdown",
+    "VM-first and USB-first power sequencing",
+    "USB reconnect and enumeration",
+    "SWD connection using a 3.3 V compatible externally powered probe"
+  ],
+  "vm_adc": {
+    "channel": 0,
+    "gpio": 26,
+    "scale_nominal": 23.0,
+    "upper_resistor_ohm": 220000,
+    "lower_resistor_ohm": 10000,
+    "startup_ignore_after_3v3_stable_ms": 20,
+    "normal_vm_range_v": [
+      10.8,
+      13.2
+    ],
+    "minimum_3v3_for_qualified_adc_v": 3.15,
+    "vm_at_12v_adc_nominal_v": 0.5217391304347826,
+    "configure": [
+      "Disable digital input and output",
+      "Disable pull-up and pull-down",
+      "Clear pad isolation only when operating supply valid",
+      "Reference ADC to actual measured3V3 or calibrated ADC_VREF"
+    ],
+    "off_protection": "Provided by hardware Q101; startup delay is for valid measurement, not the sole protection."
+  },
+  "implementation_status": "No firmware source tree was supplied. RP1 and T1 settings in this file are requirements only; no executable source has been changed, no firmware binary has been compiled, and no firmware or power-transition behavior has been hardware-tested.",
+  "sources": [
+    {
+      "name": "RP2350 Datasheet Release 9",
+      "sections": "Existing RP1 requirements: Table 909 p.717 and Table 1683 pp.1336-1337",
+      "scope": "Retained unchanged; see source field and RP1 power/ADC calculation files."
+    },
+    {
+      "name": "ADI TMC6460 Datasheet Rev.0 (19-102107, 03/26)",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/tmc6460.pdf",
+      "pages": [
+        15,
+        16,
+        17,
+        19,
+        21,
+        22,
+        23,
+        24,
+        29,
+        30,
+        31,
+        32,
+        46,
+        54,
+        156
+      ]
+    },
+    {
+      "name": "ADI TMC6460-EVKIT User Guide Rev.0 (319-101153, 3/26)",
+      "url": "https://www.analog.com/media/en/technical-documentation/user-guides/tmc6460-evkit.pdf",
+      "pages": [
+        6,
+        7,
+        8,
+        13
+      ]
+    }
+  ],
+  "tmc6460": {
+    "implementation_status": "Requirements only. The native schematic notes and this document are updated; no firmware code, binary, simulated execution, or bench result exists in this package.",
+    "source_and_decision_boundary": "Pin electrical limits, register behavior, reset values, sleep restriction and ADC reset recommendation are from ADI. The 12 V operating window, 3.15 V ADC qualification, 20 ms settling delay, push-pull sensor selection, chosen fault mask and startup gating are project requirements.",
+    "initialization_order": [
+      "Retain every RP1 requirement above. Before making GPIO12 an output, initialize its output latch low. Keep TMC_EN / DRV_EN low for the whole initialization; do not rely on an eventual firmware action for RP1 hardware protection.",
+      "Use GPIO23 as ordinary SLEEPN control and hold it high for normal TMC operation. Use the internal clock because U2 pin 7 CLK is grounded. Do not select an external clock source.",
+      "Qualify +3V3 and ADC_AVDD; configure GPIO26 ADC0 as specified in vm_adc. Wait at least 20 ms after +3V3 is stable before accepting VM readings. Use calibrated ADC_VREF or actual measured +3V3 and the nominal VM/23 divider. Require +3V3 >= 3.15 V and VM in the project operating window 10.8 to 13.2 V; these conditions are not inferred from USB presence alone.",
+      "Keep CSn inactive high before enabling SPI0. Use SPI mode 1, CPOL=0, CPHA=1, at no more than 8 MHz. Read CHIP identity/revision and CHIP.STATUS_FLAGS. Require SYS_READY_STATE=1 with the driver disabled and resolve active power, clock or ADC failures before proceeding. No arbitrary wait time substitutes for status verification.",
+      "With DRV_EN still low and MCC_CONFIG.GDRV.DRV_EN_BIT=0, select the external R201 reference by setting MCC_CONFIG.GDRV.USE_INTERNAL_R_REF (bit 24) to 0. Its reset value is 1, which selects the internal resistor. Preserve unrelated fields and read back the selection.",
+      "After changing the reference selection, issue the I/O Controller reset through IO_CONTROLLER.CONTROL.RESET to rerun ADC automatic configuration, as recommended by ADI. Recheck SYS_READY_STATE and ADC / external-reference / clock / supply status. Do not set the entire GDRV register to zero.",
+      "Configure the GPIO matrix for the installed feedback system and keep grounded REF_R as an input. Do not enable a BRAKE or DIRECT_OUT function on REF_R. CLK remains internal; unused PWM / reference / external-temperature functions must not be treated as wired sensors.",
+      "Configure FAULTN as open-drain active-low status output (PIN_FAULTN=FAULTN_OD in CHIP.IO_MATRIX). Write and read back a nonzero CHIP.FAULTN_INT_MASK using the base and feedback-dependent selection below. The reset mask is zero. Read CHIP.STATUS_FLAGS and CHIP.EVENTS as well as GPIO11.",
+      "Complete and read back motor pole-pair, current-sense scale, current limits, feedback mode / alignment and control-loop settings for the actual motor. Do not enable motion with unspecified motor parameters. Recheck qualified VM, +3V3, SYS_READY_STATE and all selected fault flags after initialization.",
+      "Only after all checks pass, set MCC_CONFIG.GDRV.DRV_EN_BIT=1 while the hardware pin remains low, then assert GPIO12 DRV_EN. Confirm GDRV_ON_STATE. If a prerequisite is invalid, leave DRV_EN low and report the failure."
+    ],
+    "external_reference": {
+      "component": "R201",
+      "resistance_ohm": 60400,
+      "tolerance_fraction": 0.001,
+      "register": "MCC_CONFIG.GDRV",
+      "field": "USE_INTERNAL_R_REF",
+      "bit": 24,
+      "reset_value": 1,
+      "required_value": 0,
+      "after_change": "Issue IO_CONTROLLER.CONTROL.RESET to rerun ADC autoconfiguration, then verify status.",
+      "source_pages": [
+        22,
+        54,
+        156
+      ]
+    },
+    "fault_output": {
+      "pin": "U2.35 FAULTN to RP2354A GPIO11",
+      "pull_up": "R205 4.7 kohm to +3V3",
+      "mode_register": "CHIP.IO_MATRIX",
+      "mode_field": "PIN_FAULTN",
+      "required_mode": "FAULTN_OD",
+      "mask_register": "CHIP.FAULTN_INT_MASK",
+      "mask_reset_hex": "0x00000000",
+      "base_mask_hex": "0x00003FFB",
+      "base_mask_origin": "Project-selected minimum status mask; not an ADI-mandated universal mask.",
+      "base_status_bits": {
+        "0": "PWRUP_FAIL_STATUS",
+        "1": "SPI_FAIL_STATUS",
+        "3": "VCC_IOF_FAIL_STATUS",
+        "4": "CP_FAIL_STATUS",
+        "5": "UV_VM_STATUS",
+        "6": "POWER_FAIL_STATUS",
+        "7": "CLK_PLL_FAIL_STATUS",
+        "8": "EXT_RES_FAIL_STATUS",
+        "9": "ADC_FAIL_STATUS",
+        "10": "TEMP_LIMIT_FAIL_STATUS",
+        "11": "VEL_FAIL_STATUS",
+        "12": "SHRT_FAIL_STATUS",
+        "13": "OT_FAIL_STATUS"
+      },
+      "conditional_status_bits": {
+        "14": "DIFF_ENC_FAIL_STATUS only when a supported differential feedback mode is actually configured.",
+        "22": "ABN_FAIL_STATUS when ABN feedback is enabled.",
+        "23": "HALL_FAIL_STATUS when Hall feedback is enabled.",
+        "24": "CURRENT_OVERLOAD_STATUS after its current limit is configured.",
+        "25": "I_CLIPPED_STATUS after current acquisition scale is configured.",
+        "28": "OV_VM_LIMIT_FAIL_STATUS after its VM limit is configured.",
+        "29": "OVERTEMP_WARN_STATUS after supported internal-temperature limits are configured; TEMP pin is grounded."
+      },
+      "exclude_normal_state_bits": [
+        30,
+        31
+      ],
+      "exclude_normal_state_reason": "SYS_READY_STATE and GDRV_ON_STATE indicate expected states and must not hold FAULTN asserted as if they were faults.",
+      "readback_required": true,
+      "software_response": "On a selected fault or a lost supply prerequisite, deassert GPIO12 DRV_EN, record status/events, and require explicit recovery before re-enabling. Do not assert SLEEPN while the motor is moving.",
+      "source_pages": [
+        30,
+        31,
+        32
+      ]
+    },
+    "grounded_or_unused_pins": {
+      "CLK_7": "GND; internal oscillator/PLL only.",
+      "UART_TXD_8": "NC; UART is not used.",
+      "UART_RXD_9": "+3V3; UART idle high.",
+      "REF_L_10": "GND; no external reference/home switch.",
+      "REF_R_11": "GND; input only. Forbid ALT2 BRAKE and ALT3 DIRECT_OUT output remapping.",
+      "PWM_IN_12": "GND; no external PWM or analog command.",
+      "TEMP_13": "GND; no external motor-temperature measurement. Do not claim motor-temperature protection from this pin.",
+      "NC_30": "Unconnected as permitted by the EVK note.",
+      "source_pages": [
+        22,
+        23,
+        24,
+        29,
+        50
+      ]
+    },
+    "sleep_requirement": {
+      "pin": "GPIO23 / U2.2 SLEEPN",
+      "normal_level": "high",
+      "must_not_assert_low_while_motor_moving": true,
+      "reset_effect": "Sleep discards register state; run the complete qualification and initialization sequence after wake-up.",
+      "source_pages": [
+        19,
+        22,
+        29
+      ]
+    },
+    "feedback_electrical_contract": {
+      "connector": "J4",
+      "supply_pin": 1,
+      "ground_pin": 2,
+      "logic_supply": "Same +3V3 rail as VCC_IOF and RP2354A",
+      "supported_baseline_output_type": "3.3 V push-pull ABN and/or Hall as configured; signal return shares board GND.",
+      "external_pullups_or_level_shifters_fitted": false,
+      "no_5v_signal_direct_connection": true,
+      "no_input_drive_while_board_supply_off": true,
+      "external_separately_powered_sensor": "Not covered by this board contract; add appropriate level / power isolation before use.",
+      "open_drain_or_long_cable": "Requires a separate pull-up / receiver / cable-capacitance review; internal nominal 100 kohm pulls do not establish a high-speed edge guarantee.",
+      "absolute_maximum_input_V": "VCC_IOF + 0.3 V, a stress limit and not an operating target.",
+      "source_pages": [
+        15,
+        16,
+        17,
+        46
+      ]
+    },
+    "power_transition_contract": {
+      "retained_rp1_vm_adc": "Use all requirements in vm_adc; Q101 hardware off-state protection remains necessary independently of firmware.",
+      "usb_only": "Can power board logic; VS may be absent. Do not treat USB presence as TMC motor-power readiness or enable the driver.",
+      "unknown_external_supply_order": "No unconditional arbitrary sequencing guarantee was found in the reviewed ADI documents. The project gates enable on measured supply qualification and TMC status; that does not replace bench verification.",
+      "bench_checks_required": [
+        "USB-only startup followed by VM application",
+        "VM-first startup followed by USB connection",
+        "VM removal while USB remains present",
+        "USB removal while VM remains present",
+        "Controlled brownout and restart; DRV_EN must remain or return low until requalified",
+        "Sensor supply/off transition without driving unpowered TMC feedback pins"
+      ],
+      "hardware_test_status": "Not performed."
+    },
+    "acceptance_before_firmware_release": [
+      "External RREF selected and read back; ADC reinitialization verified",
+      "FAULTN matrix and nonzero selected mask read back; each selected failure path verified by an appropriate test method",
+      "Grounded REF_R can never be remapped to an output by supported configurations",
+      "Internal clock and configured sensor type verified",
+      "DRV_EN remains low through reset, invalid power and incomplete initialization",
+      "SLEEPN is never asserted while motion persists",
+      "RP1 ADC/power limits and actual sensor timing verified on hardware"
+    ],
+    "manufacturer_pages": [
+      15,
+      16,
+      17,
+      19,
+      21,
+      22,
+      23,
+      24,
+      29,
+      30,
+      31,
+      32,
+      46,
+      50,
+      54,
+      156
+    ]
+  }
+}

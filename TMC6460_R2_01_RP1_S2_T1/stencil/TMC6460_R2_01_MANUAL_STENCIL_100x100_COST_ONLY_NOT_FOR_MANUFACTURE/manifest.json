@@ -1,0 +1,47 @@
+{
+  "revision": "CUT-QUOTE-T1",
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "scope": "Four completely separated notched local plates from one source panel; cutting, edge finishing and protective packing requested for quotation.",
+  "inherited_quote_scope": {
+    "adopted_from": "CUT-QUOTE-C1 Drive attachment updated 2026-11-30 03:45 UTC",
+    "source_archive_name": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip",
+    "source_archive_sha256": "e209fbfc01ced05837d1bc9d37f19c6c5d7e774734a682da59cfef8d9fde7e91",
+    "source_geometry_sha256": "74818269cab0697595c7adbc04be2b4641115df29619d4abacdedb218b8fbd11",
+    "adopted_scope": "One 100 x 100 x 0.10 mm source panel, four completely separated finished pieces, one use plus three spares; include cutting, edge finishing and protective packing in quotation.",
+    "geometry_supersession": "C1 used older rectangular local outlines. T1 replaces them with current PCB-derived notched outlines and rounded EP apertures. C1 geometry, its border dimension and its old EP coverage are not reused.",
+    "quote_obtained": false,
+    "order_placed": false
+  },
+  "files": [
+    {
+      "path": "TMC6460_R2_01_CUT-QUOTE-T1_FINISHED_CUT_CONTOURS.dxf",
+      "size_bytes": 1841,
+      "sha256": "152de3b8e82e32c2021552048f90c33e6724b5810edbc654c220ff31704b68b2"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_100x100_SHEET_Edge_Cuts.gm1",
+      "size_bytes": 651,
+      "sha256": "c27a2e5eeab0483c27fcf509f084ff7eca5d8ab50b329d531350ef9b29c69ea6"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_F_Paste.gtp",
+      "size_bytes": 5769,
+      "sha256": "c9692e3b1b05760b4fe49bee1973f05647a388aacd2bd158ed1d005f27d9ea54"
+    },
+    {
+      "path": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE_README.txt",
+      "size_bytes": 6993,
+      "sha256": "373d6ee0b967b0f827f9cfc2bdd1cc520116e3ebe731041cab8d32eb1311cf31"
+    },
+    {
+      "path": "TMC6460_R2_01_manual_stencil_review_drawing.pdf",
+      "size_bytes": 76167,
+      "sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976"
+    },
+    {
+      "path": "verification.json",
+      "size_bytes": 1396,
+      "sha256": "5fcdd8ded7ba6d8fa05e04c2313896fcaa0fb0c837339dac85ff295cc3a95e74"
+    }
+  ]
+}

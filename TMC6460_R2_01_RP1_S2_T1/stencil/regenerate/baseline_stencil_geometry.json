@@ -1,0 +1,6782 @@
+{
+  "status": "REVIEW / COST ONLY - NOT FOR MANUFACTURE",
+  "order_authorized": false,
+  "generated_utc": "2026-11-29T23:02:50.456856+00:00",
+  "source_pcb": "/workspace/scratch/36ac7ea94f55/tmc6460_r2/output/cad/TMC6460_R2_01.kicad_pcb",
+  "source_pcb_sha256": "74818269cab0697595c7adbc04be2b4641115df29619d4abacdedb218b8fbd11",
+  "native_tmc_orientation_deg": 90.0,
+  "baseline": "Original R2 topology; current native U2 copper and local contour are the sole placement input. No R05 placement data used.",
+  "foil_size_mm": [
+    100,
+    100
+  ],
+  "foil_thickness_mm": 0.1,
+  "material": "stainless steel; frameless",
+  "sheet_quantity": 1,
+  "pattern_count": 4,
+  "unique_design_count": 1,
+  "spare_pattern_count": 3,
+  "top_view_unmirrored": true,
+  "tmc_center_board_mm": [
+    11.0,
+    13.0
+  ],
+  "pattern_centers_sheet_mm": [
+    [
+      25.0,
+      25.0
+    ],
+    [
+      75.0,
+      25.0
+    ],
+    [
+      25.0,
+      75.0
+    ],
+    [
+      75.0,
+      75.0
+    ]
+  ],
+  "patterns": [
+    {
+      "id": "P1",
+      "role": "USE",
+      "center_sheet_mm": [
+        25.0,
+        25.0
+      ],
+      "local_contour_sheet_mm": [
+        [
+          29.2,
+          21.8
+        ],
+        [
+          29.2,
+          28.2
+        ],
+        [
+          20.8,
+          28.2
+        ],
+        [
+          20.8,
+          21.8
+        ]
+      ],
+      "paste_aperture_count": 47
+    },
+    {
+      "id": "P2",
+      "role": "SPARE 1",
+      "center_sheet_mm": [
+        75.0,
+        25.0
+      ],
+      "local_contour_sheet_mm": [
+        [
+          79.2,
+          21.8
+        ],
+        [
+          79.2,
+          28.2
+        ],
+        [
+          70.8,
+          28.2
+        ],
+        [
+          70.8,
+          21.8
+        ]
+      ],
+      "paste_aperture_count": 47
+    },
+    {
+      "id": "P3",
+      "role": "SPARE 2",
+      "center_sheet_mm": [
+        25.0,
+        75.0
+      ],
+      "local_contour_sheet_mm": [
+        [
+          29.2,
+          71.8
+        ],
+        [
+          29.2,
+          78.2
+        ],
+        [
+          20.8,
+          78.2
+        ],
+        [
+          20.8,
+          71.8
+        ]
+      ],
+      "paste_aperture_count": 47
+    },
+    {
+      "id": "P4",
+      "role": "SPARE 3",
+      "center_sheet_mm": [
+        75.0,
+        75.0
+      ],
+      "local_contour_sheet_mm": [
+        [
+          79.2,
+          71.8
+        ],
+        [
+          79.2,
+          78.2
+        ],
+        [
+          70.8,
+          78.2
+        ],
+        [
+          70.8,
+          71.8
+        ]
+      ],
+      "paste_aperture_count": 47
+    }
+  ],
+  "pattern_apertures": [
+    {
+      "number": "1",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "2",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "3",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "4",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "5",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "6",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "7",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "8",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "9",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "10",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "11",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "12",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "13",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "14",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "15",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "16",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "17",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "18",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "19",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "20",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "21",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "22",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "23",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "24",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "25",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "26",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "27",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "28",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "29",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "30",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "31",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "32",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "33",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "34",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "35",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "36",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "37",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "38",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5
+    },
+    {
+      "number": "39_1",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_2",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_3",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_4",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_5",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_6",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_7",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_8",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    },
+    {
+      "number": "39_9",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998
+    }
+  ],
+  "factory_tmc_has_paste": false,
+  "peripheral_aperture_count": 152,
+  "ep_window_count": 36,
+  "pattern_peripheral_aperture_count": 38,
+  "pattern_ep_window_count": 9,
+  "pattern_aperture_count": 47,
+  "registration_hole_count": 0,
+  "total_laser_feature_count": 188,
+  "paste_aperture_count": 188,
+  "ep_copper": {
+    "number": "39",
+    "kind": "copper",
+    "center_board_mm": [
+      11.0,
+      13.0
+    ],
+    "size_mm": [
+      3.65,
+      5.6
+    ],
+    "angle_deg": 90.0,
+    "shape": "roundrect",
+    "corner_radius_mm": 0.050001,
+    "area_mm2": 20.43785389579238,
+    "area_ratio": 11.098989373753932,
+    "aspect_ratio": 36.5
+  },
+  "ep_coverage_percent": 64.84291387721655,
+  "local_geometry_metrics_scope": "One canonical pattern on the source PCB; repeated by translation only at four sheet centers.",
+  "peripheral_aperture_area_mm2": 0.18535398163397449,
+  "ep_copper_area_mm2": 20.43785389579238,
+  "pattern_ep_window_open_area_mm2": 13.2525,
+  "ep_window_total_open_area_mm2": 53.01,
+  "pattern_paste_open_area_mm2": 20.29595130209103,
+  "total_paste_open_area_mm2": 81.18380520836412,
+  "minimum_peripheral_area_ratio": 0.968331031740002,
+  "window_area_ratio": 2.945,
+  "minimum_peripheral_aspect_ratio": 2.5,
+  "window_aspect_ratio": 9.499999999999998,
+  "ep_window_gap_mm": 0.3,
+  "ep_window_pitch_local_mm": [
+    1.25,
+    1.85
+  ],
+  "ep_window_to_ep_copper_border_local_mm": [
+    0.10000000000000014,
+    0.17499999999999966
+  ],
+  "local_plate_size_mm": [
+    8.4,
+    6.4
+  ],
+  "local_plate_cut_tolerance_mm": null,
+  "local_contour_board_mm": [
+    [
+      15.2,
+      9.8
+    ],
+    [
+      15.2,
+      16.2
+    ],
+    [
+      6.8,
+      16.2
+    ],
+    [
+      6.8,
+      9.8
+    ]
+  ],
+  "local_contour_source": "closed Dwgs.User polygon in current PCB",
+  "minimum_registration_ligament_mm": null,
+  "minimum_aperture_to_local_trim_mm": 0.3849999999999998,
+  "all_openings_inside_local_contour": true,
+  "conservative_courtyard_intersections": [],
+  "nearby_courtyards": [
+    {
+      "ref": "C119",
+      "polygon": [
+        [
+          16.815,
+          19.975
+        ],
+        [
+          17.785,
+          19.975
+        ],
+        [
+          17.785,
+          21.845000000000002
+        ],
+        [
+          16.815,
+          21.845000000000002
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C304",
+      "polygon": [
+        [
+          5.565,
+          9.405
+        ],
+        [
+          6.535,
+          9.405
+        ],
+        [
+          6.535,
+          11.274999999999999
+        ],
+        [
+          5.565,
+          11.274999999999999
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C116",
+      "polygon": [
+        [
+          17.115,
+          21.665
+        ],
+        [
+          18.084999999999997,
+          21.665
+        ],
+        [
+          18.084999999999997,
+          23.535
+        ],
+        [
+          17.115,
+          23.535
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "D302",
+      "polygon": [
+        [
+          -0.175,
+          14.125
+        ],
+        [
+          2.1750000000000003,
+          14.125
+        ],
+        [
+          2.1750000000000003,
+          18.875
+        ],
+        [
+          -0.175,
+          18.875
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R106",
+      "polygon": [
+        [
+          15.205,
+          12.795
+        ],
+        [
+          16.195,
+          12.795
+        ],
+        [
+          16.195,
+          14.705
+        ],
+        [
+          15.205,
+          14.705
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R121",
+      "polygon": [
+        [
+          17.605,
+          18.765
+        ],
+        [
+          18.595,
+          18.765
+        ],
+        [
+          18.595,
+          20.675
+        ],
+        [
+          17.605,
+          20.675
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C112",
+      "polygon": [
+        [
+          8.015,
+          23.065
+        ],
+        [
+          8.985000000000001,
+          23.065
+        ],
+        [
+          8.985000000000001,
+          24.935000000000002
+        ],
+        [
+          8.015,
+          24.935000000000002
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C209",
+      "polygon": [
+        [
+          5.82,
+          8.195
+        ],
+        [
+          8.83,
+          8.195
+        ],
+        [
+          8.83,
+          9.705
+        ],
+        [
+          5.82,
+          9.705
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "D303",
+      "polygon": [
+        [
+          1.925,
+          14.025
+        ],
+        [
+          6.675,
+          14.025
+        ],
+        [
+          6.675,
+          16.375
+        ],
+        [
+          1.925,
+          16.375
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R301",
+      "polygon": [
+        [
+          0.085,
+          9.395
+        ],
+        [
+          1.075,
+          9.395
+        ],
+        [
+          1.075,
+          11.305
+        ],
+        [
+          0.085,
+          11.305
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R201",
+      "polygon": [
+        [
+          15.295,
+          14.945
+        ],
+        [
+          18.305,
+          14.945
+        ],
+        [
+          18.305,
+          16.455000000000002
+        ],
+        [
+          15.295,
+          16.455000000000002
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "J1",
+      "polygon": [
+        [
+          -0.605,
+          17.995
+        ],
+        [
+          8.385,
+          17.995
+        ],
+        [
+          8.385,
+          31.445
+        ],
+        [
+          -0.605,
+          31.445
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C206",
+      "polygon": [
+        [
+          7.425,
+          6.225
+        ],
+        [
+          12.075,
+          6.225
+        ],
+        [
+          12.075,
+          8.575
+        ],
+        [
+          7.425,
+          8.575
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R401",
+      "polygon": [
+        [
+          20.905,
+          11.695
+        ],
+        [
+          21.895,
+          11.695
+        ],
+        [
+          21.895,
+          13.605
+        ],
+        [
+          20.905,
+          13.605
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "J4",
+      "polygon": [
+        [
+          18.075,
+          14.775
+        ],
+        [
+          21.925,
+          14.775
+        ],
+        [
+          21.925,
+          25.225
+        ],
+        [
+          18.075,
+          25.225
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "U1",
+      "polygon": [
+        [
+          8.925,
+          19.525
+        ],
+        [
+          17.075000000000003,
+          19.525
+        ],
+        [
+          17.075000000000003,
+          27.674999999999997
+        ],
+        [
+          8.925,
+          27.674999999999997
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C117",
+      "polygon": [
+        [
+          8.015,
+          19.365
+        ],
+        [
+          8.985000000000001,
+          19.365
+        ],
+        [
+          8.985000000000001,
+          21.235
+        ],
+        [
+          8.015,
+          21.235
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "U3",
+      "polygon": [
+        [
+          1.625,
+          9.125
+        ],
+        [
+          5.775,
+          9.125
+        ],
+        [
+          5.775,
+          12.575
+        ],
+        [
+          1.625,
+          12.575
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C401",
+      "polygon": [
+        [
+          15.215,
+          9.365
+        ],
+        [
+          16.185,
+          9.365
+        ],
+        [
+          16.185,
+          11.235
+        ],
+        [
+          15.215,
+          11.235
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "U6",
+      "polygon": [
+        [
+          3.615,
+          17.325
+        ],
+        [
+          5.865,
+          17.325
+        ],
+        [
+          5.865,
+          20.375
+        ],
+        [
+          3.615,
+          20.375
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C207",
+      "polygon": [
+        [
+          11.675,
+          5.725
+        ],
+        [
+          16.325000000000003,
+          5.725
+        ],
+        [
+          16.325000000000003,
+          8.075
+        ],
+        [
+          11.675,
+          8.075
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C203",
+      "polygon": [
+        [
+          13.795,
+          8.515
+        ],
+        [
+          15.665,
+          8.515
+        ],
+        [
+          15.665,
+          9.485000000000001
+        ],
+        [
+          13.795,
+          9.485000000000001
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "L301",
+      "polygon": [
+        [
+          1.625,
+          4.825
+        ],
+        [
+          6.275,
+          4.825
+        ],
+        [
+          6.275,
+          9.475000000000001
+        ],
+        [
+          1.625,
+          9.475000000000001
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C307",
+      "polygon": [
+        [
+          0.915,
+          9.415
+        ],
+        [
+          1.885,
+          9.415
+        ],
+        [
+          1.885,
+          11.285
+        ],
+        [
+          0.915,
+          11.285
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "Y101",
+      "polygon": [
+        [
+          11.925,
+          16.475
+        ],
+        [
+          15.675,
+          16.475
+        ],
+        [
+          15.675,
+          19.525000000000002
+        ],
+        [
+          11.925,
+          19.525000000000002
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C115",
+      "polygon": [
+        [
+          8.015,
+          21.265
+        ],
+        [
+          8.985000000000001,
+          21.265
+        ],
+        [
+          8.985000000000001,
+          23.135
+        ],
+        [
+          8.015,
+          23.135
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "D301",
+      "polygon": [
+        [
+          7.925,
+          1.425
+        ],
+        [
+          10.475,
+          1.425
+        ],
+        [
+          10.475,
+          6.575
+        ],
+        [
+          7.925,
+          6.575
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R204",
+      "polygon": [
+        [
+          15.205,
+          11.045
+        ],
+        [
+          16.195,
+          11.045
+        ],
+        [
+          16.195,
+          12.955
+        ],
+        [
+          15.205,
+          12.955
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C111",
+      "polygon": [
+        [
+          11.035,
+          17.935
+        ],
+        [
+          12.005,
+          17.935
+        ],
+        [
+          12.005,
+          19.805
+        ],
+        [
+          11.035,
+          19.805
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R202",
+      "polygon": [
+        [
+          6.505,
+          16.345
+        ],
+        [
+          7.495,
+          16.345
+        ],
+        [
+          7.495,
+          18.255
+        ],
+        [
+          6.505,
+          18.255
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R302",
+      "polygon": [
+        [
+          0.085,
+          11.115
+        ],
+        [
+          1.075,
+          11.115
+        ],
+        [
+          1.075,
+          13.025
+        ],
+        [
+          0.085,
+          13.025
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C202",
+      "polygon": [
+        [
+          7.895,
+          17.695
+        ],
+        [
+          10.905,
+          17.695
+        ],
+        [
+          10.905,
+          19.205000000000002
+        ],
+        [
+          7.895,
+          19.205000000000002
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R402",
+      "polygon": [
+        [
+          16.095,
+          12.595
+        ],
+        [
+          20.705,
+          12.595
+        ],
+        [
+          20.705,
+          14.905000000000001
+        ],
+        [
+          16.095,
+          14.905000000000001
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "D101",
+      "polygon": [
+        [
+          20.905,
+          13.445
+        ],
+        [
+          21.895,
+          13.445
+        ],
+        [
+          21.895,
+          15.355
+        ],
+        [
+          20.905,
+          15.355
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C208",
+      "polygon": [
+        [
+          6.245,
+          5.395
+        ],
+        [
+          7.755,
+          5.395
+        ],
+        [
+          7.755,
+          8.405
+        ],
+        [
+          6.245,
+          8.405
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C302",
+      "polygon": [
+        [
+          -0.02,
+          5.675
+        ],
+        [
+          1.9899999999999998,
+          5.675
+        ],
+        [
+          1.9899999999999998,
+          9.125
+        ],
+        [
+          -0.02,
+          9.125
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R205",
+      "polygon": [
+        [
+          16.645,
+          16.205
+        ],
+        [
+          18.555,
+          16.205
+        ],
+        [
+          18.555,
+          17.194999999999997
+        ],
+        [
+          16.645,
+          17.194999999999997
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R203",
+      "polygon": [
+        [
+          15.605,
+          16.245
+        ],
+        [
+          16.595,
+          16.245
+        ],
+        [
+          16.595,
+          18.155
+        ],
+        [
+          15.605,
+          18.155
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C303",
+      "polygon": [
+        [
+          2.875,
+          15.845
+        ],
+        [
+          6.325,
+          15.845
+        ],
+        [
+          6.325,
+          17.855
+        ],
+        [
+          2.875,
+          17.855
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C201",
+      "polygon": [
+        [
+          8.095,
+          16.545
+        ],
+        [
+          11.105,
+          16.545
+        ],
+        [
+          11.105,
+          18.055000000000003
+        ],
+        [
+          8.095,
+          18.055000000000003
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "U5",
+      "polygon": [
+        [
+          15.975,
+          5.375
+        ],
+        [
+          21.425,
+          5.375
+        ],
+        [
+          21.425,
+          12.825
+        ],
+        [
+          15.975,
+          12.825
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C205",
+      "polygon": [
+        [
+          8.42,
+          8.17
+        ],
+        [
+          11.43,
+          8.17
+        ],
+        [
+          11.43,
+          9.68
+        ],
+        [
+          8.42,
+          9.68
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "R120",
+      "polygon": [
+        [
+          17.505,
+          17.025
+        ],
+        [
+          18.494999999999997,
+          17.025
+        ],
+        [
+          18.494999999999997,
+          18.935
+        ],
+        [
+          17.505,
+          18.935
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C301",
+      "polygon": [
+        [
+          0.775,
+          12.175
+        ],
+        [
+          5.425000000000001,
+          12.175
+        ],
+        [
+          5.425000000000001,
+          14.525
+        ],
+        [
+          0.775,
+          14.525
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    },
+    {
+      "ref": "C204",
+      "polygon": [
+        [
+          11.045,
+          8.195
+        ],
+        [
+          14.055,
+          8.195
+        ],
+        [
+          14.055,
+          9.705
+        ],
+        [
+          11.045,
+          9.705
+        ]
+      ],
+      "conservative_axis_aligned_bbox": true
+    }
+  ],
+  "closest_courtyard_bbox_distances_mm": [
+    {
+      "ref": "R106",
+      "distance_mm": 0.005
+    },
+    {
+      "ref": "R204",
+      "distance_mm": 0.005
+    },
+    {
+      "ref": "C401",
+      "distance_mm": 0.015
+    },
+    {
+      "ref": "C204",
+      "distance_mm": 0.095
+    },
+    {
+      "ref": "C209",
+      "distance_mm": 0.095
+    },
+    {
+      "ref": "R201",
+      "distance_mm": 0.095
+    },
+    {
+      "ref": "C205",
+      "distance_mm": 0.12
+    },
+    {
+      "ref": "D303",
+      "distance_mm": 0.125
+    }
+  ],
+  "courtyard_distance_interpretation": "Footprint courtyard-box clearance is not a tolerance-qualified component body or holder clearance.",
+  "thermal_vias_currently_under_EP": [
+    {
+      "center_mm": [
+        12.5,
+        14.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_7"
+      ]
+    },
+    {
+      "center_mm": [
+        11.0,
+        13.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_5"
+      ]
+    },
+    {
+      "center_mm": [
+        12.5,
+        13.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_8"
+      ]
+    },
+    {
+      "center_mm": [
+        11.0,
+        14.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_4"
+      ]
+    },
+    {
+      "center_mm": [
+        9.5,
+        14.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_1"
+      ]
+    },
+    {
+      "center_mm": [
+        12.5,
+        12.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_9"
+      ]
+    },
+    {
+      "center_mm": [
+        9.5,
+        12.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_3"
+      ]
+    },
+    {
+      "center_mm": [
+        9.5,
+        13.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_2"
+      ]
+    },
+    {
+      "center_mm": [
+        11.0,
+        12.0
+      ],
+      "drill_mm": 0.3,
+      "copper_diameter_mm": 0.6,
+      "net": "GND",
+      "paste_window_overlaps": [
+        "39_6"
+      ]
+    }
+  ],
+  "thermal_via_process_required": "Nonconductive epoxy fill, planarization and copper cap for all EP thermal vias; mask plugging/tenting is not a substitute.",
+  "thermal_via_process_confirmed_on_manufactured_board": false,
+  "price_observation": {
+    "base_sheet_usd": 3.1,
+    "basis": "Previously observed public calculator price for one 100x100x0.10 mm frameless sheet, expected unchanged for one unique pattern repeated four times (47 apertures per copy, 188 total). Published aperture-count and customer-panelization surcharges are not triggered; no formal quote using the four-copy file has been obtained. Delivery assumed as one uncut sheet; 8.4x6.4 mm local cutting acceptance, tolerance and surcharge excluded.",
+    "source_file": "/workspace/scratch/36ac7ea94f55/tmc6460_r2/review/jlc_catalog_estimate.json",
+    "date_utc": "2026-11-29",
+    "four_pattern_price_status": "Expected unchanged under published aperture and self-panelization limits; new file review is pending.",
+    "aperture_surcharge_threshold": 5000,
+    "expected_aperture_surcharge_usd": 0,
+    "expected_customer_panelization_surcharge_usd": 0,
+    "quoted_supply": "one uncut sheet",
+    "custom_cutout_acceptance_confirmed": false,
+    "custom_cutout_surcharge_usd": null,
+    "includes_factory_pcba_stencil": false
+  },
+  "custom_outline_accepted": false,
+  "alignment_method": "Microscope alignment, held by an external holder; repeatability unqualified.",
+  "apertures": [
+    {
+      "number": "P1_1",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "1",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        22.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_2",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "2",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        22.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_3",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "3",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_4",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "4",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_5",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "5",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        24.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_6",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "6",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        24.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_7",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "7",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_8",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "8",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_9",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "9",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_10",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "10",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_11",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "11",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        27.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_12",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "12",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        27.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P1_13",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "13",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        26.5
+      ]
+    },
+    {
+      "number": "P1_14",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "14",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        26.0
+      ]
+    },
+    {
+      "number": "P1_15",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "15",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        25.5
+      ]
+    },
+    {
+      "number": "P1_16",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "16",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        25.0
+      ]
+    },
+    {
+      "number": "P1_17",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "17",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        24.5
+      ]
+    },
+    {
+      "number": "P1_18",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "18",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        24.0
+      ]
+    },
+    {
+      "number": "P1_19",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "19",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        28.42,
+        23.5
+      ]
+    },
+    {
+      "number": "P1_20",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "20",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        27.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_21",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "21",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        27.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_22",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "22",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_23",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "23",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_24",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "24",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_25",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "25",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_26",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "26",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        24.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_27",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "27",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        24.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_28",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "28",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_29",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "29",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_30",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "30",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        22.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_31",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "31",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        22.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P1_32",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "32",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        23.5
+      ]
+    },
+    {
+      "number": "P1_33",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "33",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        24.0
+      ]
+    },
+    {
+      "number": "P1_34",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "34",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        24.5
+      ]
+    },
+    {
+      "number": "P1_35",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "35",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        25.0
+      ]
+    },
+    {
+      "number": "P1_36",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "36",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        25.5
+      ]
+    },
+    {
+      "number": "P1_37",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "37",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        26.0
+      ]
+    },
+    {
+      "number": "P1_38",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "38",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        21.58,
+        26.5
+      ]
+    },
+    {
+      "number": "P1_39_1",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_1",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.15,
+        26.25
+      ]
+    },
+    {
+      "number": "P1_39_2",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_2",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.15,
+        25.0
+      ]
+    },
+    {
+      "number": "P1_39_3",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_3",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        23.15,
+        23.75
+      ]
+    },
+    {
+      "number": "P1_39_4",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_4",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.0,
+        26.25
+      ]
+    },
+    {
+      "number": "P1_39_5",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_5",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.0,
+        25.0
+      ]
+    },
+    {
+      "number": "P1_39_6",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_6",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        25.0,
+        23.75
+      ]
+    },
+    {
+      "number": "P1_39_7",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_7",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.85,
+        26.25
+      ]
+    },
+    {
+      "number": "P1_39_8",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_8",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.85,
+        25.0
+      ]
+    },
+    {
+      "number": "P1_39_9",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_9",
+      "pattern_id": "P1",
+      "center_sheet_mm": [
+        26.85,
+        23.75
+      ]
+    },
+    {
+      "number": "P2_1",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "1",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        72.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_2",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "2",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        72.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_3",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "3",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_4",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "4",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_5",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "5",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        74.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_6",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "6",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        74.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_7",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "7",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_8",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "8",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_9",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "9",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_10",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "10",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_11",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "11",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        77.25,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_12",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "12",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        77.75,
+        27.44
+      ]
+    },
+    {
+      "number": "P2_13",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "13",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        26.5
+      ]
+    },
+    {
+      "number": "P2_14",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "14",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        26.0
+      ]
+    },
+    {
+      "number": "P2_15",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "15",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        25.5
+      ]
+    },
+    {
+      "number": "P2_16",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "16",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        25.0
+      ]
+    },
+    {
+      "number": "P2_17",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "17",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        24.5
+      ]
+    },
+    {
+      "number": "P2_18",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "18",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        24.0
+      ]
+    },
+    {
+      "number": "P2_19",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "19",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        78.42,
+        23.5
+      ]
+    },
+    {
+      "number": "P2_20",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "20",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        77.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_21",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "21",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        77.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_22",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "22",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_23",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "23",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_24",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "24",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_25",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "25",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_26",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "26",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        74.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_27",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "27",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        74.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_28",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "28",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_29",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "29",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_30",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "30",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        72.75,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_31",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "31",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        72.25,
+        22.56
+      ]
+    },
+    {
+      "number": "P2_32",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "32",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        23.5
+      ]
+    },
+    {
+      "number": "P2_33",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "33",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        24.0
+      ]
+    },
+    {
+      "number": "P2_34",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "34",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        24.5
+      ]
+    },
+    {
+      "number": "P2_35",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "35",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        25.0
+      ]
+    },
+    {
+      "number": "P2_36",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "36",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        25.5
+      ]
+    },
+    {
+      "number": "P2_37",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "37",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        26.0
+      ]
+    },
+    {
+      "number": "P2_38",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "38",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        71.58,
+        26.5
+      ]
+    },
+    {
+      "number": "P2_39_1",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_1",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.15,
+        26.25
+      ]
+    },
+    {
+      "number": "P2_39_2",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_2",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.15,
+        25.0
+      ]
+    },
+    {
+      "number": "P2_39_3",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_3",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        73.15,
+        23.75
+      ]
+    },
+    {
+      "number": "P2_39_4",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_4",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.0,
+        26.25
+      ]
+    },
+    {
+      "number": "P2_39_5",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_5",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.0,
+        25.0
+      ]
+    },
+    {
+      "number": "P2_39_6",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_6",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        75.0,
+        23.75
+      ]
+    },
+    {
+      "number": "P2_39_7",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_7",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.85,
+        26.25
+      ]
+    },
+    {
+      "number": "P2_39_8",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_8",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.85,
+        25.0
+      ]
+    },
+    {
+      "number": "P2_39_9",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_9",
+      "pattern_id": "P2",
+      "center_sheet_mm": [
+        76.85,
+        23.75
+      ]
+    },
+    {
+      "number": "P3_1",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "1",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        22.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_2",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "2",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        22.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_3",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "3",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_4",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "4",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_5",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "5",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        24.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_6",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "6",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        24.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_7",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "7",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_8",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "8",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_9",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "9",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_10",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "10",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_11",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "11",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        27.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_12",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "12",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        27.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P3_13",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "13",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        76.5
+      ]
+    },
+    {
+      "number": "P3_14",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "14",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        76.0
+      ]
+    },
+    {
+      "number": "P3_15",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "15",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        75.5
+      ]
+    },
+    {
+      "number": "P3_16",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "16",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        75.0
+      ]
+    },
+    {
+      "number": "P3_17",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "17",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        74.5
+      ]
+    },
+    {
+      "number": "P3_18",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "18",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        74.0
+      ]
+    },
+    {
+      "number": "P3_19",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "19",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        28.42,
+        73.5
+      ]
+    },
+    {
+      "number": "P3_20",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "20",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        27.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_21",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "21",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        27.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_22",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "22",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_23",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "23",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_24",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "24",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_25",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "25",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_26",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "26",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        24.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_27",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "27",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        24.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_28",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "28",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_29",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "29",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_30",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "30",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        22.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_31",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "31",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        22.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P3_32",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "32",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        73.5
+      ]
+    },
+    {
+      "number": "P3_33",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "33",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        74.0
+      ]
+    },
+    {
+      "number": "P3_34",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "34",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        74.5
+      ]
+    },
+    {
+      "number": "P3_35",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "35",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        75.0
+      ]
+    },
+    {
+      "number": "P3_36",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "36",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        75.5
+      ]
+    },
+    {
+      "number": "P3_37",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "37",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        76.0
+      ]
+    },
+    {
+      "number": "P3_38",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "38",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        21.58,
+        76.5
+      ]
+    },
+    {
+      "number": "P3_39_1",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_1",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.15,
+        76.25
+      ]
+    },
+    {
+      "number": "P3_39_2",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_2",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.15,
+        75.0
+      ]
+    },
+    {
+      "number": "P3_39_3",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_3",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        23.15,
+        73.75
+      ]
+    },
+    {
+      "number": "P3_39_4",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_4",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.0,
+        76.25
+      ]
+    },
+    {
+      "number": "P3_39_5",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_5",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.0,
+        75.0
+      ]
+    },
+    {
+      "number": "P3_39_6",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_6",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        25.0,
+        73.75
+      ]
+    },
+    {
+      "number": "P3_39_7",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_7",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.85,
+        76.25
+      ]
+    },
+    {
+      "number": "P3_39_8",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_8",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.85,
+        75.0
+      ]
+    },
+    {
+      "number": "P3_39_9",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_9",
+      "pattern_id": "P3",
+      "center_sheet_mm": [
+        26.85,
+        73.75
+      ]
+    },
+    {
+      "number": "P4_1",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "1",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        72.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_2",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "2",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        72.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_3",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "3",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_4",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "4",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_5",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "5",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        74.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_6",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "6",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        74.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_7",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "7",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_8",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "8",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_9",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "9",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_10",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "10",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_11",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "11",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        77.25,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_12",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        15.44
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "12",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        77.75,
+        77.44
+      ]
+    },
+    {
+      "number": "P4_13",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "13",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        76.5
+      ]
+    },
+    {
+      "number": "P4_14",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "14",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        76.0
+      ]
+    },
+    {
+      "number": "P4_15",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "15",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        75.5
+      ]
+    },
+    {
+      "number": "P4_16",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "16",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        75.0
+      ]
+    },
+    {
+      "number": "P4_17",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "17",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        74.5
+      ]
+    },
+    {
+      "number": "P4_18",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "18",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        74.0
+      ]
+    },
+    {
+      "number": "P4_19",
+      "kind": "peripheral",
+      "center_board_mm": [
+        14.42,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "19",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        78.42,
+        73.5
+      ]
+    },
+    {
+      "number": "P4_20",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "20",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        77.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_21",
+      "kind": "peripheral",
+      "center_board_mm": [
+        13.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "21",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        77.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_22",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "22",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_23",
+      "kind": "peripheral",
+      "center_board_mm": [
+        12.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "23",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_24",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "24",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_25",
+      "kind": "peripheral",
+      "center_board_mm": [
+        11.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "25",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_26",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "26",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        74.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_27",
+      "kind": "peripheral",
+      "center_board_mm": [
+        10.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "27",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        74.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_28",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "28",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_29",
+      "kind": "peripheral",
+      "center_board_mm": [
+        9.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "29",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_30",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.75,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "30",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        72.75,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_31",
+      "kind": "peripheral",
+      "center_board_mm": [
+        8.25,
+        10.56
+      ],
+      "size_mm": [
+        0.75,
+        0.25
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "31",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        72.25,
+        72.56
+      ]
+    },
+    {
+      "number": "P4_32",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        11.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "32",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        73.5
+      ]
+    },
+    {
+      "number": "P4_33",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "33",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        74.0
+      ]
+    },
+    {
+      "number": "P4_34",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        12.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "34",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        74.5
+      ]
+    },
+    {
+      "number": "P4_35",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "35",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        75.0
+      ]
+    },
+    {
+      "number": "P4_36",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        13.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "36",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        75.5
+      ]
+    },
+    {
+      "number": "P4_37",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.0
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "37",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        76.0
+      ]
+    },
+    {
+      "number": "P4_38",
+      "kind": "peripheral",
+      "center_board_mm": [
+        7.58,
+        14.5
+      ],
+      "size_mm": [
+        0.25,
+        0.75
+      ],
+      "angle_deg": 90.0,
+      "shape": "roundrect",
+      "corner_radius_mm": 0.05,
+      "area_mm2": 0.18535398163397449,
+      "area_ratio": 0.968331031740002,
+      "aspect_ratio": 2.5,
+      "source_number": "38",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        71.58,
+        76.5
+      ]
+    },
+    {
+      "number": "P4_39_1",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_1",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.15,
+        76.25
+      ]
+    },
+    {
+      "number": "P4_39_2",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_2",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.15,
+        75.0
+      ]
+    },
+    {
+      "number": "P4_39_3",
+      "kind": "ep_window",
+      "center_board_mm": [
+        9.15,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_3",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        73.15,
+        73.75
+      ]
+    },
+    {
+      "number": "P4_39_4",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_4",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.0,
+        76.25
+      ]
+    },
+    {
+      "number": "P4_39_5",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_5",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.0,
+        75.0
+      ]
+    },
+    {
+      "number": "P4_39_6",
+      "kind": "ep_window",
+      "center_board_mm": [
+        11.0,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_6",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        75.0,
+        73.75
+      ]
+    },
+    {
+      "number": "P4_39_7",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        14.25
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_7",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.85,
+        76.25
+      ]
+    },
+    {
+      "number": "P4_39_8",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        13.0
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_8",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.85,
+        75.0
+      ]
+    },
+    {
+      "number": "P4_39_9",
+      "kind": "ep_window",
+      "center_board_mm": [
+        12.85,
+        11.75
+      ],
+      "size_mm": [
+        0.95,
+        1.55
+      ],
+      "angle_deg": 90.0,
+      "shape": "rect",
+      "corner_radius_mm": 0,
+      "area_mm2": 1.4725,
+      "area_ratio": 2.945,
+      "aspect_ratio": 9.499999999999998,
+      "source_number": "39_9",
+      "pattern_id": "P4",
+      "center_sheet_mm": [
+        76.85,
+        73.75
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.analog.com/en/resources/app-notes/an-772.html",
+      "use": "General stencil area/aspect ratios and divided exposed-pad paste; not a TMC6460-specific release."
+    },
+    {
+      "url": "https://jlcpcb.com/help/article/opening-process-standard-of-stencil",
+      "use": "Default aperture changes require an explicit exact-paste-geometry remark."
+    },
+    {
+      "url": "https://jlcpcb.com/help/article/instructions-for-stencil-order",
+      "use": "0.10 mm thickness and customized frameless size are offered; special local outline still requires review."
+    },
+    {
+      "url": "https://jlcpcb.com/resources/small-stencil",
+      "use": "Advertised starting offer is not the observed raw-sheet price or an accepted custom-outline quotation."
+    },
+    {
+      "url": "https://jlcpcb.com/help/article/via-in-pad-pofv-guide",
+      "use": "Epoxy-filled, planarized and copper-capped via-in-pad process; not generic mask plugging."
+    },
+    {
+      "url": "https://jlcpcb.com/help/article/when-will-additional-charges-apply-to-smt-stencils",
+      "use": "No aperture-count surcharge up to 5000 openings; customer panel up to four designs free; cutting is extra. Updated 2026-11-27."
+    },
+    {
+      "url": "https://jlcpcb.com/help/article/combine-multiple-pcb-designs-onto-one-smt-stencil",
+      "use": "Customer-arranged panel and preservation of supplied layout. Updated 2026-10-19."
+    }
+  ],
+  "open_issues": [
+    "External holder and optical alignment process remain under review; repeatability is not specified.",
+    "Full 100 x 100 sheet cannot lie flush on this populated board; local trimming or approved custom cutting is needed.",
+    "Final board must retain epoxy-filled, planarized and copper-capped EP thermal vias; confirm the manufactured finish before paste printing.",
+    "The USD 3.10 raw-sheet observation does not confirm acceptance or surcharge of the 8.4 x 6.4 mm custom cut-out.",
+    "Final aperture/window solder-print process requires inspection and validation."
+  ]
+}

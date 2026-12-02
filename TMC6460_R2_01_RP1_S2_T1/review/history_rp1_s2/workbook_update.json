@@ -1,0 +1,24 @@
+{
+  "file": "/workspace/scratch/46fe8e443577/outputs/rpfix_20261130/TMC6460_R2_01_RP1_S2_cost_and_parts.xlsx",
+  "assembly_parts": 75,
+  "price_missing": [
+    "C111",
+    "C308",
+    "C309",
+    "D102",
+    "D303",
+    "D304",
+    "Q101",
+    "Q301",
+    "R120",
+    "R201",
+    "U6",
+    "U7"
+  ],
+  "part_rows": [
+    7,
+    81
+  ],
+  "total_row": 83,
+  "quote_status": "Requires revised manufacturer quote"
+}

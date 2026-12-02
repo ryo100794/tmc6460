@@ -1,0 +1,855 @@
+{
+  "revision": "RP1_S2_T1_MANUAL_STENCIL",
+  "status": "COMPLETE FOR REVIEW AND QUOTATION; NOT FOR MANUFACTURE",
+  "source_pcb": "cad/TMC6460_R2_01.kicad_pcb",
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "stencil_agent_modified_main_pcb": false,
+  "source_pcb_unchanged_during_stencil_work": true,
+  "changes": [
+    "Each of nine EP windows per pattern is now a 0.95 x 1.55 mm rounded rectangle with R0.05 mm corners. Centers, orientation, 0.30 mm webs and all 38 peripheral apertures remain unchanged.",
+    "Exact rounded EP open area is 13.233185834705768 mm2 per pattern, giving 64.74841195253939% coverage. The 0.10 mm foil and all aperture area ratios exceed the general ADI threshold of 0.66.",
+    "The updated local plate spans 8.4 x 6.4 mm and has 14 vertices, including southeast, west and C202 south reliefs. The south relief spans X9.850..11.250 mm and Y16.000..16.200 mm.",
+    "The latest C1 delivery intent is retained: quote one 100 x 100 x 0.10 mm panel with four identical patterns, cut and deliver four fully separated pieces, edge finishing and protective packing included. Old C1 rectangular geometry and old EP windows are superseded.",
+    "All 76 fitted top-side parts are checked using manufacturer maximum bodies where verified, otherwise conservative envelopes, actual native pads and pads expanded by 0.10 mm per edge as a nominal fillet assumption.",
+    "Native, Gerbers, four-piece and one-piece DXFs, CSV, geometry JSON, README, three-page PDF and both inner ZIPs are synchronized; the factory U2 paste exclusion is retained."
+  ],
+  "aperture_geometry": {
+    "foil_size_mm": [
+      100,
+      100
+    ],
+    "foil_thickness_mm": 0.1,
+    "sheet_quantity": 1,
+    "delivered_piece_quantity_requested": 4,
+    "pattern_count": 4,
+    "spare_pattern_count": 3,
+    "pattern_aperture_count": 47,
+    "paste_aperture_count": 188,
+    "finished_cut_contour_count": 4,
+    "total_laser_feature_count": 192,
+    "laser_feature_count_note": "188 paste apertures plus four finished local outlines; source-stock outer edge is not included.",
+    "ep_window_corner_radius_mm": 0.05,
+    "pattern_ep_window_open_area_mm2": 13.233185834705768,
+    "ep_coverage_percent": 64.74841195253939,
+    "minimum_peripheral_area_ratio": 0.968331031740002,
+    "window_area_ratio": 2.992076370008665,
+    "registration_hole_count": 0,
+    "factory_tmc_has_paste": false
+  },
+  "final_local_contour_board_mm": [
+    [
+      6.8,
+      9.8
+    ],
+    [
+      15.2,
+      9.8
+    ],
+    [
+      15.2,
+      15.53
+    ],
+    [
+      14.52,
+      15.53
+    ],
+    [
+      14.52,
+      16.2
+    ],
+    [
+      11.25,
+      16.2
+    ],
+    [
+      11.25,
+      16.0
+    ],
+    [
+      9.85,
+      16.0
+    ],
+    [
+      9.85,
+      16.2
+    ],
+    [
+      6.8,
+      16.2
+    ],
+    [
+      6.8,
+      14.45
+    ],
+    [
+      7.025,
+      14.45
+    ],
+    [
+      7.025,
+      12.45
+    ],
+    [
+      6.8,
+      12.45
+    ]
+  ],
+  "clearances": {
+    "minimum_aperture_to_local_trim_mm": 0.17999999999999972,
+    "minimum_fitted_body_clearance_mm": 0.09500000000000064,
+    "minimum_fitted_pad_clearance_mm": 0.15000000000000036,
+    "minimum_assumed_fillet_clearance_mm": 0.05000000000000071,
+    "C202_pad_to_complete_contour_mm": 0.22500000000000142,
+    "C202_assumed_fillet_to_complete_contour_mm": 0.125,
+    "whole_board_minimum_fillet_reference": "R205",
+    "minimum_body_envelope_reference": "C204",
+    "minimum_body_envelope_basis": "C204 uses conservative native courtyard bounds, not a verified maximum-body specification.",
+    "distance_definition": "Part and aperture distances are shortest Euclidean distances to the complete local contour, not only a chosen straight edge. Nominal notch design offsets are separately recorded.",
+    "fillet_assumption": "Rectangular pad envelopes are expanded by 0.10 mm per edge for a conservative nominal fillet allowance. This is an engineering assumption, not a measured or supplier-guaranteed fillet limit."
+  },
+  "fitted_component_count": 76,
+  "manufacturer_body_sources": [
+    {
+      "reference": "C201",
+      "position_mm": [
+        8.7,
+        17.65
+      ],
+      "rotation_deg": 180.0,
+      "body_polygon": [
+        [
+          9.549999999999999,
+          18.099999999999998
+        ],
+        [
+          7.85,
+          18.099999999999998
+        ],
+        [
+          7.85,
+          17.2
+        ],
+        [
+          9.549999999999999,
+          17.2
+        ]
+      ],
+      "body_size_mm": [
+        1.7,
+        0.9
+      ],
+      "body_basis": "Samsung official product Size table: L=1.60 +/-0.10 mm, W=0.80 +/-0.10 mm; maximum envelope.",
+      "source": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+      "pads": [
+        {
+          "number": "1",
+          "polygon": [
+            [
+              9.924999999999999,
+              18.125
+            ],
+            [
+              9.025,
+              18.125
+            ],
+            [
+              9.025,
+              17.174999999999997
+            ],
+            [
+              9.924999999999999,
+              17.174999999999997
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              10.025,
+              18.224999999999998
+            ],
+            [
+              8.924999999999999,
+              18.224999999999998
+            ],
+            [
+              8.924999999999999,
+              17.075
+            ],
+            [
+              10.025,
+              17.075
+            ]
+          ]
+        },
+        {
+          "number": "2",
+          "polygon": [
+            [
+              8.375,
+              18.125
+            ],
+            [
+              7.475,
+              18.125
+            ],
+            [
+              7.475,
+              17.174999999999997
+            ],
+            [
+              8.375,
+              17.174999999999997
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              8.475,
+              18.224999999999998
+            ],
+            [
+              7.375,
+              18.224999999999998
+            ],
+            [
+              7.375,
+              17.075
+            ],
+            [
+              8.475,
+              17.075
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C202",
+      "position_mm": [
+        10.55,
+        17.45
+      ],
+      "rotation_deg": -90.0,
+      "body_polygon": [
+        [
+          11.0,
+          16.599999999999998
+        ],
+        [
+          11.0,
+          18.3
+        ],
+        [
+          10.100000000000001,
+          18.3
+        ],
+        [
+          10.100000000000001,
+          16.599999999999998
+        ]
+      ],
+      "body_size_mm": [
+        1.7,
+        0.9
+      ],
+      "body_basis": "Samsung official product Size table: L=1.60 +/-0.10 mm, W=0.80 +/-0.10 mm; maximum envelope.",
+      "source": "https://product.samsungsem.com/mlcc/CL10A225KO8NNN.do",
+      "pads": [
+        {
+          "number": "1",
+          "polygon": [
+            [
+              11.025,
+              16.225
+            ],
+            [
+              11.025,
+              17.125
+            ],
+            [
+              10.075000000000001,
+              17.125
+            ],
+            [
+              10.075000000000001,
+              16.225
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              11.125,
+              16.125
+            ],
+            [
+              11.125,
+              17.225
+            ],
+            [
+              9.975000000000001,
+              17.225
+            ],
+            [
+              9.975000000000001,
+              16.125
+            ]
+          ]
+        },
+        {
+          "number": "2",
+          "polygon": [
+            [
+              11.025,
+              17.775000000000002
+            ],
+            [
+              11.025,
+              18.675
+            ],
+            [
+              10.075000000000001,
+              18.675
+            ],
+            [
+              10.075000000000001,
+              17.775000000000002
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              11.125,
+              17.675
+            ],
+            [
+              11.125,
+              18.775000000000002
+            ],
+            [
+              9.975000000000001,
+              18.775000000000002
+            ],
+            [
+              9.975000000000001,
+              17.675
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C208",
+      "position_mm": [
+        7.0,
+        7.125
+      ],
+      "rotation_deg": 90.0,
+      "body_polygon": [
+        [
+          6.55,
+          7.975
+        ],
+        [
+          6.55,
+          6.275
+        ],
+        [
+          7.45,
+          6.275
+        ],
+        [
+          7.45,
+          7.975
+        ]
+      ],
+      "body_size_mm": [
+        1.7,
+        0.9
+      ],
+      "body_basis": "Samsung official product Size table: L=1.60 +/-0.10 mm, W=0.80 +/-0.10 mm; maximum envelope.",
+      "source": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+      "pads": [
+        {
+          "number": "1",
+          "polygon": [
+            [
+              6.525,
+              8.35
+            ],
+            [
+              6.525,
+              7.45
+            ],
+            [
+              7.475,
+              7.45
+            ],
+            [
+              7.475,
+              8.35
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              6.425,
+              8.450000000000001
+            ],
+            [
+              6.425,
+              7.3500000000000005
+            ],
+            [
+              7.575,
+              7.3500000000000005
+            ],
+            [
+              7.575,
+              8.450000000000001
+            ]
+          ]
+        },
+        {
+          "number": "2",
+          "polygon": [
+            [
+              6.525,
+              6.8
+            ],
+            [
+              6.525,
+              5.8999999999999995
+            ],
+            [
+              7.475,
+              5.8999999999999995
+            ],
+            [
+              7.475,
+              6.8
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              6.425,
+              6.8999999999999995
+            ],
+            [
+              6.425,
+              5.8
+            ],
+            [
+              7.575,
+              5.8
+            ],
+            [
+              7.575,
+              6.8999999999999995
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C209",
+      "position_mm": [
+        7.375,
+        8.975
+      ],
+      "rotation_deg": 180.0,
+      "body_polygon": [
+        [
+          8.225,
+          9.424999999999999
+        ],
+        [
+          6.525,
+          9.424999999999999
+        ],
+        [
+          6.525,
+          8.525
+        ],
+        [
+          8.225,
+          8.525
+        ]
+      ],
+      "body_size_mm": [
+        1.7,
+        0.9
+      ],
+      "body_basis": "Samsung official product Size table: L=1.60 +/-0.10 mm, W=0.80 +/-0.10 mm; maximum envelope.",
+      "source": "https://product.samsungsem.com/mlcc/CL10B473KB8NNN.do",
+      "pads": [
+        {
+          "number": "1",
+          "polygon": [
+            [
+              8.6,
+              9.45
+            ],
+            [
+              7.7,
+              9.45
+            ],
+            [
+              7.7,
+              8.5
+            ],
+            [
+              8.6,
+              8.5
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              8.700000000000001,
+              9.549999999999999
+            ],
+            [
+              7.6000000000000005,
+              9.549999999999999
+            ],
+            [
+              7.6000000000000005,
+              8.4
+            ],
+            [
+              8.700000000000001,
+              8.4
+            ]
+          ]
+        },
+        {
+          "number": "2",
+          "polygon": [
+            [
+              7.05,
+              9.45
+            ],
+            [
+              6.1499999999999995,
+              9.45
+            ],
+            [
+              6.1499999999999995,
+              8.5
+            ],
+            [
+              7.05,
+              8.5
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              7.1499999999999995,
+              9.549999999999999
+            ],
+            [
+              6.05,
+              9.549999999999999
+            ],
+            [
+              6.05,
+              8.4
+            ],
+            [
+              7.1499999999999995,
+              8.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D303",
+      "position_mm": [
+        6.25,
+        13.45
+      ],
+      "rotation_deg": 90.0,
+      "body_polygon": [
+        [
+          5.575,
+          14.35
+        ],
+        [
+          5.575,
+          12.549999999999999
+        ],
+        [
+          6.925,
+          12.549999999999999
+        ],
+        [
+          6.925,
+          14.35
+        ]
+      ],
+      "body_size_mm": [
+        1.8,
+        1.35
+      ],
+      "body_basis": "Nexperia PMEG4010CEJ datasheet 2022-10-01 Figure 5 maximum body, not Table 3 nominal dimensions.",
+      "source": "https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf",
+      "pads": [
+        {
+          "number": "1",
+          "polygon": [
+            [
+              6.0,
+              14.8
+            ],
+            [
+              6.0,
+              14.3
+            ],
+            [
+              6.5,
+              14.3
+            ],
+            [
+              6.5,
+              14.8
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              5.9,
+              14.9
+            ],
+            [
+              5.9,
+              14.200000000000001
+            ],
+            [
+              6.6,
+              14.200000000000001
+            ],
+            [
+              6.6,
+              14.9
+            ]
+          ]
+        },
+        {
+          "number": "2",
+          "polygon": [
+            [
+              6.0,
+              12.6
+            ],
+            [
+              6.0,
+              12.1
+            ],
+            [
+              6.5,
+              12.1
+            ],
+            [
+              6.5,
+              12.6
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              5.9,
+              12.7
+            ],
+            [
+              5.9,
+              12.0
+            ],
+            [
+              6.6,
+              12.0
+            ],
+            [
+              6.6,
+              12.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R201",
+      "position_mm": [
+        8.6,
+        16.7
+      ],
+      "rotation_deg": 180.0,
+      "body_polygon": [
+        [
+          9.125,
+          16.974999999999998
+        ],
+        [
+          8.075,
+          16.974999999999998
+        ],
+        [
+          8.075,
+          16.425
+        ],
+        [
+          9.125,
+          16.425
+        ]
+      ],
+      "body_size_mm": [
+        1.05,
+        0.55
+      ],
+      "body_basis": "TE CPF0402 C-1879216 Rev BA: 1.00 +/-0.05 by 0.50 +/-0.05 mm maximum body.",
+      "source": "sources/TE_CPF0402_drawing.pdf",
+      "pads": [
+        {
+          "number": "1",
+          "polygon": [
+            [
+              9.379999999999999,
+              17.02
+            ],
+            [
+              8.84,
+              17.02
+            ],
+            [
+              8.84,
+              16.38
+            ],
+            [
+              9.379999999999999,
+              16.38
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              9.479999999999999,
+              17.12
+            ],
+            [
+              8.74,
+              17.12
+            ],
+            [
+              8.74,
+              16.279999999999998
+            ],
+            [
+              9.479999999999999,
+              16.279999999999998
+            ]
+          ]
+        },
+        {
+          "number": "2",
+          "polygon": [
+            [
+              8.36,
+              17.02
+            ],
+            [
+              7.82,
+              17.02
+            ],
+            [
+              7.82,
+              16.38
+            ],
+            [
+              8.36,
+              16.38
+            ]
+          ],
+          "assumed_fillet_extension_mm": 0.1,
+          "assumed_fillet_polygon": [
+            [
+              8.459999999999999,
+              17.12
+            ],
+            [
+              7.72,
+              17.12
+            ],
+            [
+              7.72,
+              16.279999999999998
+            ],
+            [
+              8.459999999999999,
+              16.279999999999998
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "checks": 287,
+    "failed": [],
+    "validation_file": "stencil/validation.json",
+    "validation_sha256": "21ec3ae98493918200e4b8dd87ca47ab7dd394d253867bc81b0d7054fd1f8b3a",
+    "independence": "Validator does not import the generator; parses native geometry and Gerbers, reconstructs pad/body/fillet geometry, compares all four patterns and verifies both ZIP contents."
+  },
+  "pdf_visual_review": {
+    "status": "PASS",
+    "pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "method": "Final three-page PDF rendered with Poppler at 1800 pixels; each page visually inspected for geometry, current source hash, rounded EP windows, updated C202 and whole-contour clearances, readable notes and clipping.",
+    "pdf_sha256": "d87dc9ca222d56f8b6e476c91eeb1ca73d97b87e9a6b695c2ba53fb1a427d976",
+    "rendered_page_sha256": {
+      "1": "0d86296b21660e455c5ff40358c30aaf948c9547373afa63d3007e82c234db43",
+      "2": "345c1a825acee3b6305c0642a81cde585a2c12e06802b4fb44faba8dc57c1ece",
+      "3": "7fac7d6930269ea67f85438e2b051b3a2eeb7d80a00bd6221db0bd87d8cf6fef"
+    }
+  },
+  "cut_quote_scope_provenance": {
+    "adopted_from": "CUT-QUOTE-C1 Drive attachment updated 2026-11-30 03:45 UTC",
+    "source_archive_name": "TMC6460_R2_01_MANUAL_STENCIL_100x100_COST_ONLY_NOT_FOR_MANUFACTURE.zip",
+    "source_archive_sha256": "e209fbfc01ced05837d1bc9d37f19c6c5d7e774734a682da59cfef8d9fde7e91",
+    "source_geometry_sha256": "74818269cab0697595c7adbc04be2b4641115df29619d4abacdedb218b8fbd11",
+    "adopted_scope": "One 100 x 100 x 0.10 mm source panel, four completely separated finished pieces, one use plus three spares; include cutting, edge finishing and protective packing in quotation.",
+    "geometry_supersession": "C1 used older rectangular local outlines. T1 replaces them with current PCB-derived notched outlines and rounded EP apertures. C1 geometry, its border dimension and its old EP coverage are not reused.",
+    "quote_obtained": false,
+    "order_placed": false
+  },
+  "main_guide_application": {
+    "owner": "tmc_layout_compliance",
+    "output_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+    "all_other_top_level_blocks_byte_identical": true
+  },
+  "limitations": [
+    "These clearances are nominal shortest distances to the full contour. Solder-fillet extension of 0.10 mm is an engineering assumption, not a manufacturer or assembler tolerance.",
+    "Assembly placement, cut kerf/tolerance, edge quality, foil flatness, microscope alignment and holder repeatability are not qualified by geometric checks.",
+    "The nine EP vias require nonconductive epoxy fill, planarization and copper caps; the physical manufactured finish is not yet verified.",
+    "General ADI QFN assembly guidance supports rounded EP windows and the area ratios. This is not TMC6460-specific solder-process qualification.",
+    "Custom notched-piece cutting and its complete price have not been accepted or quoted by a supplier. Historical USD 3.10 uncut-panel and conditional cut-charge indications are not a confirmed T1 total."
+  ],
+  "order_placed": false,
+  "supplier_message_sent": false,
+  "supplier_quote_obtained": false,
+  "drive_uploaded_by_stencil_agent": false,
+  "final_metadata_synchronization": {
+    "status": "PASS",
+    "reason": "Copy the completed final PDF visual-review record into validation.json and the quote archive verification; no new geometry or visual claim.",
+    "validation_sha256": "21ec3ae98493918200e4b8dd87ca47ab7dd394d253867bc81b0d7054fd1f8b3a",
+    "quote_zip_sha256": "9b8444556849b561e0e3238991094cd185491da318ba1ec40bede6846a6648a0",
+    "quote_verification_sha256": "5fcdd8ded7ba6d8fa05e04c2313896fcaa0fb0c837339dac85ff295cc3a95e74",
+    "quote_manifest_sha256": "dfdfa4132fcaacfa9938795b8347c91e990376aa9b7049f39f86af6d8b6c535f",
+    "PDF_and_geometry_unchanged": true
+  }
+}

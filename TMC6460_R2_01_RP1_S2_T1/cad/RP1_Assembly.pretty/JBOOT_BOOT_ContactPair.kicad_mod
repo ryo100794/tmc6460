@@ -1,0 +1,90 @@
+(footprint "JBOOT_BOOT_ContactPair"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e9e68bf8-f652-4bc4-95cf-335eb746bac8")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "BOOTSEL"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c084d162-0ca4-464b-83e6-4ec1d0b36217")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f538d00c-d536-4e3e-b186-b6802925c4ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba32572a-21ce-46ae-a42b-3a4015e459a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -1.35 -0.8)
+		(end 1.35 0.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9aabe2bf-48a3-4773-ad71-b2db099cc836")
+	)
+	(fp_rect
+		(start -1.1 -0.55)
+		(end 1.1 0.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "efb9abd1-d592-4ac7-ac78-5522c561cca4")
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "60e950ce-644b-4c45-b9ac-28d8f1e6b54e")
+	)
+	(pad "2" smd rect
+		(at 0.7 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "7f593fbf-cd81-492e-bc38-4aea49e3c6ef")
+	)
+	(embedded_fonts no)
+)

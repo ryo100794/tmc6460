@@ -1,0 +1,311 @@
+{
+  "device": "RP2354A",
+  "source": "Preserved from the delivered RP1 S2 native symbol cad/R2_Schematic.kicad_sym. Pin names/types unchanged; RP2350 Datasheet Release 9, Table 909.",
+  "pin_map": [
+    {
+      "number": 1,
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 2,
+      "name": "GPIO0",
+      "type": "bidirectional"
+    },
+    {
+      "number": 3,
+      "name": "GPIO1",
+      "type": "bidirectional"
+    },
+    {
+      "number": 4,
+      "name": "GPIO2",
+      "type": "bidirectional"
+    },
+    {
+      "number": 5,
+      "name": "GPIO3",
+      "type": "bidirectional"
+    },
+    {
+      "number": 6,
+      "name": "DVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 7,
+      "name": "GPIO4",
+      "type": "bidirectional"
+    },
+    {
+      "number": 8,
+      "name": "GPIO5",
+      "type": "bidirectional"
+    },
+    {
+      "number": 9,
+      "name": "GPIO6",
+      "type": "bidirectional"
+    },
+    {
+      "number": 10,
+      "name": "GPIO7",
+      "type": "bidirectional"
+    },
+    {
+      "number": 11,
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 12,
+      "name": "GPIO8",
+      "type": "bidirectional"
+    },
+    {
+      "number": 13,
+      "name": "GPIO9",
+      "type": "bidirectional"
+    },
+    {
+      "number": 14,
+      "name": "GPIO10",
+      "type": "bidirectional"
+    },
+    {
+      "number": 15,
+      "name": "GPIO11",
+      "type": "bidirectional"
+    },
+    {
+      "number": 16,
+      "name": "GPIO12",
+      "type": "bidirectional"
+    },
+    {
+      "number": 17,
+      "name": "GPIO13",
+      "type": "bidirectional"
+    },
+    {
+      "number": 18,
+      "name": "GPIO14",
+      "type": "bidirectional"
+    },
+    {
+      "number": 19,
+      "name": "GPIO15",
+      "type": "bidirectional"
+    },
+    {
+      "number": 20,
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 21,
+      "name": "XIN",
+      "type": "passive"
+    },
+    {
+      "number": 22,
+      "name": "XOUT",
+      "type": "passive"
+    },
+    {
+      "number": 23,
+      "name": "DVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 24,
+      "name": "SWCLK",
+      "type": "input"
+    },
+    {
+      "number": 25,
+      "name": "SWDIO",
+      "type": "bidirectional"
+    },
+    {
+      "number": 26,
+      "name": "RUN",
+      "type": "input"
+    },
+    {
+      "number": 27,
+      "name": "GPIO16",
+      "type": "bidirectional"
+    },
+    {
+      "number": 28,
+      "name": "GPIO17",
+      "type": "bidirectional"
+    },
+    {
+      "number": 29,
+      "name": "GPIO18",
+      "type": "bidirectional"
+    },
+    {
+      "number": 30,
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 31,
+      "name": "GPIO19",
+      "type": "bidirectional"
+    },
+    {
+      "number": 32,
+      "name": "GPIO20",
+      "type": "bidirectional"
+    },
+    {
+      "number": 33,
+      "name": "GPIO21",
+      "type": "bidirectional"
+    },
+    {
+      "number": 34,
+      "name": "GPIO22",
+      "type": "bidirectional"
+    },
+    {
+      "number": 35,
+      "name": "GPIO23",
+      "type": "bidirectional"
+    },
+    {
+      "number": 36,
+      "name": "GPIO24",
+      "type": "bidirectional"
+    },
+    {
+      "number": 37,
+      "name": "GPIO25",
+      "type": "bidirectional"
+    },
+    {
+      "number": 38,
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 39,
+      "name": "DVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 40,
+      "name": "GPIO26_ADC0",
+      "type": "bidirectional"
+    },
+    {
+      "number": 41,
+      "name": "GPIO27_ADC1",
+      "type": "bidirectional"
+    },
+    {
+      "number": 42,
+      "name": "GPIO28_ADC2",
+      "type": "bidirectional"
+    },
+    {
+      "number": 43,
+      "name": "GPIO29_ADC3",
+      "type": "bidirectional"
+    },
+    {
+      "number": 44,
+      "name": "ADC_AVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 45,
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 46,
+      "name": "VREG_AVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 47,
+      "name": "VREG_PGND",
+      "type": "power_in"
+    },
+    {
+      "number": 48,
+      "name": "VREG_LX",
+      "type": "power_out"
+    },
+    {
+      "number": 49,
+      "name": "VREG_VIN",
+      "type": "power_in"
+    },
+    {
+      "number": 50,
+      "name": "VREG_FB",
+      "type": "passive"
+    },
+    {
+      "number": 51,
+      "name": "USB_DM",
+      "type": "bidirectional"
+    },
+    {
+      "number": 52,
+      "name": "USB_DP",
+      "type": "bidirectional"
+    },
+    {
+      "number": 53,
+      "name": "USB_OTP_VDD",
+      "type": "power_in"
+    },
+    {
+      "number": 54,
+      "name": "QSPI_IOVDD",
+      "type": "power_in"
+    },
+    {
+      "number": 55,
+      "name": "QSPI_SD3",
+      "type": "bidirectional"
+    },
+    {
+      "number": 56,
+      "name": "QSPI_SCLK",
+      "type": "bidirectional"
+    },
+    {
+      "number": 57,
+      "name": "QSPI_SD0",
+      "type": "bidirectional"
+    },
+    {
+      "number": 58,
+      "name": "QSPI_SD2",
+      "type": "bidirectional"
+    },
+    {
+      "number": 59,
+      "name": "QSPI_SD1",
+      "type": "bidirectional"
+    },
+    {
+      "number": 60,
+      "name": "QSPI_~{SS}",
+      "type": "bidirectional"
+    },
+    {
+      "number": 61,
+      "name": "GND",
+      "type": "power_in"
+    }
+  ]
+}

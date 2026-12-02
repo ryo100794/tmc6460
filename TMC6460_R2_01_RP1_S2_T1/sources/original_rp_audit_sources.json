@@ -1,0 +1,32 @@
+[
+  {
+    "file": "inputs/TMC6460_R2_01_working.zip",
+    "sha256": "e35c014be8b2214390a909f0594a2ed5b89a3d426cf82cd0e2baf9d0d485e323",
+    "bytes": 4163941
+  },
+  {
+    "file": "inputs/r2/output/cad/TMC6460_R2_01.kicad_pcb",
+    "sha256": "74818269cab0697595c7adbc04be2b4641115df29619d4abacdedb218b8fbd11",
+    "bytes": 727912
+  },
+  {
+    "file": "inputs/r2/output/pdf/TMC6460_R2_01_schematic.pdf",
+    "sha256": "72345a47c53351560d2beeb63afdb00e354da58a0445c96bb5b58ad1ec541767",
+    "bytes": 664937
+  },
+  {
+    "file": "inputs/rp2350_datasheet.pdf",
+    "sha256": "b048edd5bed92643912697e04c70f3e482c9b7db88375863d21faf1cae09c537",
+    "bytes": 11097563
+  },
+  {
+    "file": "inputs/rp2350_hardware_design_release3.pdf",
+    "sha256": "cef88bc7d87e67b4262ee15f2b94b03566667143f4e8daf6931828bef6408059",
+    "bytes": 8543080
+  },
+  {
+    "file": "inputs/rp2350_official_minimal.zip",
+    "sha256": "c0b858d78f56fa271a827064198e8ee81e4ec246234ce6659be8a1fcd877d06b",
+    "bytes": 903559
+  }
+]

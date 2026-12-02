@@ -1,0 +1,461 @@
+{
+  "libraries": [
+    {
+      "file": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/cad/RP1_Assembly.pretty/U2_TMC6460_EVK_U301.kicad_mod",
+      "before": "2ad8064377bab2ab302172371b66aa252c3d6f7b4b94151fe00a5d354f69f170",
+      "after": "e50e1bef59bd3df1816329c329ac27b760b9f747cfda1c2ffcbabe72511b6449",
+      "pads": 39,
+      "all_mask_margin_0p05": true
+    },
+    {
+      "file": "/workspace/scratch/36ac7ea94f55/tmc6460_r2_rp1_s2_t1/working/cad/R2.pretty/TMC6460_EVK_U301.kicad_mod",
+      "before": "bf6ce3b455039ca6d9dc74d18fc53f15175515e7b126c91ce3599bb3401ac8fa",
+      "after": "9197814e5b94e2d97a4343b2856cf8bcdc5612b6511277f63041d929d9b4900a",
+      "pads": 39,
+      "all_mask_margin_0p05": true
+    }
+  ],
+  "board_library_parity": [
+    {
+      "pad": "1",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "2",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "3",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "4",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "5",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "6",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "7",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "8",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "9",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "10",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "11",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "12",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "13",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "14",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "15",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "16",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "17",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "18",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "19",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "20",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "21",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "22",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "23",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "24",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "25",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "26",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "27",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "28",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "29",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "30",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "31",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "32",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "33",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "34",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "35",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "36",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "37",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "38",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "pad": "39",
+      "board_mask_mm": 0.05,
+      "library_mask_mm": 0.05,
+      "size_equal": true,
+      "layers_equal": true,
+      "layer_ids": [
+        0,
+        1
+      ]
+    }
+  ],
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "changes": "All39 U2 pad solder-mask margins explicitly+0.05mm/side. Copper and paste unchanged.",
+  "mask_opening_perimeter_mm": [
+    0.85,
+    0.35
+  ],
+  "mask_opening_ep_mm": [
+    3.75,
+    5.7
+  ],
+  "nominal_mask_web_between_adjacent_0p5_pitch_terminals_mm": 0.15,
+  "all_parity_pass": true
+}

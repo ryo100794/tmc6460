@@ -1,0 +1,93 @@
+{
+  "status": "Latest 04:09:53Z quotation wording integrated into T1; source workbooks and CAD untouched",
+  "source_update_cell_count": 16,
+  "prior_t1_to_final_cell_differences": [
+    {
+      "sheet": "見積",
+      "cell": "H35",
+      "before": "切断・端面処理・保護梱包は 28 行の見積対象。最終輪郭の公差・バリ・平坦性を確認。",
+      "after": "実装済み基板に合わせた T1 切欠き輪郭を指定。公称余白は 67〜68 行。公差・位置合わせ・保持治具は未確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H54",
+      "before": "原板 1 枚から切欠き付きの 4 片を完全に分離し、端面処理と保護梱包をして全 4 片を納品。",
+      "after": "実装済み部品を避けた T1 輪郭で、原板 1 枚から 4 片を完全分離。端面処理・保護梱包をして全 4 片を納品。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H56",
+      "before": "3 切欠き・14 頂点の局所輪郭を 4 組。詳細寸法は最終カット図で指定し、この表では固定しない。",
+      "after": "T1 の 3 切欠き・14 頂点を別図面・別レイヤーで指定。188 開口を保持し、詳細寸法は最終カット図に従う。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H57",
+      "before": "切断公差、切りしろ補正、端面のバリ処理、平坦性、保護梱包を含め、対応条件を確認。",
+      "after": "切断公差、切りしろ補正、端面のバリ処理、平坦性、保護梱包を含め、対応条件と費用を確認。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H63",
+      "before": "4片に最低区分が適用されると仮定した参考額。28行と主合計へは加算しない。",
+      "after": "4 片に最低区分が適用されると仮定した参考額。形状加算などは未確定。28 行と主合計へは加算しない。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B67",
+      "before": null,
+      "after": "金属縁の幅（公称）"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H67",
+      "before": null,
+      "after": "開口から T1 切断輪郭までの最小金属縁は 0.180 mm。公差・加工・手合わせ余裕を含まない幾何値。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B68",
+      "before": null,
+      "after": "部品との余白（公称）"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H68",
+      "before": null,
+      "after": "全対象部品と T1 輪郭の最小距離：本体包絡線 0.095 mm、パッド 0.150 mm、仮定フィレット 0.050 mm（R205）。\nC202 のパッドは 0.225 mm、仮定フィレットは 0.125 mm。"
+    },
+    {
+      "sheet": "見積",
+      "cell": "B69",
+      "before": null,
+      "after": "公差・治具の確認"
+    },
+    {
+      "sheet": "見積",
+      "cell": "H69",
+      "before": null,
+      "after": "仮定フィレットはパッドを各辺 0.10 mm 拡大。距離は輪郭全体への最短距離で、公差・加工・手合わせ余裕を含まない。\n本体包絡線には保守的な代用外形を含む。保持治具と実装基板への適合は未確認。"
+    }
+  ],
+  "prior_t1_to_final_changed_cell_count": 11,
+  "prices_and_stock_unchanged": true,
+  "all_formulas_unchanged": true,
+  "physical_design_preserved": "Minimum via 0.40/0.20 mm; R0.05 EP windows; 64.7484% coverage; 3 notches and 14 vertices; four completely separated pieces with edge finish and protective packing.",
+  "source_pcb_sha256": "e121c63e72ccad46862cfa1d41bcd7a0433a62090d60d0cbd14f3b550c9ba827",
+  "t1_clearance_source": "review/tmc_t1_stencil/change_and_validation.json",
+  "t1_clearances": {
+    "minimum_aperture_to_local_trim_mm": 0.17999999999999972,
+    "minimum_fitted_body_clearance_mm": 0.09500000000000064,
+    "minimum_fitted_pad_clearance_mm": 0.15000000000000036,
+    "minimum_assumed_fillet_clearance_mm": 0.05000000000000071,
+    "C202_pad_to_complete_contour_mm": 0.22500000000000142,
+    "C202_assumed_fillet_to_complete_contour_mm": 0.125,
+    "whole_board_minimum_fillet_reference": "R205",
+    "minimum_body_envelope_reference": "C204",
+    "minimum_body_envelope_basis": "C204 uses conservative native courtyard bounds, not a verified maximum-body specification.",
+    "distance_definition": "Part and aperture distances are shortest Euclidean distances to the complete local contour, not only a chosen straight edge. Nominal notch design offsets are separately recorded.",
+    "fillet_assumption": "Rectangular pad envelopes are expanded by 0.10 mm per edge for a conservative nominal fillet allowance. This is an engineering assumption, not a measured or supplier-guaranteed fillet limit."
+  },
+  "not_transferred_from_old_s2": "Two-notch/ten-vertex contour and its 0.155/0.180/0.100 mm nominal-clearance statements are superseded by the current T1 geometry values. The current T1 minimum metal edge happens to be 0.180 mm for a different definition: minimum over the complete outline.",
+  "pricing_status": "Uncalculated; no new price, stock, process acceptance, upload, or order."
+}
