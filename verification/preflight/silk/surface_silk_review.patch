@@ -1,0 +1,22 @@
+--- a/design/kicad/TMC6460_R2_01.kicad_pcb
++++ b/design/kicad/TMC6460_R2_01.kicad_pcb
+@@ -28441,4 +28441,19 @@
+ 		)
+ 	)
+ 	(embedded_fonts no)
++
++	(gr_circle (center 20.725 14.875) (end 20.885 14.875) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "8bee045c-fae9-501f-8dd9-d5947f93a017"))
++	(gr_circle (center 17.200 19.675) (end 17.360 19.675) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "b736475c-36b1-5074-ade1-15726e1e181c"))
++	(gr_circle (center 10.475 5.350) (end 10.635 5.350) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "30d45704-d566-5ed7-ba22-afa6b04bac24"))
++	(gr_circle (center 6.250 15.150) (end 6.410 15.150) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "4b043289-e169-5729-a7ff-c4cd8f9491fe"))
++	(gr_circle (center 2.050 17.400) (end 2.210 17.400) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "63b87cbe-5b36-57f0-ab5f-2b9bf3c42284"))
++	(gr_circle (center 19.700 27.175) (end 19.860 27.175) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "d34cd05a-2e56-5a04-82dd-09c22695c5da"))
++	(gr_circle (center 18.250 17.200) (end 18.410 17.200) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "d6da8a5a-516f-5982-b989-bc1128d7b4a2"))
++	(gr_circle (center 18.875 15.075) (end 19.035 15.075) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "27caa181-b3a3-58aa-a388-5aaa9b25e07e"))
++	(gr_circle (center 0.400 14.525) (end 0.560 14.525) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "fbbef608-77c0-581d-9c48-6a927801d5cc"))
++	(gr_circle (center 16.825 26.850) (end 16.985 26.850) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "716b775a-7a54-5d13-b99e-f3f4009e5d81"))
++	(gr_circle (center 7.075 16.175) (end 7.235 16.175) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "2bd2934c-a38e-519a-8714-40ba9d925996"))
++	(gr_circle (center 1.575 9.250) (end 1.735 9.250) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "511be4fe-efc8-54a7-bfec-95110194f7d2"))
++	(gr_circle (center 9.725 27.775) (end 9.885 27.775) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "ae3afe98-e268-53a1-9afd-ececa236c328"))
++	(gr_circle (center 14.325 16.100) (end 14.485 16.100) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS") (uuid "44286d88-0a6b-5498-ac5a-df2e92a0ed3a"))
+ )
