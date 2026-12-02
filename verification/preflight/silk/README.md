@@ -18,3 +18,7 @@ EasyEDA登録座標の出典：嘉立创EDA/EasyEDA官方库（JLCEDA/EasyEDA Of
 - 元版と0.25 mm案を同一のKiCad 10.0.8環境・プロジェクト設定で照合。DRC項目集合は同一（既存のコートヤード重なり・銅スリバーと隔離検証環境のライブラリ警告を含む201件）、未結線0。同一項目という結果は製造承認ではない。
 - U7 LM74700QDBVRQ1：KiCadのDBV0006Aランドの列間2.60 mm、同列0.95 mmピッチ、1.10×0.60 mmランドと番号配置は[TIの例図](https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf#page=34)に一致する。下左原点のパッド1は(3.35, 14.30) mm。EasyEDA登録ランド中心差0.150904 mmだけを根拠にCPLを移動しない。マウンタ中心と実部品のモデル向きは別途必要。
 - 再現：KiCad pcbnew と NumPy がある環境で `python verification/preflight/silk/search_silk_025.py /tmp/silk-review-output`。本案は設計・製造・発注用データに取り込まず、再見積もりもまだ行っていない。
+
+## 2026-12-02 採用した表シルク修正
+
+上記の候補は履歴です。現行CADには16点を取り込み、[現行の座標表](pin1_markers.csv)と[採用版の検証](placement_revision_ja.md)に記録しました。[上面照合図](pin1_inspection_map.svg)は採用版に更新済みです。原本CADへの過去の候補パッチの重ね掛けは禁止します。

@@ -395,38 +395,40 @@
 <rect x="431.950" y="257.550" width="31.500" height="17.100" fill="#287a66" fill-opacity=".40" stroke="#65a58f" stroke-width=".5"/>
 <rect x="425.650" y="257.550" width="16.200" height="17.100" fill="#c69a40" opacity=".72"/>
 <rect x="453.550" y="257.550" width="16.200" height="17.100" fill="#c69a40" opacity=".72"/>
+<circle cx="592.600" cy="372.750" r="1.98" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="528.250" cy="458.700" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="408.550" cy="201.300" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="332.500" cy="379.050" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="256.900" cy="416.850" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="575.950" cy="594.150" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="548.950" cy="414.600" r="1.98" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="534.550" cy="674.250" r="1.98" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="561.100" cy="376.350" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="227.200" cy="366.450" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="522.850" cy="589.650" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="344.650" cy="394.800" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="249.250" cy="271.050" r="1.98" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="493.150" cy="321.000" r="1.98" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="395.050" cy="604.950" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
+<circle cx="477.400" cy="394.350" r="1.98" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="605.2" cy="372.93" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="593.05" cy="372.75" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="542.2" cy="458.7" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="529.5999999999999" cy="459.15000000000003" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="385.6" cy="204.0" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="408.54999999999995" cy="201.3" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="332.5" cy="366.90000000000003" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="332.5" cy="377.7" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="256.9" cy="429.0" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="256.9" cy="418.2" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="562.9000000000001" cy="593.4749999999999" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="574.5999999999999" cy="594.1500000000001" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="351.03999999999996" cy="492.36" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
 <circle cx="564.7" cy="414.59999999999997" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="548.5" cy="414.59999999999997" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="545.8" cy="663.0" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
 <circle cx="549.4000000000001" cy="377.699982" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="559.75" cy="376.34999999999997" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="230.125" cy="377.7" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="227.2" cy="366.45" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="516.0999999999999" cy="580.2" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="522.8499999999999" cy="588.3" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="368.5" cy="382.92" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="347.35" cy="396.15000000000003" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="266.125" cy="283.20000000000005" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="248.35" cy="271.5" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="522.3100000000001" cy="313.35" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
 <circle cx="381.1" cy="591.45" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="395.04999999999995" cy="604.95" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <circle cx="280.3" cy="423.59998199999995" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
 <circle cx="488.2" cy="411.90000000000003" r="3.4" fill="#efac36" stroke="#3d2700" stroke-width="1"/>
-<circle cx="477.84999999999997" cy="394.8" r="2.88" fill="#fff" stroke="#05293e" stroke-width=".6"/>
 <path d="M385.6 204.0 L220 204.0 L206 112 " fill="none" stroke="#2b6280" stroke-width="1" opacity=".9"/>
 <text x="20" y="108" font-weight="bold" font-size="14" fill="#2b6280">D301 · 1</text>
 <text x="20" y="124" font-size="11" fill="#425466">Center 9.2000,28.0000 · 90°</text>
@@ -443,19 +445,19 @@
 <text x="20" y="312" font-weight="bold" font-size="14" fill="#2b6280">U2 · 1</text>
 <text x="20" y="328" font-size="11" fill="#425466">Hand-placed; no JLC CPL row</text>
 <path d="M280.3 423.6 L220 423.6 L206 367 " fill="none" stroke="#a84932" stroke-width="1" opacity=".9"/>
-<text x="20" y="363" font-weight="bold" font-size="14" fill="#a84932">U7 · 1 · silk HOLD</text>
+<text x="20" y="363" font-weight="bold" font-size="14" fill="#a84932">U7 · 1 · drawing only</text>
 <text x="20" y="379" font-size="11" fill="#425466">Center 4.3000,15.6000 · 0°</text>
 <path d="M256.9 429.0 L220 429.0 L206 418 " fill="none" stroke="#2b6280" stroke-width="1" opacity=".9"/>
 <text x="20" y="414" font-weight="bold" font-size="14" fill="#2b6280">D304 · 1</text>
 <text x="20" y="430" font-size="11" fill="#425466">Center 2.4000,14.0000 · 0°</text>
 <path d="M351.0 492.4 L220 492.4 L206 469 " fill="none" stroke="#a84932" stroke-width="1" opacity=".9"/>
-<text x="20" y="465" font-weight="bold" font-size="14" fill="#a84932">J1 · A1 · silk HOLD</text>
+<text x="20" y="465" font-weight="bold" font-size="14" fill="#a84932">J1 · A1 · drawing only</text>
 <text x="20" y="481" font-size="11" fill="#425466">Center 3.6000,7.2800 · 270°</text>
 <path d="M381.1 591.5 L220 591.5 L206 520 " fill="none" stroke="#2b6280" stroke-width="1" opacity=".9"/>
 <text x="20" y="516" font-weight="bold" font-size="14" fill="#2b6280">U6 · 1</text>
 <text x="20" y="532" font-size="11" fill="#425466">Center 8.6000,4.5500 · 90°</text>
 <path d="M522.3 313.4 L616 313.4 L651 112 " fill="none" stroke="#a84932" stroke-width="1" opacity=".9"/>
-<text x="660" y="108" font-weight="bold" font-size="14" fill="#a84932">U5 · 1 · silk HOLD</text>
+<text x="660" y="108" font-weight="bold" font-size="14" fill="#2b6280">U5 · 1</text>
 <text x="660" y="124" font-size="11" fill="#425466">Center 18.7000,22.9000 · 0°</text>
 <path d="M605.2 372.9 L616 372.9 L651 163 " fill="none" stroke="#2b6280" stroke-width="1" opacity=".9"/>
 <text x="660" y="159" font-weight="bold" font-size="14" fill="#2b6280">D101 · 1</text>
@@ -479,8 +481,8 @@
 <text x="660" y="465" font-weight="bold" font-size="14" fill="#2b6280">D401 · 1</text>
 <text x="660" y="481" font-size="11" fill="#425466">Center 20.0000,5.8000 · 270°</text>
 <path d="M545.8 663.0 L616 663.0 L651 520 " fill="none" stroke="#a84932" stroke-width="1" opacity=".9"/>
-<text x="660" y="516" font-weight="bold" font-size="14" fill="#a84932">J5 · 1 · silk HOLD</text>
+<text x="660" y="516" font-weight="bold" font-size="14" fill="#2b6280">J5 · 1</text>
 <text x="660" y="532" font-size="11" fill="#425466">Center 18.9000,1.9500 · 180°</text>
-<text x="24" y="730" font-size="14" fill="#132c42">Amber: CAD pin 1 / A1 · White: proposed silkscreen dot · Red: location not resolved</text>
+<text x="24" y="730" font-size="14" fill="#132c42">Amber: CAD pin 1 / A1 · White: new silkscreen dot · Red: use drawing only</text>
 <text x="24" y="750" font-size="12" fill="#425466">Placement centers and rotation are from the existing quote CPL. Vendor machine coordinates and solder joints are not certified.</text>
 </g></svg>
