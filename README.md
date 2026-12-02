@@ -9,7 +9,7 @@
 | [assembly](assembly/) | 部品表、実装座標、全構成部品表 |
 | [manufacturing/pcb](manufacturing/pcb/) · [manufacturing/stencil](manufacturing/stencil/) | 基板出力・積層、手実装ステンシル |
 | [verification](verification/) | ERC/DRC、配置・回路・製造前レビューの記録 |
-| [quote](quote/) | 比較見積もり・費用資料 |
+| [quote](quote/) | [現在の比較見積もり](quote/current.md)・費用資料 |
 | [docs](docs/) · [licenses](licenses/) | 閲覧用資料・ライセンス |
 
 新版は版別フォルダを作らず、同じファイルをコミットで更新します。過去版はGit履歴から取得できます。過去の検証ログに記載された元パッケージの相対パスは記録として保持しています。基板名を含むKiCadファイル名とライブラリIDは、参照を保つため変更していません。
