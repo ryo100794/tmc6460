@@ -1,0 +1,435 @@
+{
+  "baseline_commit": "4a1d0c555012c03b1163b243683a9bae52a36352",
+  "cases": {
+    "C201": {
+      "sha256": "54ce34dec680edb2199017d689d8630fa53d1889a12a00d04b66257921ca6a9a",
+      "violations_by_type": {
+        "shorting_items": 4,
+        "hole_clearance": 1,
+        "clearance": 1,
+        "solder_mask_bridge": 5,
+        "lib_footprint_mismatch": 1
+      },
+      "unconnected": 0,
+      "errors": [
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +3V3 and /6  RP2354A clock {slash} boot {slash} debug {slash} analog/XTAL_OUT)",
+          "items": [
+            "Pad 1 [+3V3] of C201 on F.Cu",
+            "Track [/6  RP2354A clock / boot / debug / analog/XTAL_OUT] on F.Cu, length 0.6000 mm"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets GND and +3V3)",
+          "items": [
+            "Via [GND] on F.Cu - B.Cu",
+            "Pad 1 [+3V3] of C201 on F.Cu"
+          ]
+        },
+        {
+          "type": "hole_clearance",
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+          "items": [
+            "Pad 1 [+3V3] of C201 on F.Cu",
+            "Via [GND] on F.Cu - B.Cu"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +3V3 and GND)",
+          "items": [
+            "Pad 1 [+3V3] of C201 on F.Cu",
+            "Pad 2 [GND] of C105 on F.Cu"
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0519 mm)",
+          "items": [
+            "Pad 2 [GND] of C201 on F.Cu",
+            "Pad 1 [+3V3] of R202 on F.Cu"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets /6  RP2354A clock {slash} boot {slash} debug {slash} analog/XTAL_OUT and +3V3)",
+          "items": [
+            "Pad 1 [/6  RP2354A clock / boot / debug / analog/XTAL_OUT] of C105 on F.Cu",
+            "Pad 1 [+3V3] of C201 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Track [/6  RP2354A clock / boot / debug / analog/XTAL_OUT] on F.Cu, length 0.6000 mm",
+            "Pad 1 [+3V3] of C201 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 1 [+3V3] of R202 on F.Cu",
+            "Pad 2 [GND] of C201 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 1 [+3V3] of C201 on F.Cu",
+            "Pad 1 [/6  RP2354A clock / boot / debug / analog/XTAL_OUT] of C105 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 1 [+3V3] of C201 on F.Cu",
+            "Pad 2 [GND] of C105 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Via [GND] on F.Cu - B.Cu",
+            "Pad 1 [+3V3] of C201 on F.Cu"
+          ]
+        }
+      ]
+    },
+    "C208": {
+      "sha256": "6755471b526c958e6a0e3fa4f7068ff0b8b2e9808c6bd5ae5f326251c662c069",
+      "violations_by_type": {
+        "clearance": 1,
+        "solder_mask_bridge": 1,
+        "lib_footprint_mismatch": 1
+      },
+      "unconnected": 0,
+      "errors": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0400 mm)",
+          "items": [
+            "Pad 2 [/3  TMC6460 power stage and motor/CPI] of C209 on F.Cu",
+            "Pad 1 [/3  TMC6460 power stage and motor/VCP] of C208 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 2 [/3  TMC6460 power stage and motor/CPI] of C209 on F.Cu",
+            "Pad 1 [/3  TMC6460 power stage and motor/VCP] of C208 on F.Cu"
+          ]
+        }
+      ]
+    },
+    "C307": {
+      "sha256": "cf73b0fcda50c01a948e8418934580e934146137922700355f85ea9be8351eff",
+      "violations_by_type": {
+        "clearance": 1,
+        "shorting_items": 4,
+        "solder_mask_bridge": 9,
+        "lib_footprint_mismatch": 1
+      },
+      "unconnected": 0,
+      "errors": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1500 mm; actual 0.0050 mm)",
+          "items": [
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu",
+            "Track [GND] on F.Cu, length 0.5000 mm"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets BUCK_VIN and GND)",
+          "items": [
+            "Pad 1 [BUCK_VIN] of C301 on F.Cu",
+            "Pad 2 [GND] of C307 on F.Cu"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets BUCK_VIN and GND)",
+          "items": [
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu",
+            "Pad 11 [GND] of U3 on F.Cu"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets BUCK_VIN and unconnected-(U3-PGOOD-Pad1))",
+          "items": [
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu",
+            "Pad 1 [unconnected-(U3-PGOOD-Pad1)] of U3 on F.Cu"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets BUCK_VIN and GND)",
+          "items": [
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu",
+            "Pad 10 [GND] of U3 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 10 [GND] of U3 on F.Cu",
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 11 [GND] of U3 on F.Cu",
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 2 [GND] of C307 on F.Cu",
+            "Pad 1 [BUCK_VIN] of C301 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Pad 1 [unconnected-(U3-PGOOD-Pad1)] of U3 on F.Cu",
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Track [GND] on F.Cu, length 0.4500 mm"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Pad 10 [GND] of U3 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Track [GND] on F.Cu, length 0.5000 mm"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Pad 11 [GND] of U3 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Pad 1 [BUCK_VIN] of C307 on F.Cu"
+          ]
+        }
+      ]
+    },
+    "C309": {
+      "sha256": "b91d8e4160a51afb09c8eecd23e436d570525ced8d29250eae4a068c8c1c24ca",
+      "violations_by_type": {
+        "clearance": 1,
+        "shorting_items": 1,
+        "solder_mask_bridge": 1,
+        "lib_footprint_mismatch": 1
+      },
+      "unconnected": 0,
+      "errors": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0300 mm)",
+          "items": [
+            "Track [USB_VBUS] on F.Cu, length 0.5657 mm",
+            "Pad 1 [/2  Power input and 3.3 V buck/USB_IDEAL_VCAP] of C309 on F.Cu"
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets /2  Power input and 3.3 V buck/USB_IDEAL_VCAP and USB_VBUS)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/USB_IDEAL_VCAP] of C309 on F.Cu",
+            "Track [USB_VBUS] on F.Cu, length 1.9750 mm"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Track [USB_VBUS] on F.Cu, length 1.9750 mm",
+            "Pad 1 [/2  Power input and 3.3 V buck/USB_IDEAL_VCAP] of C309 on F.Cu"
+          ]
+        }
+      ]
+    },
+    "C311": {
+      "sha256": "0a043155de4d42ffc4ea5e046cb1d28f663fd46b2aaba3bc49455b83a20d5f39",
+      "violations_by_type": {
+        "shorting_items": 1,
+        "clearance": 4,
+        "hole_clearance": 1,
+        "solder_mask_bridge": 4,
+        "lib_footprint_mismatch": 1
+      },
+      "unconnected": 0,
+      "errors": [
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets /2  Power input and 3.3 V buck/BUCK_VCC and +3V3)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu",
+            "Via [+3V3] on F.Cu - B.Cu"
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0850 mm)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu",
+            "Track [+3V3] on F.Cu, length 0.1875 mm"
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0350 mm)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu",
+            "Track [+3V3] on F.Cu, length 0.0707 mm"
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0350 mm)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu",
+            "Track [+3V3] on F.Cu, length 0.3125 mm"
+          ]
+        },
+        {
+          "type": "hole_clearance",
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0500 mm)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu",
+            "Via [+3V3] on F.Cu - B.Cu"
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0475 mm)",
+          "items": [
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu",
+            "Pad 9 [+3V3] of U3 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Via [+3V3] on F.Cu - B.Cu",
+            "Pad 1 [/2  Power input and 3.3 V buck/BUCK_VCC] of C311 on F.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Track [+3V3] on F.Cu, length 0.3125 mm"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Via [+3V3] on F.Cu - B.Cu"
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            "Polygon of U3 on F.Mask",
+            "Pad 9 [+3V3] of U3 on F.Cu"
+          ]
+        }
+      ]
+    },
+    "baseline.json": {
+      "sha256": "716429f55f4e668f1f184bee527ba9d0571dea26330aed36117dde0cdc7a9e1e",
+      "violations_by_type": {},
+      "unconnected": 0,
+      "errors": []
+    }
+  },
+  "split_screen": {
+    "radius_mm": 3.0,
+    "grid_mm": 0.05,
+    "orientations": [
+      0,
+      90
+    ],
+    "candidate_count": 0,
+    "pair_count": 0,
+    "trials": 29282,
+    "copper_bboxes": 230,
+    "courtyards": 14,
+    "best_pairs": [],
+    "limitations": "Conservative rectangular AABB; no zones or net-aware routing, no full DRC. Original R120 fixed; unused footprints only."
+  },
+  "split_electrical": {
+    "56k_original": {
+      "scale": 57,
+      "normal_max_mW": 16.397744
+    },
+    "51k_plus_5.1k": {
+      "scale": 57.1,
+      "normal_max_mW": 14.880467,
+      "one_short_max_mW": [
+        180.053656,
+        18.005366
+      ]
+    },
+    "12k_plus_22k_plus_22k": {
+      "scale": 57,
+      "normal_max_mW": 6.494941,
+      "one_short_max_mW": [
+        10.434928,
+        17.475796,
+        17.475796
+      ]
+    },
+    "max_derated_each_mW": 22.058824,
+    "stress_voltage_V": 30,
+    "Rmin_factor": 0.9801,
+    "Rmax_factor": 1.0201,
+    "qualification": "analytical comparison; no adoption"
+  }
+}
