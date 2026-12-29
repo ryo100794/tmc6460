@@ -5,6 +5,15 @@
 12 V専用版は保守終了。過去の構成・資料・改修はGit履歴から参照できます。
 A255は固定基準とし、以後のBasic部品置換は別の比較変更として検討します。
 
+## まず開く場所
+
+- **固定設計・見積資料**：[A255固定コミット](https://github.com/ryo100794/tmc6460/commit/a1ae93883840f17fee71c7c5574ee5aeda988f25)（mainの設計元）
+- **作業中のBasic化**：[検討ブランチ](https://github.com/ryo100794/tmc6460/tree/basic-cost-review)／[最新の進捗・残件](https://github.com/ryo100794/tmc6460/blob/basic-cost-review/docs/progress.md)／[検証一式](https://github.com/ryo100794/tmc6460/tree/basic-cost-review/verification/basic_review)
+- **過去の設計**：[コミット履歴](https://github.com/ryo100794/tmc6460/commits/main/)（12V専用版は保守終了、過去参照のみ）
+- **フォルダと保存ルール**：[リポジトリ案内](docs/repository-map.md)
+
+## 固定版のファイル配置
+
 | フォルダ | 内容 |
 |---|---|
 | [design/kicad](design/kicad/) | 編集用KiCad PCB・回路図・プロジェクト・ローカルライブラリ |
