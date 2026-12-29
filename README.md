@@ -16,14 +16,14 @@ A255は固定基準とし、以後のBasic部品置換は別の比較変更と�
 
 | フォルダ | 内容 |
 |---|---|
-| [design/kicad](design/kicad/) | 編集用KiCad PCB・回路図・プロジェクト・ローカルライブラリ |
+| [design/kicad](design/kicad/) | [TMC6460.kicad_pro](design/kicad/TMC6460.kicad_pro)、PCB・回路図・現行ライブラリのみ |
 | [assembly](assembly/) | 工場実装用BOM・CPL（41品種／69参照）、手実装区分は検証記録 |
 | [manufacturing/pcb/gerbers](manufacturing/pcb/gerbers/) | 工場見積用Gerber（F.Pasteは手実装部品を除外） |
 | [manufacturing/stencil](manufacturing/stencil/) | 手実装専用ステンシル（工場用と別） |
-| [verification](verification/) | DRC/ERC、回路・配線・製造余裕、BOM/CPL監査、再現資料 |
+| [verification](verification/) | 現行DRC/ERC・回路差・CAM同一性・命名整理の検査 |
 | [quote](quote/current.md) | 見積条件と表示額、未確認事項 |
 | [docs](docs/) · [licenses](licenses/) | 設計判断・ライセンス |
 
-設計源・製造ファイルは圧縮せず保存しています。版別フォルダは作らず、Gitコミットで版管理します。KiCadの既存ファイル名・ライブラリIDは参照を保つため維持しています。
+設計源・製造ファイルは圧縮せず保存しています。版別フォルダは作らず、Gitコミットで版管理します。KiCadのファイル名はTMC6460に統一し、現行で使うフットプリント84個とシンボル29個だけを1つのライブラリへ整理しています。元の固定設計と見積入力の実体はGit履歴に保全。
 
 `sha256sum -c SHA256SUMS` でスナップショット内のファイルを照合できます。CADと見積用ファイルの元パッケージハッシュは [verification/source_manifest.json](verification/source_manifest.json) を参照してください。

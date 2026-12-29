@@ -19,8 +19,9 @@ assembly/                    # BOM/CPL、工場と手実装の区別
 manufacturing/pcb/gerbers/   # 基板出力
 manufacturing/stencil/       # 手実装用ステンシル、開口・輪郭
 docs/                        # 設計方針、リポジトリ案内、作業中枝のprogress.md
-verification/evidence/       # 固定版の検証証跡
-verification/basic_review/   # Basic作業枝のみ：CAD差分・DRC/ERC・CAM・図・生成コード
+verification/                # 現行CADの検証証跡
+verification/basic_review/   # Basic作業枝のみ：現行比較の根拠・図・生成コード
+review/alternatives/        # Basic作業枝のみ：未採用候補の結果（別CADを含めない）
 verification/reproduction/   # 版の再現に使用したコード、再実行の前提を明記
 quote/current.md             # 実際に保存した見積条件・価格・未確認事項
 licenses/                    # ライセンス
@@ -29,7 +30,7 @@ licenses/                    # ライセンス
 ## 保存ルール
 
 - 正本と作業中の比較案をmainに混在させない。作業中枝の `docs/progress.md` に対象・判断理由・最新成果・次の工程・採否を更新する。
-- 日付・リビジョンをファイル名や版別フォルダに追加しない。履歴はGitで管理。KiCadプロジェクト参照に必要な既存ファイル名とライブラリIDはそのまま維持する。
+- 日付・リビジョンをファイル名や版別フォルダに追加しない。履歴はGitで管理。KiCadプロジェクトは TMC6460.kicad_pro、使用中のフットプリント・シンボルだけをTMC6460ライブラリに保持する。
 - Gitへは未圧縮のCAD/BOM/CPL/Gerber・ステンシル・必要な検証データとコードを置く。大きな過去比較一式は既存Driveへ保全する。不要な重複コピー・個人情報・認証情報・カートIDを公開Gitへ置かない。
 - 見積登録済みデータと未提出比較を区別する。製造個別承認・実機測定とローカル検査合格を混同しない。
-- 配置や製造入力を変更したコミットは検証結果をセットにし、採用版のSHAと差分を確認する。READMEだけの更新はCADを変更しない。
+- 配置や製造入力を変更したコミットは検証結果をセットにし、採用版のSHAと差分を確認する。命名変更に伴う参照修正はCAD形状・88ネット・CAM一致を検証する。

@@ -1,0 +1,54 @@
+{
+  "native_drc": 0,
+  "erc": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "net_count": 88,
+  "net_endpoints_identical": true,
+  "regenerated_cam_equal_excluding_only_creation_date_project_name_guid_and_paths": {
+    "TMC6460-B_Cu.gbl": true,
+    "TMC6460-B_Mask.gbs": true,
+    "TMC6460-B_Paste.gbp": true,
+    "TMC6460-B_Silkscreen.gbo": true,
+    "TMC6460-Edge_Cuts.gm1": true,
+    "TMC6460-F_Cu.gtl": true,
+    "TMC6460-F_Mask.gts": true,
+    "TMC6460-F_Paste.gtp": true,
+    "TMC6460-F_Silkscreen.gto": true,
+    "TMC6460-In1_Cu.g1": true,
+    "TMC6460-In2_Cu.g2": true,
+    "TMC6460-In3_Cu.g3": true,
+    "TMC6460-In4_Cu.g4": true,
+    "TMC6460-NPTH.drl": true,
+    "TMC6460-PTH.drl": true,
+    "TMC6460-job.gbrjob": true
+  },
+  "original_cam_data_equal_after_file_rename_job_path_update": {
+    "TMC6460-B_Cu.gbl": true,
+    "TMC6460-B_Mask.gbs": true,
+    "TMC6460-B_Paste.gbp": true,
+    "TMC6460-B_Silkscreen.gbo": true,
+    "TMC6460-Edge_Cuts.gm1": true,
+    "TMC6460-F_Cu.gtl": true,
+    "TMC6460-F_Mask.gts": true,
+    "TMC6460-F_Paste.gtp": true,
+    "TMC6460-F_Silkscreen.gto": true,
+    "TMC6460-In1_Cu.g1": true,
+    "TMC6460-In2_Cu.g2": true,
+    "TMC6460-In3_Cu.g3": true,
+    "TMC6460-In4_Cu.g4": true,
+    "TMC6460-NPTH.drl": true,
+    "TMC6460-PTH.drl": true,
+    "TMC6460-job.gbrjob": true
+  },
+  "bom_cpl_bytes_identical": {
+    "bom.csv": true,
+    "cpl.csv": true
+  },
+  "manual_stencil_bytes_identical": {
+    "coupon_manifest.json": true,
+    "QUOTE_REVIEW_ONLY.txt": true,
+    "gerbers/manual_stencil-F_Paste.gtp": true,
+    "gerbers/manual_stencil-Edge_Cuts.gm1": true
+  }
+}
