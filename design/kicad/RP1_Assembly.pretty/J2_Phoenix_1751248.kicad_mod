@@ -15,7 +15,7 @@
 			)
 		)
 	)
-	(property "Value" "12V POWER"
+	(property "Value" "12-24V POWER"
 		(at 0 4 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -76,19 +76,23 @@
 	)
 	(pad "1" thru_hole oval
 		(at -1.75 0)
-		(size 2 1.8)
-		(drill 1.1)
+		(size 2.15 2.15)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "d04570d8-1a71-40c2-9227-5254a6c1f361")
-	)
+	
+			(clearance 0.2)
+		)
 	(pad "2" thru_hole oval
 		(at 1.75 0)
-		(size 2 1.8)
-		(drill 1.1)
+		(size 2.15 2.15)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "7ceec059-b362-498c-91ab-39cc7953155b")
-	)
+	
+			(clearance 0.2)
+		)
 	(embedded_fonts no)
 )

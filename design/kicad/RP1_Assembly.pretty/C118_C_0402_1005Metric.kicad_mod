@@ -55,8 +55,8 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -0.91 -0.46)
-		(end 0.91 -0.46)
+		(start -0.887500 -0.410000)
+		(end 0.887500 -0.410000)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -65,8 +65,8 @@
 		(uuid "7d09ef3a-1ede-45d4-92ef-118e4b48142d")
 	)
 	(fp_line
-		(start -0.91 0.46)
-		(end -0.91 -0.46)
+		(start -0.887500 0.410000)
+		(end -0.887500 -0.410000)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -75,8 +75,8 @@
 		(uuid "72e99cd0-5dbf-43fa-b546-0a0074c8c657")
 	)
 	(fp_line
-		(start 0.91 -0.46)
-		(end 0.91 0.46)
+		(start 0.887500 -0.410000)
+		(end 0.887500 0.410000)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -85,8 +85,8 @@
 		(uuid "553f1656-603d-4a96-99af-e41efe138d43")
 	)
 	(fp_line
-		(start 0.91 0.46)
-		(end -0.91 0.46)
+		(start 0.887500 0.410000)
+		(end -0.887500 0.410000)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -146,15 +146,15 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -0.48 0)
-		(size 0.56 0.62)
+		(at -0.465000 0)
+		(size 0.545000 0.520000)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "15f94808-a1de-489e-a677-95de48c601f7")
 	)
 	(pad "2" smd roundrect
-		(at 0.48 0)
-		(size 0.56 0.62)
+		(at 0.465000 0)
+		(size 0.545000 0.520000)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "7f75389a-7f01-4bd5-aff5-a45e168ebe08")

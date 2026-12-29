@@ -18,7 +18,7 @@
 			)
 		)
 	)
-	(property "Value" "30V N-MOS VM_SENSE isolation"
+	(property "Value" "60V N-MOS VM_SENSE isolation"
 		(at -0.05 2.05 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -210,25 +210,25 @@
 			)
 		)
 	)
-	(pad "1" smd roundrect
-		(at -1 -0.65 270)
-		(size 0.45 0.7)
+	(pad "1" smd rect
+		(at -0.89789 -0.649986 270)
+		(size 0.499999 0.93599)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
+			(solder_paste_margin -0.05)
 		(uuid "eaed0a91-1947-4753-a377-e8d4baa44a45")
 	)
-	(pad "2" smd roundrect
-		(at -1 0.65 270)
-		(size 0.45 0.7)
+	(pad "2" smd rect
+		(at -0.89789 0.649986 270)
+		(size 0.499999 0.93599)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
+			(solder_paste_margin -0.05)
 		(uuid "74ec5d44-8be7-4c4c-ba95-074371a4b37b")
 	)
-	(pad "3" smd roundrect
-		(at 1 0 270)
-		(size 0.45 0.7)
+	(pad "3" smd rect
+		(at 0.89789 0 270)
+		(size 0.499999 0.93599)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
+			(solder_paste_margin -0.05)
 		(uuid "71cd4e61-e7d1-42be-abbb-086068691271")
 	)
 	(embedded_fonts no)

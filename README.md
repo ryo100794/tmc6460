@@ -1,17 +1,20 @@
 # TMC6460 モータードライバ基板
 
-**設計・見積もりレビュー用。製造・発注用ではありません。**
+**現行基準：12–24 V入力 A255（2026-12-29 JST）。設計・比較見積用。製造承認・発注・通電済みではありません。**
+
+12 V専用版は保守終了。過去の構成・資料・改修はGit履歴から参照できます。
+A255は固定基準とし、以後のBasic部品置換は別の比較変更として検討します。
 
 | フォルダ | 内容 |
 |---|---|
-| [design/kicad](design/kicad/) | 編集用KiCadプロジェクト・PCB・回路図・ローカルライブラリ |
-| [design/engineering](design/engineering/) · [design/analysis](design/analysis/) | 設計条件と根拠 |
-| [assembly](assembly/) | 部品表、実装座標、全構成部品表 |
-| [manufacturing/pcb](manufacturing/pcb/) · [manufacturing/stencil](manufacturing/stencil/) | 基板出力・積層、手実装ステンシル |
-| [verification](verification/) | ERC/DRC、配置・回路・製造前レビューの記録 |
-| [quote](quote/) | [現在の比較見積もり](quote/current.md)・費用資料 |
-| [docs](docs/) · [licenses](licenses/) | 閲覧用資料・ライセンス |
+| [design/kicad](design/kicad/) | 編集用KiCad PCB・回路図・プロジェクト・ローカルライブラリ |
+| [assembly](assembly/) | 工場実装用BOM・CPL（41品種／69参照）、手実装区分は検証記録 |
+| [manufacturing/pcb/gerbers](manufacturing/pcb/gerbers/) | 工場見積用Gerber（F.Pasteは手実装部品を除外） |
+| [manufacturing/stencil](manufacturing/stencil/) | 手実装専用ステンシル（工場用と別） |
+| [verification](verification/) | DRC/ERC、回路・配線・製造余裕、BOM/CPL監査、再現資料 |
+| [quote](quote/current.md) | 見積条件と表示額、未確認事項 |
+| [docs](docs/) · [licenses](licenses/) | 設計判断・ライセンス |
 
-新版は版別フォルダを作らず、同じファイルをコミットで更新します。過去版はGit履歴から取得できます。過去の検証ログに記載された元パッケージの相対パスは記録として保持しています。基板名を含むKiCadファイル名とライブラリIDは、参照を保つため変更していません。
+設計源・製造ファイルは圧縮せず保存しています。版別フォルダは作らず、Gitコミットで版管理します。KiCadの既存ファイル名・ライブラリIDは参照を保つため維持しています。
 
-現在のファイルは `sha256sum -c SHA256SUMS` で検証できます。
+`sha256sum -c SHA256SUMS` でスナップショット内のファイルを照合できます。CADと見積用ファイルの元パッケージハッシュは [verification/source_manifest.json](verification/source_manifest.json) を参照してください。

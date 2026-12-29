@@ -1,0 +1,623 @@
+[
+  {
+    "ref": "C101",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "11.577000",
+      "-29.216000"
+    ]
+  },
+  {
+    "ref": "C102",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "11.690000",
+      "-30.120000"
+    ]
+  },
+  {
+    "ref": "C103",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "8.399999",
+      "-29.780000"
+    ]
+  },
+  {
+    "ref": "C104",
+    "source": "A189 verified unchanged",
+    "rotation": "-90.000000",
+    "xy": [
+      "17.350000",
+      "-18.750000"
+    ]
+  },
+  {
+    "ref": "C105",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "11.450000",
+      "-18.450000"
+    ]
+  },
+  {
+    "ref": "C110",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "19.940000",
+      "-25.240000"
+    ]
+  },
+  {
+    "ref": "C111",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "12.277000",
+      "-18.670000"
+    ]
+  },
+  {
+    "ref": "C112",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "9.344000",
+      "-24.730000"
+    ]
+  },
+  {
+    "ref": "C113",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "16.555000",
+      "-28.960000"
+    ]
+  },
+  {
+    "ref": "C114",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "19.886742",
+      "-27.291300"
+    ]
+  },
+  {
+    "ref": "C115",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "8.964539",
+      "-22.868635"
+    ]
+  },
+  {
+    "ref": "C116",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "19.889055",
+      "-23.408600"
+    ]
+  },
+  {
+    "ref": "C117",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "9.368000",
+      "-20.849000"
+    ]
+  },
+  {
+    "ref": "C118",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "9.395000",
+      "-26.546000"
+    ]
+  },
+  {
+    "ref": "C119",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "18.655536",
+      "-22.610000"
+    ]
+  },
+  {
+    "ref": "C120",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "18.185000",
+      "-18.005000"
+    ]
+  },
+  {
+    "ref": "C201",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "9.684000",
+      "-18.455000"
+    ]
+  },
+  {
+    "ref": "C202",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "11.770000",
+      "-17.180000"
+    ]
+  },
+  {
+    "ref": "C203",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "16.250000",
+      "-9.000000"
+    ]
+  },
+  {
+    "ref": "C204",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "13.867000",
+      "-9.034140"
+    ]
+  },
+  {
+    "ref": "C205",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "10.905000",
+      "-9.000000"
+    ]
+  },
+  {
+    "ref": "C206",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "10.630000",
+      "-6.871140"
+    ]
+  },
+  {
+    "ref": "C207",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "15.291572",
+      "-6.900000"
+    ]
+  },
+  {
+    "ref": "C208",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "7.592777",
+      "-6.550000"
+    ]
+  },
+  {
+    "ref": "C209",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "7.935000",
+      "-8.770000"
+    ]
+  },
+  {
+    "ref": "C301",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "180.000000",
+    "xy": [
+      "0.450000",
+      "-14.300000"
+    ]
+  },
+  {
+    "ref": "C302",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "-90.000000",
+    "xy": [
+      "3.950000",
+      "-7.550000"
+    ]
+  },
+  {
+    "ref": "C303",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "16.661000",
+      "-31.233000"
+    ]
+  },
+  {
+    "ref": "C307",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "-90.000000",
+    "xy": [
+      "0.575000",
+      "-11.425000"
+    ]
+  },
+  {
+    "ref": "C308",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "90.000000",
+    "xy": [
+      "2.800000",
+      "-17.550000"
+    ]
+  },
+  {
+    "ref": "C309",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "90.000000",
+    "xy": [
+      "6.350000",
+      "-11.100000"
+    ]
+  },
+  {
+    "ref": "C310",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "180.000000",
+    "xy": [
+      "-1.050000",
+      "-3.800000"
+    ]
+  },
+  {
+    "ref": "C311",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "-90.000000",
+    "xy": [
+      "-1.300000",
+      "-11.450000"
+    ]
+  },
+  {
+    "ref": "C401",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "17.870000",
+      "-10.293235"
+    ]
+  },
+  {
+    "ref": "D101",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "24.279322",
+      "-14.125000"
+    ]
+  },
+  {
+    "ref": "D102",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "20.440000",
+      "-19.756000"
+    ]
+  },
+  {
+    "ref": "D301",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "90.000000",
+    "xy": [
+      "10.780000",
+      "-3.170000"
+    ]
+  },
+  {
+    "ref": "D303",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "180.000000",
+    "xy": [
+      "3.200000",
+      "-11.550000"
+    ]
+  },
+  {
+    "ref": "D304",
+    "source": "A189 verified unchanged",
+    "rotation": "-90.000000",
+    "xy": [
+      "1.625000",
+      "-16.990000"
+    ]
+  },
+  {
+    "ref": "D401",
+    "source": "A189 verified unchanged",
+    "rotation": "-90.000000",
+    "xy": [
+      "22.570000",
+      "-27.208173"
+    ]
+  },
+  {
+    "ref": "Q101",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "90.000000",
+    "xy": [
+      "20.956139",
+      "-16.776248"
+    ]
+  },
+  {
+    "ref": "Q301",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "90.000000",
+    "xy": [
+      "5.050000",
+      "-17.425000"
+    ]
+  },
+  {
+    "ref": "R101",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "14.686000",
+      "-28.985000"
+    ]
+  },
+  {
+    "ref": "R102",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "14.648000",
+      "-29.890000"
+    ]
+  },
+  {
+    "ref": "R103",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "10.750000",
+      "-19.750000"
+    ]
+  },
+  {
+    "ref": "R104",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "9.679999",
+      "-31.455000"
+    ]
+  },
+  {
+    "ref": "R105",
+    "source": "A189 verified unchanged",
+    "rotation": "-90.000000",
+    "xy": [
+      "13.330000",
+      "-31.935000"
+    ]
+  },
+  {
+    "ref": "R106",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "17.740000",
+      "-14.000000"
+    ]
+  },
+  {
+    "ref": "R107",
+    "source": "A189 verified unchanged",
+    "rotation": "-90.000000",
+    "xy": [
+      "14.265000",
+      "-31.785000"
+    ]
+  },
+  {
+    "ref": "R108",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "4.249000",
+      "-34.160000"
+    ]
+  },
+  {
+    "ref": "R109",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "5.200000",
+      "-34.160000"
+    ]
+  },
+  {
+    "ref": "R112",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "2.360000",
+      "-32.734000"
+    ]
+  },
+  {
+    "ref": "R113",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "6.060000",
+      "-32.734000"
+    ]
+  },
+  {
+    "ref": "R120",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "90.000000",
+    "xy": [
+      "19.195000",
+      "-18.515000"
+    ]
+  },
+  {
+    "ref": "R121",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "180.000000",
+    "xy": [
+      "20.037536",
+      "-21.865464"
+    ]
+  },
+  {
+    "ref": "R122",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "15.212000",
+      "-31.740000"
+    ]
+  },
+  {
+    "ref": "R201",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "9.591650",
+      "-17.236091"
+    ]
+  },
+  {
+    "ref": "R202",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "7.607144",
+      "-17.900000"
+    ]
+  },
+  {
+    "ref": "R203",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "-1.530000",
+      "-18.670000"
+    ]
+  },
+  {
+    "ref": "R204",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "17.716510",
+      "-12.150400"
+    ]
+  },
+  {
+    "ref": "R205",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "17.519700",
+      "-16.487500"
+    ]
+  },
+  {
+    "ref": "R401",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "24.220000",
+      "-12.720000"
+    ]
+  },
+  {
+    "ref": "R402",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "20.720000",
+      "-30.960000"
+    ]
+  },
+  {
+    "ref": "U1",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "13.880000",
+      "-24.440000"
+    ]
+  },
+  {
+    "ref": "U3",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "180.000000",
+    "xy": [
+      "0.075000",
+      "-7.550000"
+    ]
+  },
+  {
+    "ref": "U5",
+    "source": "A189 verified unchanged",
+    "rotation": "0.000000",
+    "xy": [
+      "21.040000",
+      "-9.100000"
+    ]
+  },
+  {
+    "ref": "U6",
+    "source": "A189 verified unchanged",
+    "rotation": "90.000000",
+    "xy": [
+      "9.427103",
+      "-29.191000"
+    ]
+  },
+  {
+    "ref": "U7",
+    "source": "numbered official EasyEDA pads + CAD physical center",
+    "rotation": "-90.000000",
+    "xy": [
+      "5.300000",
+      "-14.300000"
+    ]
+  },
+  {
+    "ref": "Y101",
+    "source": "A189 verified unchanged",
+    "rotation": "180.000000",
+    "xy": [
+      "14.600000",
+      "-18.540000"
+    ]
+  }
+]

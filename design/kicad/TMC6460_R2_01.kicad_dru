@@ -1,0 +1,65 @@
+(version 1)
+
+(rule "control and IO 0.13mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/BOOTSEL_PAD' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/ENC_A' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/ENC_B' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/ENC_N' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/HALL_U' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/HALL_V' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/HALL_W' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/LED_A' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/RP_QSPI_CSN' || A.NetName == '/8  RS-485 interface/RS485_DE' || A.NetName == '/8  RS-485 interface/RS485_RX' || A.NetName == '/8  RS-485 interface/RS485_TX' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/RUN' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/STATUS_LED' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/SWCLK' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/SWDIO' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_CSN' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_EN' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SCLK' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SDI' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SDO' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SLEEPN' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_nFAULT' || A.NetName == '/7  USB-C interface/USB_CC1' || A.NetName == '/7  USB-C interface/USB_CC2')")
+  (constraint track_width (min 0.13mm) (opt 0.13mm) (max 0.13mm)))
+
+(rule "USB differential 0.14mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/7  USB-C interface/RP_USB_DM' || A.NetName == '/7  USB-C interface/RP_USB_DP' || A.NetName == '/7  USB-C interface/USB_DM' || A.NetName == '/7  USB-C interface/USB_DP')")
+  (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "RS485 lines and termination 0.15mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/8  RS-485 interface/RS485_A' || A.NetName == '/8  RS-485 interface/RS485_B' || A.NetName == '/8  RS-485 interface/TERM_LINK')")
+  (constraint track_width (min 0.15mm) (opt 0.15mm) (max 0.15mm)))
+
+(rule "Buck input and switch 0.40mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/2  Power input and 3.3 V buck/BUCK_SW' || A.NetName == 'BUCK_VIN')")
+  (constraint track_width (min 0.4mm) (opt 0.4mm) (max 0.4mm)))
+
+(rule "GND traces floor 0.23mm"
+  (condition "A.Type == 'Track' && A.NetName == 'GND'")
+  (constraint track_width (min 0.23mm) (opt 0.23mm)))
+
+(rule "Three motor phase traces - exact 1.20mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/3  TMC6460 power stage and motor/MOTOR_U' || A.NetName == '/3  TMC6460 power stage and motor/MOTOR_V' || A.NetName == '/3  TMC6460 power stage and motor/MOTOR_W')")
+  (constraint track_width (min 1.20mm) (opt 1.20mm) (max 1.20mm)))
+
+#
+
+# ### FIX47 width enforcement: actual use-based track widths; no clearance changes.
+(rule "Width FIX47 GPIO and logic / control 0.13mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/BOOTSEL_PAD' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/ENC_A' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/ENC_B' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/ENC_N' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/HALL_U' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/HALL_V' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/HALL_W' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/LED_A' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/RP_QSPI_CSN' || A.NetName == '/8  RS-485 interface/RS485_DE' || A.NetName == '/8  RS-485 interface/RS485_RX' || A.NetName == '/8  RS-485 interface/RS485_TX' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/RUN' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/STATUS_LED' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/SWCLK' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/SWDIO' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_CSN' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_EN' || A.NetName == 'TMC_PWM_IN' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SCLK' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SDI' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SDO' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_SLEEPN' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/TMC_nFAULT' || A.NetName == '/7  USB-C interface/USB_CC1' || A.NetName == '/7  USB-C interface/USB_CC2' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/VM_SENSE' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/VM_SENSE_RAW' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO0' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO1' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO13' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO16' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO17' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO18' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO19' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO2' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO25' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO27' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO28' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO29' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO3' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO8' || A.NetName == '/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO9')")
+  (constraint track_width (min 0.13mm) (opt 0.13mm) (max 0.13mm)))
+
+(rule "Width FIX47 USB data 0.14mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/7  USB-C interface/RP_USB_DM' || A.NetName == '/7  USB-C interface/RP_USB_DP' || A.NetName == '/7  USB-C interface/USB_DM' || A.NetName == '/7  USB-C interface/USB_DP')")
+  (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "Width FIX47 RS485 physical and termination 0.15mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/8  RS-485 interface/RS485_A' || A.NetName == '/8  RS-485 interface/RS485_B' || A.NetName == '/8  RS-485 interface/TERM_LINK')")
+  (constraint track_width (min 0.15mm) (opt 0.15mm) (max 0.15mm)))
+
+(rule "Width FIX47 Analog, oscillator and sensing 0.15mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/2  Power input and 3.3 V buck/BUCK_FB' || A.NetName == '/3  TMC6460 power stage and motor/CPI' || A.NetName == '/3  TMC6460 power stage and motor/CPO' || A.NetName == '/3  TMC6460 power stage and motor/IREF' || A.NetName == '/2  Power input and 3.3 V buck/USB_IDEAL_GATE' || A.NetName == '/2  Power input and 3.3 V buck/USB_IDEAL_VCAP' || A.NetName == '/7  USB-C interface/USB_VBUS_SENSE' || A.NetName == '/5  RP2354A supplies and internal regulator/VREG_LX' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/XIN' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/XOUT' || A.NetName == '/6  RP2354A clock {slash} boot {slash} debug {slash} analog/XTAL_OUT')")
+  (constraint track_width (min 0.15mm) (opt 0.15mm) (max 0.15mm)))
+
+(rule "Width FIX47 Auxiliary bias power 0.20mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/3  TMC6460 power stage and motor/VCP' || A.NetName == 'VREG_AVDD')")
+  (constraint track_width (min 0.20mm) (opt 0.20mm) (max 0.20mm)))
+
+(rule "Width FIX47 TMC 1V8 auxiliary supply 0.23mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/3  TMC6460 power stage and motor/TMC_1V8')")
+  (constraint track_width (min 0.23mm) (opt 0.23mm) (max 0.23mm)))
+
+(rule "Width FIX47 Bootstrap circuit 0.25mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/2  Power input and 3.3 V buck/BUCK_BST')")
+  (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
+
+(rule "Width FIX47 Buck input and switching node 0.40mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/2  Power input and 3.3 V buck/BUCK_SW' || A.NetName == 'BUCK_VIN')")
+  (constraint track_width (min 0.40mm) (opt 0.40mm) (max 0.40mm)))
+
+(rule "Width FIX47 Motor phase output 1.20mm"
+  (condition "A.Type == 'Track' && (A.NetName == '/3  TMC6460 power stage and motor/MOTOR_U' || A.NetName == '/3  TMC6460 power stage and motor/MOTOR_V' || A.NetName == '/3  TMC6460 power stage and motor/MOTOR_W')")
+  (constraint track_width (min 1.20mm) (opt 1.20mm) (max 1.20mm)))
+

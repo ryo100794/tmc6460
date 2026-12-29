@@ -13,4 +13,6 @@
 (lib (name "Package_SON") (type "KiCad") (uri "${KIPRJMOD}/Package_SON.pretty") (options "") (descr "RP1 verified source footprint"))
 (lib (name "RP1") (type "KiCad") (uri "${KIPRJMOD}/RP1.pretty") (options "") (descr "RP1 manufacturer land patterns and repeated EP pin numbers"))
 (lib (name "RP1_Assembly") (type "KiCad") (uri "${KIPRJMOD}/RP1_Assembly.pretty") (options "") (descr "Audited RP1 S2 per-reference pads and assembly drawings"))
+  (lib (name "MountingHole")(type "KiCad")(uri "${KIPRJMOD}/MountingHole.pretty")(options "")(descr ""))
+  (lib (name "Connector_PinHeader_1.27mm")(type "KiCad")(uri "${KIPRJMOD}/Connector_PinHeader_1.27mm.pretty")(options "")(descr ""))
 )

@@ -1,0 +1,254 @@
+[
+  {
+    "ref": "J1",
+    "value": "USB4110-GF-A",
+    "fp": "RP1_Assembly:J1_J1__USB4110_R2_NPTHClearance",
+    "xy": [
+      3.6,
+      25.56
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "MPN": "USB4110-GF-A",
+    "JLCPCB": "C5143397",
+    "Assembly": "DNP AT FACTORY / HAND ASSEMBLY ONLY"
+  },
+  {
+    "ref": "J2",
+    "value": "12-24V POWER",
+    "fp": "RP1_Assembly:J2_Phoenix_1751248",
+    "xy": [
+      5.34,
+      0.815
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "1751248",
+    "JLCPCB": "",
+    "Assembly": "HAND"
+  },
+  {
+    "ref": "J3",
+    "value": "U V W",
+    "fp": "RP1_Assembly:J3_Phoenix_1751251",
+    "xy": [
+      17.89,
+      1.3
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "1751251",
+    "JLCPCB": "",
+    "Assembly": "HAND"
+  },
+  {
+    "ref": "J4",
+    "value": "ENCODER 3V3 + DIRECT TMC PWM",
+    "fp": "Connector_JST:JST_SUR_SM10B-SURS-TF_1x10-1MP_P0.80mm_Horizontal_HandSolder",
+    "xy": [
+      26.06,
+      20.45
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "MPN": "SM10B-SURS-TF(LF)(SN)",
+    "JLCPCB": "",
+    "Assembly": "HAND"
+  },
+  {
+    "ref": "J5",
+    "value": "RS485",
+    "fp": "Connector_JST:JST_SUR_SM03B-SURS-TF_1x03-1MP_P0.80mm_Horizontal_HandSolder",
+    "xy": [
+      26.06,
+      30.6
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "MPN": "SM03B-SURS-TF(LF)(SN)",
+    "JLCPCB": "",
+    "Assembly": "HAND"
+  },
+  {
+    "ref": "J6",
+    "value": "RP GPIO 2x10",
+    "fp": "Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical",
+    "xy": [
+      8.57,
+      35.97
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": ""
+  },
+  {
+    "ref": "JP1",
+    "value": "BOOTSEL",
+    "fp": "RP1_Assembly:JBOOT_BOOT_ContactPair",
+    "xy": [
+      10.78,
+      -0.23
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": "PCB_ONLY"
+  },
+  {
+    "ref": "L101",
+    "value": "3.3uH",
+    "fp": "RP1_Assembly:L101_L101__Abracon_AOTA_B201610_RPI_R4",
+    "xy": [
+      11.555,
+      31.64
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "MPN": "AOTA-B201610S3R3-101-T",
+    "JLCPCB": "C42411119",
+    "Assembly": "DNP AT FACTORY / HAND ASSEMBLY ONLY"
+  },
+  {
+    "ref": "MH1",
+    "value": "MountingHole_2.5mm_M2_Head3.3",
+    "fp": "MountingHole:MountingHole_2.5mm_M2_Head3.3",
+    "xy": [
+      -0.61,
+      -0.9
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": ""
+  },
+  {
+    "ref": "MH2",
+    "value": "MountingHole_2.5mm_M2_Head3.3",
+    "fp": "MountingHole:MountingHole_2.5mm_M2_Head3.3",
+    "xy": [
+      25.59,
+      -0.9
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": ""
+  },
+  {
+    "ref": "MH3",
+    "value": "MountingHole_2.5mm_M2_Head3.3",
+    "fp": "MountingHole:MountingHole_2.5mm_M2_Head3.3",
+    "xy": [
+      25.59,
+      35.74
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": ""
+  },
+  {
+    "ref": "MH4",
+    "value": "MountingHole_2.5mm_M2_Head3.3",
+    "fp": "MountingHole:MountingHole_2.5mm_M2_Head3.3",
+    "xy": [
+      -0.61,
+      35.74
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": ""
+  },
+  {
+    "ref": "R403",
+    "value": "0R/DNP",
+    "fp": "RP1_Assembly:R403_R403__R_0402_DNP_NoPaste",
+    "xy": [
+      22.32,
+      33.2
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "MPN": "0402WGF0000TCE",
+    "JLCPCB": "C17168",
+    "Assembly": "DNP"
+  },
+  {
+    "ref": "TP1",
+    "value": "SWCLK",
+    "fp": "RP1_Assembly:TP1_SWD_Pad_1p2",
+    "xy": [
+      8.88,
+      30.84
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": "PCB_ONLY"
+  },
+  {
+    "ref": "TP2",
+    "value": "SWDIO",
+    "fp": "RP1_Assembly:TP2_SWD_Pad_1p2",
+    "xy": [
+      10.88,
+      30.84
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": "PCB_ONLY"
+  },
+  {
+    "ref": "TP3",
+    "value": "GND",
+    "fp": "RP1_Assembly:TP3_SWD_Pad_1p2",
+    "xy": [
+      12.88,
+      30.924
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": "PCB_ONLY"
+  },
+  {
+    "ref": "TP4",
+    "value": "RUN",
+    "fp": "RP1_Assembly:TP4_SWD_Pad_1p2",
+    "xy": [
+      14.936,
+      30.832
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "MPN": "",
+    "JLCPCB": "",
+    "Assembly": "PCB_ONLY"
+  },
+  {
+    "ref": "U2",
+    "value": "TMC6460ATU+T",
+    "fp": "RP1_Assembly:U2_TMC6460_EVK_U301",
+    "xy": [
+      11.88,
+      13.21
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "MPN": "TMC6460ATU+T",
+    "JLCPCB": "",
+    "Assembly": "HAND"
+  }
+]

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/tmp/tmc6460_wired_schematic_8u1ieruy/TMC6460_R2_01.kicad_sch</source>
-    <date>2026-11-30T12:45:10+0900</date>
-    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <source>/tmp/A253/doc_compare/TMC6460_R2_01.kicad_sch</source>
+    <date>2026-12-29T00:24:53</date>
+    <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>TMC6460 R2-01 RP1 S2 T1: connected circuit schematics</title>
+        <title>TMC6460 A245 wide-input connected circuit schematics</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -26,8 +26,8 @@
       <title_block>
         <title>Power input and 3.3 V buck</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_Power.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -44,8 +44,8 @@
       <title_block>
         <title>TMC6460 power stage and motor</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_Motor_Power.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -62,8 +62,8 @@
       <title_block>
         <title>RP2354A to TMC6460 / encoder</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_Host_Feedback.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -80,8 +80,8 @@
       <title_block>
         <title>RP2354A supplies and internal regulator</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_MCU_Power.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -98,8 +98,8 @@
       <title_block>
         <title>RP2354A clock / boot / debug / analog</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_Clock_Debug.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -116,8 +116,8 @@
       <title_block>
         <title>USB-C interface</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_USB.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -134,8 +134,8 @@
       <title_block>
         <title>RS-485 interface</title>
         <company/>
-        <rev>RP1 S2 T1</rev>
-        <date>2026-11-30</date>
+        <rev>A254-DOC</rev>
+        <date>2026-12-29</date>
         <source>TMC6460_R2_01_RS485.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
@@ -151,52 +151,68 @@
   </design>
   <components>
     <comp ref="C301">
-      <value>10uF/50V/X7R</value>
-      <footprint>RP1_Assembly:C301_C301__C_1206_3216Metric</footprint>
+      <value>10uF/100V/X7S</value>
+      <footprint>RP1_Assembly:C301_Samsung_1210_Wide</footprint>
       <fields>
-        <field name="MPN">CL31B106KBHNNNE</field>
-        <field name="JLCPCB">C89632</field>
+        <field name="MPN">CL32Y106KCVZNWE</field>
+        <field name="JLCPCB">C3840810</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Buck input10uF atBUCK_VIN afterORdiodes. Keepclosepin3/4;checkeffectivecapacitance at12V. DirectUSB-visibleinputcap inrushrequiresmeasurement.</field>
-        <field name="Footprint">RP1_Assembly:C301_C301__C_1206_3216Metric</field>
+        <field name="Notes">2.91uF derated comparison at30V; local input energy capacitor.</field>
+        <field name="Footprint">RP1_Assembly:C301_Samsung_1210_Wide</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL31B106KBHNNNE"/>
-      <property name="JLCPCB" value="C89632"/>
+      <property name="MPN" value="CL32Y106KCVZNWE"/>
+      <property name="JLCPCB" value="C3840810"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Buck input10uF atBUCK_VIN afterORdiodes. Keepclosepin3/4;checkeffectivecapacitance at12V. DirectUSB-visibleinputcap inrushrequiresmeasurement."/>
+      <property name="Notes" value="2.91uF derated comparison at30V; local input energy capacitor."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>337c5708-16d0-5287-8818-16ebe8db9fe4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C302">
-      <value>22uF/16V/X5R</value>
-      <footprint>RP1_Assembly:C302_C_0805_2012Metric</footprint>
+      <value>100uF/10V/X5R</value>
+      <footprint>RP1_Assembly:C302_Samsung_1210_Wide</footprint>
       <fields>
-        <field name="MPN">CL21A226MOQNNNE</field>
-        <field name="JLCPCB">C98190</field>
+        <field name="MPN">CL32A107MPVNNNE</field>
+        <field name="JLCPCB">C23742</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">22uF/16V buckoutputon3V3. BothC302/C303 fitted.</field>
-        <field name="Footprint">RP1_Assembly:C302_C_0805_2012Metric</field>
+        <field name="Notes">Output capacitor with C310; 42.71uF combined conservative comparison.</field>
+        <field name="Footprint">RP1_Assembly:C302_Samsung_1210_Wide</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL21A226MOQNNNE"/>
-      <property name="JLCPCB" value="C98190"/>
+      <property name="MPN" value="CL32A107MPVNNNE"/>
+      <property name="JLCPCB" value="C23742"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="22uF/16V buckoutputon3V3. BothC302/C303 fitted."/>
+      <property name="Notes" value="Output capacitor with C310; 42.71uF combined conservative comparison."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>89997cf5-7af0-5369-89dd-2ddd6c1eeac6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C303">
       <value>22uF/16V/X5R</value>
@@ -221,54 +237,46 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>dc43a782-5916-5547-8bd7-de80ee024973</tstamps>
-    </comp>
-    <comp ref="C304">
-      <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C304_C_0402_1005Metric</footprint>
-      <fields>
-        <field name="MPN">CL05B104KO5NNNC</field>
-        <field name="JLCPCB">C1525</field>
-        <field name="Assembly">JLCPCB</field>
-        <field name="Notes">100nFbootcap directlyBST-SW; nevertoGND.</field>
-        <field name="Footprint">RP1_Assembly:C304_C_0402_1005Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL05B104KO5NNNC"/>
-      <property name="JLCPCB" value="C1525"/>
-      <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="100nFbootcap directlyBST-SW; nevertoGND."/>
-      <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
-      <property name="ki_keywords" value="cap capacitor"/>
-      <property name="ki_fp_filters" value="C_*"/>
-      <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
-      <tstamps>35d70edb-6595-563b-89e5-99922927833d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C307">
-      <value>100pF/50V/C0G</value>
-      <footprint>RP1_Assembly:C307_C307__C_0402_1005Metric</footprint>
+      <value>100nF/100V/X7R</value>
+      <footprint>RP1_Assembly:C307_0603_Wide_HF</footprint>
       <fields>
-        <field name="MPN">0402CG101J500NT</field>
-        <field name="JLCPCB">C1546</field>
+        <field name="MPN">CC0603KRX7R0BB104</field>
+        <field name="JLCPCB">C113803</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">FeedforwardparallelR301. Datasheetoptional10..220pF;Table1for3.3Vshows100pF,fittedbaseline.</field>
-        <field name="Footprint">RP1_Assembly:C307_C307__C_0402_1005Metric</field>
+        <field name="Notes">Local HF bypass, VIN-GND; actual current JLC stock confirmation required.</field>
+        <field name="Footprint">RP1_Assembly:C307_0603_Wide_HF</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="0402CG101J500NT"/>
-      <property name="JLCPCB" value="C1546"/>
+      <property name="MPN" value="CC0603KRX7R0BB104"/>
+      <property name="JLCPCB" value="C113803"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="FeedforwardparallelR301. Datasheetoptional10..220pF;Table1for3.3Vshows100pF,fittedbaseline."/>
+      <property name="Notes" value="Local HF bypass, VIN-GND; actual current JLC stock confirmation required."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>3c44564c-8fbf-5b96-9db1-a096c2ec4c70</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C308">
       <value>100nF/50V/X7R</value>
@@ -293,54 +301,142 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>b4c28922-0104-500d-ac99-b3c8b832146e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C309">
-      <value>220nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C309_C_0603_1608Metric</footprint>
+      <value>470nF/50V/X7R</value>
+      <footprint>RP1_Assembly:C309_TDK_0603_080x080_REVIEW</footprint>
       <fields>
-        <field name="MPN">CL10B224KB8NNNC</field>
-        <field name="JLCPCB">C64705</field>
+        <field name="MPN">CGA3E3X7R1H474KT000N</field>
+        <field name="JLCPCB">C342857</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; nominated 220 nF X7R 50 V. Keep adjacent U7 and away from Q301 hot copper.</field>
-        <field name="Footprint">RP1_Assembly:C309_C_0603_1608Metric</field>
+        <field name="Notes">Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; selected CGA3E3X7R1H474KT000N 470 nF X7R 50 V; actual DC bias/temperature/tolerance and transient behavior remain to be qualified. Keep adjacent U7 and away from Q301 hot copper.</field>
+        <field name="Footprint">RP1_Assembly:C309_TDK_0603_080x080_REVIEW</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL10B224KB8NNNC"/>
-      <property name="JLCPCB" value="C64705"/>
+      <property name="MPN" value="CGA3E3X7R1H474KT000N"/>
+      <property name="JLCPCB" value="C342857"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; nominated 220 nF X7R 50 V. Keep adjacent U7 and away from Q301 hot copper."/>
+      <property name="Notes" value="Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; selected CGA3E3X7R1H474KT000N 470 nF X7R 50 V; actual DC bias/temperature/tolerance and transient behavior remain to be qualified. Keep adjacent U7 and away from Q301 hot copper."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>984dd0f9-2ff5-5486-9c46-0aeb2c50dca5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C310">
+      <value>10uF/25V/X5R</value>
+      <footprint>RP1_Assembly:C310_0603_Wide_Output</footprint>
+      <fields>
+        <field name="MPN">CL10A106MA8NRNC</field>
+        <field name="JLCPCB">C96446</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Notes">Additional 3V3 output bypass.</field>
+        <field name="Footprint">RP1_Assembly:C310_0603_Wide_Output</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10A106MA8NRNC"/>
+      <property name="JLCPCB" value="C96446"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Notes" value="Additional 3V3 output bypass."/>
+      <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
+      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
+      <tstamps>7b7f4b2f-3be2-529b-936b-14ea6a653e28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C311">
+      <value>1uF/50V/X7R</value>
+      <footprint>RP1_Assembly:C311_0603_Wide_VCC</footprint>
+      <fields>
+        <field name="MPN">CL10B105KB8NQNC</field>
+        <field name="JLCPCB">C5199872</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Notes">VCC bypass 1uF nominal; higher DC bias retention, do not load externally.</field>
+        <field name="Footprint">RP1_Assembly:C311_0603_Wide_VCC</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KB8NQNC"/>
+      <property name="JLCPCB" value="C5199872"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Notes" value="VCC bypass 1uF nominal; higher DC bias retention, do not load externally."/>
+      <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
+      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
+      <tstamps>e93d842e-2875-5dcc-9e16-22e9d1988638</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="D301">
-      <value>15V200WTVS</value>
+      <value>28V400WTVS</value>
       <footprint>RP1_Assembly:D301_D301__Littelfuse_SMF_SOD123FL_RevJC</footprint>
       <fields>
-        <field name="MPN">SMF15A</field>
-        <field name="JLCPCB">C151294</field>
+        <field name="MPN">SMF4L28A</field>
+        <field name="JLCPCB">C1973046</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">12Vnominalboardonly.15Vstandoff,24.4Vclamp@8.2A10/1000us,200Wnot600W.Externalregenhandlingrequired;do notclaimSMBJ-equivalentpulseenergy.</field>
+        <field name="Notes">12-24V nominal. 28V standoff,45.4V clamp at 8.8A 10/1000us. Backup only; external protection mandatory; VM&lt;=30V peak.</field>
         <field name="Footprint">RP1_Assembly:D301_D301__Littelfuse_SMF_SOD123FL_RevJC</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="D_Zener" description="Zener diode"/>
-      <property name="MPN" value="SMF15A"/>
-      <property name="JLCPCB" value="C151294"/>
+      <property name="MPN" value="SMF4L28A"/>
+      <property name="JLCPCB" value="C1973046"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="12Vnominalboardonly.15Vstandoff,24.4Vclamp@8.2A10/1000us,200Wnot600W.Externalregenhandlingrequired;do notclaimSMBJ-equivalentpulseenergy."/>
+      <property name="Notes" value="12-24V nominal. 28V standoff,45.4V clamp at 8.8A 10/1000us. Backup only; external protection mandatory; VM&lt;=30V peak."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <property name="ki_keywords" value="diode"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>7942c73c-eb23-5e52-82ee-08c6c4b5d1e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="D303">
       <value>Schottky1A40V</value>
@@ -349,7 +445,7 @@
         <field name="MPN">PMEG4010CEJ,115</field>
         <field name="JLCPCB">C50704</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 12V-&gt;3V3/0.5A logic budget gives input&lt;=0.22A. VF&lt;=0.49V@0.5A25C,RthetaJA&lt;=350K/W standardpad; thermal budget/qualification required. USB must not energize VM.</field>
+        <field name="Notes">VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 10.8-26.4V to 3V3/0.5A budget gives input&lt;=0.24A assuming efficiency&gt;=75%. VF&lt;=0.49V@0.5A25C,RthetaJA&lt;=350K/W standardpad; thermal budget/qualification required. USB must not energize VM.</field>
         <field name="Footprint">RP1_Assembly:D303_D_SOD-323F</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -358,32 +454,40 @@
       <property name="MPN" value="PMEG4010CEJ,115"/>
       <property name="JLCPCB" value="C50704"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 12V-&gt;3V3/0.5A logic budget gives input&lt;=0.22A. VF&lt;=0.49V@0.5A25C,RthetaJA&lt;=350K/W standardpad; thermal budget/qualification required. USB must not energize VM."/>
+      <property name="Notes" value="VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 10.8-26.4V to 3V3/0.5A budget gives input&lt;=0.24A assuming efficiency&gt;=75%. VF&lt;=0.49V@0.5A25C,RthetaJA&lt;=350K/W standardpad; thermal budget/qualification required. USB must not energize VM."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <property name="ki_keywords" value="diode Schottky"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>cdb3bd21-588f-5ccd-9469-568586752585</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="D304">
       <value>VBUS ESD TVS 5.5V</value>
-      <footprint>RP1_Assembly:D304_Texas_DPY0002A_0.6x1mm_P0.65mm</footprint>
+      <footprint>RP1_Assembly:D304_Diodes_X1_DFN1006_2_P0.70_REVIEW</footprint>
       <fields>
-        <field name="MPN">TPD1E10B06DPYR</field>
-        <field name="JLCPCB">C48260</field>
+        <field name="MPN">D5V0H1B2LP-7B</field>
+        <field name="JLCPCB">C443643</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">TI original C48260, not same-named clone. Bidirectional symmetric; either pin may face VBUS. DPY X1SON 1.0x0.6 mm manufacturer footprint. Place immediately next to USB VBUS pins, short/wide GND return. 5.5 V VRWM; max clamp 10 V@1 A and14 V@5 A 8/20 us.</field>
+        <field name="Notes">Diodes D5V0H1B2LP-7B C443643, symmetric bidirectional; X1-DFN1006-2. DS38722: 5.5 V VRWM, max clamp 9 V at 1 A / 12.5 V at 30 A (8/20 us); typical TLP clamp 9.3 V at 16 A / 100 ns. Board ESD and actual loop unverified. J1 DNP in current configuration.</field>
         <field name="Display_Value">5.5 V TVS</field>
-        <field name="Footprint">RP1_Assembly:D304_Texas_DPY0002A_0.6x1mm_P0.65mm</field>
+        <field name="Footprint">RP1_Assembly:D304_Diodes_X1_DFN1006_2_P0.70_REVIEW</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
-      <property name="MPN" value="TPD1E10B06DPYR"/>
-      <property name="JLCPCB" value="C48260"/>
+      <property name="MPN" value="D5V0H1B2LP-7B"/>
+      <property name="JLCPCB" value="C443643"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="TI original C48260, not same-named clone. Bidirectional symmetric; either pin may face VBUS. DPY X1SON 1.0x0.6 mm manufacturer footprint. Place immediately next to USB VBUS pins, short/wide GND return. 5.5 V VRWM; max clamp 10 V@1 A and14 V@5 A 8/20 us."/>
+      <property name="Notes" value="Diodes D5V0H1B2LP-7B C443643, symmetric bidirectional; X1-DFN1006-2. DS38722: 5.5 V VRWM, max clamp 9 V at 1 A / 12.5 V at 30 A (8/20 us); typical TLP clamp 9.3 V at 16 A / 100 ns. Board ESD and actual loop unverified. J1 DNP in current configuration."/>
       <property name="Display_Value" value="5.5 V TVS"/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
@@ -391,9 +495,17 @@
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>4d82af2a-b6df-53ae-8301-d6f908e1422d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="J2">
-      <value>12V POWER</value>
+      <value>12-24V POWER</value>
       <footprint>RP1_Assembly:J2_Phoenix_1751248</footprint>
       <fields>
         <field name="MPN">1751248</field>
@@ -413,122 +525,90 @@
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>f432ef87-8b43-5d24-82a5-16031e1022df</tstamps>
-    </comp>
-    <comp ref="L301">
-      <value>6.8uH</value>
-      <footprint>RP1_Assembly:L301_Sunltech_SLW4020P_4x4mm</footprint>
-      <fields>
-        <field name="MPN">SLW4020P6R8MST</field>
-        <field name="JLCPCB">C207887</field>
-        <field name="Assembly">JLCPCB</field>
-        <field name="Notes">6.8uH +/-20%,Isat3.0Atyp,Irms1.8Atyp,DCR180mOhmmax;logicrailplanned&lt;=0.5A normal,not2Aboardrating. Manufacturer figureland verified.</field>
-        <field name="Footprint">RP1_Assembly:L301_Sunltech_SLW4020P_4x4mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="R2_Schematic" part="L" description="Inductor"/>
-      <property name="MPN" value="SLW4020P6R8MST"/>
-      <property name="JLCPCB" value="C207887"/>
-      <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="6.8uH +/-20%,Isat3.0Atyp,Irms1.8Atyp,DCR180mOhmmax;logicrailplanned&lt;=0.5A normal,not2Aboardrating. Manufacturer figureland verified."/>
-      <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
-      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
-      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
-      <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
-      <tstamps>9dfcde34-84f8-57e4-9416-a8f07fa8d130</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="Q301">
       <value>60V N-MOS ideal diode</value>
-      <footprint>RP1_Assembly:Q301_Q301_DMT6012LFDF_UDFN2020_Type_F</footprint>
+      <footprint>RP1_Assembly:Q301_AON2260_DFN2x2B_6L_EP1_S_REVIEW</footprint>
       <fields>
-        <field name="MPN">DMT6012LFDF-7</field>
-        <field name="JLCPCB">C6225451</field>
+        <field name="MPN">AON2260</field>
+        <field name="JLCPCB">C3277753</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">U-DFN2020-6 Type F,2x2mm. Pins1/2/5/6 and large central exposed pad=DRAIN=BUCK_VIN; pin3=GATE; pin4 and small source exposed pad=SOURCE=USB_VBUS. Manufacturer leaves exposed pads unnumbered; use repeated pad1 for large D and repeated pad4 for small S. NEVER ground exposed pads. 60V VDS,+/-20V VGS,Ron21mOhm max@4.5V/25C. Replaces earlier SOT23 DMN6075S selection for layout fit. Integrated board remaps standardfootprint exposed pad7(D) to1 and pad8(S) to4. Physical exposed drain pad7 is numbered1 and source pad8 is numbered4 in RP1 footprint; repeated pin numbers carry correct same nets.</field>
-        <field name="Footprint">RP1_Assembly:Q301_Q301_DMT6012LFDF_UDFN2020_Type_F</field>
+        <field name="Notes">AON2260 C3277753 PO-00140D recommended lands; perimeter pins 1-6, exposed D7/S8 aliases verified against AOS underside and JLC registration. Review only.</field>
+        <field name="Footprint">RP1_Assembly:Q301_AON2260_DFN2x2B_6L_EP1_S_REVIEW</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="Q301_DEVICE" description=""/>
-      <property name="MPN" value="DMT6012LFDF-7"/>
-      <property name="JLCPCB" value="C6225451"/>
+      <libsource lib="R2_Schematic" part="Q301_AON2260_DEVICE" description=""/>
+      <property name="MPN" value="AON2260"/>
+      <property name="JLCPCB" value="C3277753"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="U-DFN2020-6 Type F,2x2mm. Pins1/2/5/6 and large central exposed pad=DRAIN=BUCK_VIN; pin3=GATE; pin4 and small source exposed pad=SOURCE=USB_VBUS. Manufacturer leaves exposed pads unnumbered; use repeated pad1 for large D and repeated pad4 for small S. NEVER ground exposed pads. 60V VDS,+/-20V VGS,Ron21mOhm max@4.5V/25C. Replaces earlier SOT23 DMN6075S selection for layout fit. Integrated board remaps standardfootprint exposed pad7(D) to1 and pad8(S) to4. Physical exposed drain pad7 is numbered1 and source pad8 is numbered4 in RP1 footprint; repeated pin numbers carry correct same nets."/>
+      <property name="Notes" value="AON2260 C3277753 PO-00140D recommended lands; perimeter pins 1-6, exposed D7/S8 aliases verified against AOS underside and JLC registration. Review only."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>817dfc90-879e-55f1-93c7-97e2dc3d75d4</tstamps>
-    </comp>
-    <comp ref="R301">
-      <value>196k/1%</value>
-      <footprint>RP1_Assembly:R301_R301__R_0402_1005Metric</footprint>
-      <fields>
-        <field name="MPN">0402WGF1963TCE</field>
-        <field name="JLCPCB">C26996</field>
-        <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Upperfeedback resistor;matchofficialTable1; R301/R302/C307 allnearFB,awayfromSW.</field>
-        <field name="Footprint">RP1_Assembly:R301_R301__R_0402_1005Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
-      <property name="MPN" value="0402WGF1963TCE"/>
-      <property name="JLCPCB" value="C26996"/>
-      <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Upperfeedback resistor;matchofficialTable1; R301/R302/C307 allnearFB,awayfromSW."/>
-      <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
-      <property name="ki_keywords" value="R res resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
-      <tstamps>be97afe4-4f05-5dda-9761-84c1b896c455</tstamps>
-    </comp>
-    <comp ref="R302">
-      <value>62k/1%</value>
-      <footprint>RP1_Assembly:R302_R302__R_0402_1005Metric</footprint>
-      <fields>
-        <field name="MPN">0402WGF6202TCE</field>
-        <field name="JLCPCB">C37825</field>
-        <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Lowerfeedbackresistor;quietgroundreturnnearU3.</field>
-        <field name="Footprint">RP1_Assembly:R302_R302__R_0402_1005Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
-      <property name="MPN" value="0402WGF6202TCE"/>
-      <property name="JLCPCB" value="C37825"/>
-      <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Lowerfeedbackresistor;quietgroundreturnnearU3."/>
-      <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
-      <property name="ki_keywords" value="R res resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
-      <tstamps>ad7b79e1-15f3-5b4a-85b8-21fe43c1e1a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="U3">
-      <value>AP63200WU-7</value>
-      <footprint>RP1_Assembly:U3_U3__TSOT-23-6</footprint>
+      <value>TPSM365R6V3RDNR</value>
+      <footprint>RP1_Assembly:U3_TPSM365R6_RDN0011A</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpsm365r6.pdf</datasheet>
       <fields>
-        <field name="MPN">AP63200WU-7</field>
-        <field name="JLCPCB">C2071868</field>
+        <field name="MPN">TPSM365R6V3RDNR</field>
+        <field name="JLCPCB">C18208843</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Adjustable0.8V reference,500kHz; EN directly VIN permitted. Nominal3.329V with196k/62k as datasheet3.3V table.</field>
-        <field name="Footprint">RP1_Assembly:U3_U3__TSOT-23-6</field>
-        <field name="Datasheet"/>
+        <field name="Notes">65V 0.6A fixed 3.3V module, external 30V protected input. 1MHz auto mode.</field>
+        <field name="Footprint">RP1_Assembly:U3_TPSM365R6_RDN0011A</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpsm365r6.pdf</field>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="U3_DEVICE" description=""/>
-      <property name="MPN" value="AP63200WU-7"/>
-      <property name="JLCPCB" value="C2071868"/>
+      <libsource lib="R2_Schematic" part="TPSM365R6V3" description=""/>
+      <property name="MPN" value="TPSM365R6V3RDNR"/>
+      <property name="JLCPCB" value="C18208843"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Adjustable0.8V reference,500kHz; EN directly VIN permitted. Nominal3.329V with196k/62k as datasheet3.3V table."/>
+      <property name="Notes" value="65V 0.6A fixed 3.3V module, external 30V protected input. 1MHz auto mode."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>c1492ebc-bf40-545a-ae48-31fda3361ec8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="8"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="U7">
       <value>LM74700QDBVRQ1</value>
@@ -537,7 +617,7 @@
         <field name="MPN">LM74700QDBVRQ1</field>
         <field name="JLCPCB">C2941042</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60 V recommended CATHODE range covers existing VM TVS 24.4 V scenario.</field>
+        <field name="Notes">DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60V recommended CATHODE range; external VM clamp &lt;=30V mandatory.</field>
         <field name="Footprint">RP1_Assembly:U7_U7_LM74700_DBV0006A_TI</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -546,18 +626,30 @@
       <property name="MPN" value="LM74700QDBVRQ1"/>
       <property name="JLCPCB" value="C2941042"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60 V recommended CATHODE range covers existing VM TVS 24.4 V scenario."/>
+      <property name="Notes" value="DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60V recommended CATHODE range; external VM clamp &lt;=30V mandatory."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>f3c0dfda-5de7-5ab0-bcd6-c4f3532179fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C201">
-      <value>1uF/50V/X5R</value>
+      <value>1uF/50V/X7R</value>
       <footprint>RP1_Assembly:C201_C201__C_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">CL10A105KB8NNNC</field>
-        <field name="JLCPCB">C15849</field>
+        <field name="MPN">CL10B105KB8NQNC</field>
+        <field name="JLCPCB">C5199872</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
         <field name="Footprint">RP1_Assembly:C201_C201__C_0603_1608Metric</field>
@@ -565,8 +657,8 @@
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL10A105KB8NNNC"/>
-      <property name="JLCPCB" value="C15849"/>
+      <property name="MPN" value="CL10B105KB8NQNC"/>
+      <property name="JLCPCB" value="C5199872"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
@@ -575,22 +667,30 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>0f1adc8a-60c9-5053-a639-74ba1cb0cd97</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C202">
-      <value>2.2uF/16V/X5R</value>
-      <footprint>RP1_Assembly:C202_C202__C_0603_1608Metric</footprint>
+      <value>2.2uF/10V/X7R</value>
+      <footprint>RP1_Assembly:C202_C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">CL10A225KO8NNNC</field>
-        <field name="JLCPCB">C23630</field>
+        <field name="MPN">GRM155Z71A225KE01D</field>
+        <field name="JLCPCB">C2997286</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C202_C202__C_0603_1608Metric</field>
+        <field name="Footprint">RP1_Assembly:C202_C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL10A225KO8NNNC"/>
-      <property name="JLCPCB" value="C23630"/>
+      <property name="MPN" value="GRM155Z71A225KE01D"/>
+      <property name="JLCPCB" value="C2997286"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
@@ -599,6 +699,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>7a9fccff-b4ff-50e8-b0ce-1a769a7d1cf3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C203">
       <value>100nF/16V/X7R</value>
@@ -623,6 +731,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>89da4d8f-92c0-5bb5-88b1-8febe7de98e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C204">
       <value>100nF/50V/X7R</value>
@@ -647,6 +763,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>bd53bdcd-d6a2-50a2-9e46-0c5286ce5d3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C205">
       <value>100nF/50V/X7R</value>
@@ -671,6 +795,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>c582b83d-04ce-5aa1-8ada-fbc4810d3717</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C206">
       <value>10uF/50V/X7R</value>
@@ -695,6 +827,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>aa40ba67-cdc0-513b-a532-6b22d719f195</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C207">
       <value>10uF/50V/X7R</value>
@@ -719,13 +859,21 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>d3c20f86-fc0f-5a9b-b377-3f7768f57c23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C208">
-      <value>1uF/50V/X5R</value>
+      <value>1uF/50V/X7R</value>
       <footprint>RP1_Assembly:C208_C_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">CL10A105KB8NNNC</field>
-        <field name="JLCPCB">C15849</field>
+        <field name="MPN">CL10B105KB8NQNC</field>
+        <field name="JLCPCB">C5199872</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
         <field name="Footprint">RP1_Assembly:C208_C_0603_1608Metric</field>
@@ -733,8 +881,8 @@
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL10A105KB8NNNC"/>
-      <property name="JLCPCB" value="C15849"/>
+      <property name="MPN" value="CL10B105KB8NQNC"/>
+      <property name="JLCPCB" value="C5199872"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
@@ -743,6 +891,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>7fd4451e-3d23-5af8-af1f-4249edc5cf06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C209">
       <value>47nF/50V/X7R</value>
@@ -767,6 +923,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>f8b0286a-8484-5aff-af2b-ab475f8e06b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="J3">
       <value>U V W</value>
@@ -789,13 +953,22 @@
       <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>e90a49c4-aabc-55f8-b8d8-4134187b28d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R201">
       <value>60.4k/0.1%/25ppm</value>
       <footprint>RP1_Assembly:R201_R_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">CPF0402B60K4E1</field>
-        <field name="JLCPCB">C2080681</field>
+        <field name="MPN">RT0402BRD0760K4L</field>
+        <field name="JLCPCB">C852866</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">60.4kohm precision IREF resistor;0.1%,25ppm/K,0402. Placement moved to preserve top-only assembly with ADC protection. Quotation and current assembly stock require recheck.</field>
         <field name="Footprint">RP1_Assembly:R201_R_0402_1005Metric</field>
@@ -803,8 +976,8 @@
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="R" description="Resistor"/>
-      <property name="MPN" value="CPF0402B60K4E1"/>
-      <property name="JLCPCB" value="C2080681"/>
+      <property name="MPN" value="RT0402BRD0760K4L"/>
+      <property name="JLCPCB" value="C852866"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="60.4kohm precision IREF resistor;0.1%,25ppm/K,0402. Placement moved to preserve top-only assembly with ADC protection. Quotation and current assembly stock require recheck."/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
@@ -813,6 +986,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>b7a254ba-64db-53ce-b19d-4694f602f113</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="U2">
       <value>TMC6460ATU+T</value>
@@ -835,28 +1016,137 @@
       <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>e376fbfa-203c-505b-8804-bef522ac4d24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="2"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="8"/>
+            <pin num="4"/>
+            <pin num="20"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="30"/>
+            <pin num="6"/>
+            <pin num="21"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="39"/>
+            <pin num="28"/>
+            <pin num="25"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="J4">
-      <value>ENCODER 3V3</value>
-      <footprint>RP1_Assembly:J4_JST_SUR_BM08B-SURS-TF_1x08-1MP_P0.80mm_Vertical</footprint>
+      <value>ENCODER 3V3 + DIRECT TMC PWM</value>
+      <footprint>Connector_JST:JST_SUR_SM10B-SURS-TF_1x10-1MP_P0.80mm_Horizontal_HandSolder</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</datasheet>
       <fields>
-        <field name="MPN">BM08B-SURS-TF(LF)(SN)</field>
-        <field name="JLCPCB">C5143489</field>
-        <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Genuine JST SUR top entry, all SMT; 3.3V logic only</field>
-        <field name="Footprint">RP1_Assembly:J4_JST_SUR_BM08B-SURS-TF_1x08-1MP_P0.80mm_Vertical</field>
-        <field name="Datasheet"/>
+        <field name="MPN">SM10B-SURS-TF(LF)(SN)</field>
+        <field name="JLCPCB"/>
+        <field name="Assembly">HAND</field>
+        <field name="Notes">JST SUR right-angle, outward toward right PCB edge; HAND; no paste; 3.3V logic only</field>
+        <field name="Footprint">Connector_JST:JST_SUR_SM10B-SURS-TF_1x10-1MP_P0.80mm_Horizontal_HandSolder</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</field>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="J4_CONNECTOR" description=""/>
-      <property name="MPN" value="BM08B-SURS-TF(LF)(SN)"/>
-      <property name="JLCPCB" value="C5143489"/>
-      <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Genuine JST SUR top entry, all SMT; 3.3V logic only"/>
+      <property name="MPN" value="SM10B-SURS-TF(LF)(SN)"/>
+      <property name="JLCPCB" value=""/>
+      <property name="Assembly" value="HAND"/>
+      <property name="Notes" value="JST SUR right-angle, outward toward right PCB edge; HAND; no paste; 3.3V logic only"/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>055f9220-8d0a-5aec-8eff-e8d758797c4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="MP"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>RP GPIO 2x10</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="R2_Schematic" part="HDR20_GPIO" description=""/>
+      <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
+      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
+      <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
+      <tstamps>a0c5b5f0-7727-59b6-a1dd-bbcecfe48ad9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="19"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="20"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R202">
       <value>4.7k/1%</value>
@@ -881,6 +1171,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>76ff4a2b-9bbf-5066-afea-026695717f04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R203">
       <value>4.7k/1%</value>
@@ -905,6 +1203,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>c2a7806b-832f-5f6a-be54-e8c7cc448586</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R204">
       <value>4.7k/1%</value>
@@ -929,6 +1235,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>95e59a94-0972-59e1-bbee-dff983ae09b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R205">
       <value>4.7k/1%</value>
@@ -953,16 +1267,24 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>fa06f231-2eda-5e02-a531-dac552999517</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="U1">
       <value>RP2354A</value>
-      <footprint>RP1_Assembly:U1_RP2354A_QFN60_RPI_R4</footprint>
+      <footprint>RP1_Assembly:U1_RP2354A_QFN60_RPI_R4_CORE_ENTRY</footprint>
       <fields>
         <field name="MPN">RP2354A</field>
         <field name="JLCPCB">C41378174</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Unrouted QSPI pins 55..59 are externally NC, not GND. EP61 is GND.</field>
-        <field name="Footprint">RP1_Assembly:U1_RP2354A_QFN60_RPI_R4</field>
+        <field name="Footprint">RP1_Assembly:U1_RP2354A_QFN60_RPI_R4_CORE_ENTRY</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -975,6 +1297,89 @@
       <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>56718262-246f-5328-a00b-dc86fb92d25c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="17"/>
+            <pin num="19"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="37"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="7"/>
+            <pin num="35"/>
+            <pin num="16"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="1"/>
+            <pin num="11"/>
+            <pin num="20"/>
+            <pin num="30"/>
+            <pin num="38"/>
+            <pin num="45"/>
+            <pin num="44"/>
+            <pin num="53"/>
+            <pin num="54"/>
+            <pin num="47"/>
+            <pin num="61"/>
+            <pin num="49"/>
+            <pin num="46"/>
+            <pin num="48"/>
+            <pin num="50"/>
+            <pin num="6"/>
+            <pin num="23"/>
+            <pin num="39"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="40"/>
+            <pin num="18"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="60"/>
+            <pin num="55"/>
+            <pin num="56"/>
+            <pin num="57"/>
+            <pin num="58"/>
+            <pin num="59"/>
+          </pins>
+        </unit>
+        <unit name="D">
+          <pins>
+            <pin num="52"/>
+            <pin num="51"/>
+            <pin num="36"/>
+          </pins>
+        </unit>
+        <unit name="E">
+          <pins>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C101">
       <value>4.7uF/6.3V/X5R</value>
@@ -999,6 +1404,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>2b02867f-2bc6-5653-8cbb-c40f7380036b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C102">
       <value>4.7uF/6.3V/X5R</value>
@@ -1023,6 +1436,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>fc784e86-4b4f-5752-bcbe-f8bc59ed2f40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C103">
       <value>4.7uF/6.3V/X5R</value>
@@ -1047,6 +1468,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>3abfe4c8-c15d-5089-852a-97447fc8befe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C110">
       <value>100nF/16V/X7R</value>
@@ -1071,6 +1500,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>d29c3608-8314-5064-94a6-955186710066</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C111">
       <value>4.7uF/6.3V/X5R</value>
@@ -1095,6 +1532,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>68063cfb-b6a9-509c-91b0-3c3e57d05a89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C112">
       <value>100nF/16V/X7R</value>
@@ -1119,6 +1564,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>50256a6d-9dd8-595d-8a4c-bcebaae6cf45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C113">
       <value>100nF/16V/X7R</value>
@@ -1143,6 +1596,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>79552831-337d-5cb1-a8eb-091ec8d6cfe9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C114">
       <value>100nF/16V/X7R</value>
@@ -1167,6 +1628,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>dcd1f6a2-5686-52a9-8ca0-77fd2540f230</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C115">
       <value>100nF/16V/X7R</value>
@@ -1191,6 +1660,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>79730fe5-7b0f-50c4-a99a-4cb8484c33a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C116">
       <value>100nF/16V/X7R</value>
@@ -1215,6 +1692,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>de063f2a-4780-563b-a17d-d6dc83da604b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C117">
       <value>100nF/16V/X7R</value>
@@ -1239,6 +1724,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>5fb5eb2f-f196-5f90-80c0-c5053504012d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C118">
       <value>100nF/16V/X7R</value>
@@ -1263,6 +1756,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>e3e8f57a-d204-5e8a-b2a3-f357cc65f761</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C119">
       <value>100nF/16V/X7R</value>
@@ -1287,6 +1788,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>c568d2d3-1627-59fe-890f-e65e51333c51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="L101">
       <value>3.3uH</value>
@@ -1294,7 +1803,7 @@
       <fields>
         <field name="MPN">AOTA-B201610S3R3-101-T</field>
         <field name="JLCPCB">C42411119</field>
-        <field name="Assembly">JLCPCB</field>
+        <field name="Assembly">DNP AT FACTORY / HAND ASSEMBLY ONLY</field>
         <field name="Notes">POLARIZED WINDING: marked pad1 to +1V1, pad2 to VREG_LX; preserve official group geometry.</field>
         <field name="Footprint">RP1_Assembly:L101_L101__Abracon_AOTA_B201610_RPI_R4</field>
         <field name="Datasheet"/>
@@ -1303,14 +1812,23 @@
       <libsource lib="R2_Schematic" part="L" description="Inductor"/>
       <property name="MPN" value="AOTA-B201610S3R3-101-T"/>
       <property name="JLCPCB" value="C42411119"/>
-      <property name="Assembly" value="JLCPCB"/>
+      <property name="Assembly" value="DNP AT FACTORY / HAND ASSEMBLY ONLY"/>
       <property name="Notes" value="POLARIZED WINDING: marked pad1 to +1V1, pad2 to VREG_LX; preserve official group geometry."/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
       <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="dnp"/>
       <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
       <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>ed191bd2-0e2b-52f9-9c74-3d311474f14b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R104">
       <value>33R/1%</value>
@@ -1335,6 +1853,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
       <tstamps>3bca6514-e6a9-59cc-ac9f-16675b8e8f4b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C104">
       <value>15pF/50V/C0G</value>
@@ -1359,6 +1885,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>15d8b55a-fb6d-5d0f-a9d8-c8d862c1488a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C105">
       <value>15pF/50V/C0G</value>
@@ -1383,6 +1917,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>f6f1afe9-e3c6-5ffc-b673-c82fe907eef1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C120">
       <value>10nF/50V/X7R</value>
@@ -1407,6 +1949,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>919d2d66-a285-532c-b6b1-55fab78ba502</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="D101">
       <value>YELLOW_GREEN</value>
@@ -1420,7 +1970,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="LED" description="Light emitting diode"/>
+      <libsource lib="R2_Schematic" part="LED_EVERLIGHT_A1_K2" description="Light emitting diode"/>
       <property name="MPN" value="16-213/G6C-AK2L2VY/3T"/>
       <property name="JLCPCB" value="C471422"/>
       <property name="Assembly" value="JLCPCB"/>
@@ -1431,6 +1981,14 @@
       <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>617e3682-c188-5285-ab87-47737de235af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="D102">
       <value>ADC negative clamp</value>
@@ -1455,8 +2013,16 @@
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>155038d0-d16e-5db0-9f57-ba3fa88a51a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
-    <comp ref="JBOOT">
+    <comp ref="JP1">
       <value>BOOTSEL</value>
       <footprint>RP1_Assembly:JBOOT_BOOT_ContactPair</footprint>
       <fields>
@@ -1478,29 +2044,46 @@
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>2556aa7c-d998-5fb5-affc-0185bfc7ee41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="Q101">
-      <value>30V N-MOS VM_SENSE isolation</value>
+      <value>60V N-MOS VM_SENSE isolation</value>
       <footprint>RP1_Assembly:Q101_SOT-323_SC-70</footprint>
       <fields>
-        <field name="MPN">NX3020NAKW,115</field>
-        <field name="JLCPCB">C454978</field>
+        <field name="MPN">BSS138PW</field>
+        <field name="JLCPCB">C5224278</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Gate directly IO supply; source ADC40/R121; drain R120/C120. Body diode points from ADC/source to raw/drain, blocking VM-first feed. 30V VDS,+/-20V VGS. IDSS max10uA@150C;RDSon max13ohm@VGS2.5V25C. Static/dynamic bounds are conditional engineering design checks, not a manufacturer guarantee for arbitrary supply short.</field>
+        <field name="Notes">Gate +3V3; source ADC40/R121; drain R120/C120. 60V VDS,+/-20V VGS. ElecSuper IDSS max100uA@125C/40V, RDSon max4.5ohm@VGS2.5V25C. JLC C5224278 indexed stock positive; actual lot/current stock and JLC orientation HOLD. Startup/shutdown/backfeed qualification required.</field>
         <field name="Footprint">RP1_Assembly:Q101_SOT-323_SC-70</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
-      <property name="MPN" value="NX3020NAKW,115"/>
-      <property name="JLCPCB" value="C454978"/>
+      <property name="MPN" value="BSS138PW"/>
+      <property name="JLCPCB" value="C5224278"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Gate directly IO supply; source ADC40/R121; drain R120/C120. Body diode points from ADC/source to raw/drain, blocking VM-first feed. 30V VDS,+/-20V VGS. IDSS max10uA@150C;RDSon max13ohm@VGS2.5V25C. Static/dynamic bounds are conditional engineering design checks, not a manufacturer guarantee for arbitrary supply short."/>
+      <property name="Notes" value="Gate +3V3; source ADC40/R121; drain R120/C120. 60V VDS,+/-20V VGS. ElecSuper IDSS max100uA@125C/40V, RDSon max4.5ohm@VGS2.5V25C. JLC C5224278 indexed stock positive; actual lot/current stock and JLC orientation HOLD. Startup/shutdown/backfeed qualification required."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>55da9e1c-5611-5a50-bca1-76a0d0fb7c5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R103">
       <value>1k/1%</value>
@@ -1525,6 +2108,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>a9d120e5-1307-5f34-86f2-3ac3f600e19f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R105">
       <value>1k/1%</value>
@@ -1549,6 +2140,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>23aba8c2-79ed-53f5-8764-8189be14efbc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R106">
       <value>10k/1%</value>
@@ -1573,6 +2172,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>18946f8f-b8e5-5c5c-aa63-a784668a6a3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R107">
       <value>10k/1%</value>
@@ -1597,37 +2204,53 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>17c0791e-21ad-53a8-9e84-fd0c78b2e6a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R120">
-      <value>220k/1%</value>
+      <value>56k/1%</value>
       <footprint>RP1_Assembly:R120_R_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">0402WGF2203TCE</field>
-        <field name="JLCPCB">C25767</field>
+        <field name="MPN">RK73H1ETTP5602F</field>
+        <field name="JLCPCB">C71703</field>
         <field name="Assembly">JLCPCB</field>
-        <field name="Notes">Changed from100k to220k. Q101 source follower isolation gives nominal VM/23. R121 remains10k on ADC/source side. Normal measurement qualification VM10.8..13.2V and+3V3&gt;=3.15V. Ignore ADC until20ms after supply stable.</field>
+        <field name="Notes">56k/1k gives nominal VM/57; +3V3&gt;=3.15V, VM&lt;=30V peak, ADC scale recalibration required. Ignore ADC until20ms after supply stable; validate power sequence.</field>
         <field name="Footprint">RP1_Assembly:R120_R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="R" description="Resistor"/>
-      <property name="MPN" value="0402WGF2203TCE"/>
-      <property name="JLCPCB" value="C25767"/>
+      <property name="MPN" value="RK73H1ETTP5602F"/>
+      <property name="JLCPCB" value="C71703"/>
       <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value="Changed from100k to220k. Q101 source follower isolation gives nominal VM/23. R121 remains10k on ADC/source side. Normal measurement qualification VM10.8..13.2V and+3V3&gt;=3.15V. Ignore ADC until20ms after supply stable."/>
+      <property name="Notes" value="56k/1k gives nominal VM/57; +3V3&gt;=3.15V, VM&lt;=30V peak, ADC scale recalibration required. Ignore ADC until20ms after supply stable; validate power sequence."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
       <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>a950c7b0-3112-530d-86d3-4e9a3f27ab49</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R121">
-      <value>10k/1%</value>
+      <value>1k/1%</value>
       <footprint>RP1_Assembly:R121_R_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">0402WGF1002TCE</field>
-        <field name="JLCPCB">C25744</field>
+        <field name="MPN">RK73H1ETTP1001F</field>
+        <field name="JLCPCB">C131360</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
         <field name="Footprint">RP1_Assembly:R121_R_0402_1005Metric</field>
@@ -1635,8 +2258,8 @@
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="R" description="Resistor"/>
-      <property name="MPN" value="0402WGF1002TCE"/>
-      <property name="JLCPCB" value="C25744"/>
+      <property name="MPN" value="RK73H1ETTP1001F"/>
+      <property name="JLCPCB" value="C131360"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
@@ -1645,6 +2268,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>8caf9f39-af8f-51cc-ace8-0a868460a064</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R122">
       <value>1k/1%</value>
@@ -1669,6 +2300,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>265fcd3e-8e8a-5770-b5e2-9bf41b2389ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="TP1">
       <value>SWCLK</value>
@@ -1692,6 +2331,13 @@
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>a998ee93-ad27-592b-b864-7a121430e220</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="TP2">
       <value>SWDIO</value>
@@ -1715,6 +2361,13 @@
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>c9a89f53-e777-5e9b-87b8-21cb7364fd3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="TP3">
       <value>GND</value>
@@ -1738,6 +2391,13 @@
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>4a542626-0517-53bb-adce-55a6ef2ac80f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="TP4">
       <value>RUN</value>
@@ -1761,6 +2421,13 @@
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>fa723f99-b631-5fc8-99a3-7a30fd5d4b66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="Y101">
       <value>12MHz</value>
@@ -1785,6 +2452,16 @@
       <property name="ki_fp_filters" value="Crystal*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>df27363a-335d-56a9-ac2a-8ebbb710d4f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="J1">
       <value>USB4110-GF-A</value>
@@ -1792,7 +2469,7 @@
       <fields>
         <field name="MPN">USB4110-GF-A</field>
         <field name="JLCPCB">C5143397</field>
-        <field name="Assembly">JLCPCB</field>
+        <field name="Assembly">DNP AT FACTORY / HAND ASSEMBLY ONLY</field>
         <field name="Notes">GCT nominal pad centres and dimensions retained; hole-facing GND pad corners locally chamfered 0.24 mm; minimum nominal NPTH-to-Cu 0.234 mm.</field>
         <field name="Footprint">RP1_Assembly:J1_J1__USB4110_R2_NPTHClearance</field>
         <field name="Datasheet"/>
@@ -1801,12 +2478,36 @@
       <libsource lib="R2_Schematic" part="J1_CONNECTOR" description=""/>
       <property name="MPN" value="USB4110-GF-A"/>
       <property name="JLCPCB" value="C5143397"/>
-      <property name="Assembly" value="JLCPCB"/>
+      <property name="Assembly" value="DNP AT FACTORY / HAND ASSEMBLY ONLY"/>
       <property name="Notes" value="GCT nominal pad centres and dimensions retained; hole-facing GND pad corners locally chamfered 0.24 mm; minimum nominal NPTH-to-Cu 0.234 mm."/>
       <property name="Sheetname" value="7  USB-C interface"/>
       <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="dnp"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>e3ac3755-e42f-5f5d-b157-8e7d211ed365</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A8"/>
+            <pin num="B8"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="S1"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R101">
       <value>27R/1%</value>
@@ -1831,6 +2532,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>156e7844-10d9-5ae4-b24f-f0a0f43ce1d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R102">
       <value>27R/1%</value>
@@ -1855,6 +2564,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>aab5414b-7041-5f12-96aa-1d20b367c016</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R108">
       <value>5.1k/1%</value>
@@ -1879,6 +2596,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>077cf7a2-ee0b-5697-b097-6b0e0422fae4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R109">
       <value>5.1k/1%</value>
@@ -1903,6 +2628,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>2dd80af4-6b3f-5ad4-81dc-ea118f18bc7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R112">
       <value>100k/1%</value>
@@ -1927,6 +2660,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>ea21347b-9df1-51f5-a44c-e937289e99f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R113">
       <value>100k/1%</value>
@@ -1951,6 +2692,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>cef07919-7ae4-535b-8a27-d16b4ab55c77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="U6">
       <value>TPD2EUSB30ADRTR</value>
@@ -1973,6 +2722,15 @@
       <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>b41a9493-9343-542f-8310-79e5f1c9222e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="C401">
       <value>100nF/16V/X7R</value>
@@ -1997,6 +2755,14 @@
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>c8db1a92-6e5b-542c-a49d-61b6f706ff4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="D401">
       <value>SM712.TCT</value>
@@ -2019,28 +2785,48 @@
       <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>c8b5cb35-f806-57a3-87cc-3c129a6db535</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="J5">
       <value>RS485</value>
-      <footprint>RP1_Assembly:J5_JST_SUR_BM03B-SURS-TF_1x03-1MP_P0.80mm_Vertical</footprint>
+      <footprint>Connector_JST:JST_SUR_SM03B-SURS-TF_1x03-1MP_P0.80mm_Horizontal_HandSolder</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</datasheet>
       <fields>
-        <field name="MPN">BM03B-SURS-TF(LF)(SN)</field>
-        <field name="JLCPCB">C594379</field>
-        <field name="Assembly">JLCPCB</field>
-        <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:J5_JST_SUR_BM03B-SURS-TF_1x03-1MP_P0.80mm_Vertical</field>
-        <field name="Datasheet"/>
+        <field name="MPN">SM03B-SURS-TF(LF)(SN)</field>
+        <field name="JLCPCB"/>
+        <field name="Assembly">HAND</field>
+        <field name="Notes">JST SUR right-angle, outward toward right PCB edge; HAND; no paste</field>
+        <field name="Footprint">Connector_JST:JST_SUR_SM03B-SURS-TF_1x03-1MP_P0.80mm_Horizontal_HandSolder</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</field>
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="J5_CONNECTOR" description=""/>
-      <property name="MPN" value="BM03B-SURS-TF(LF)(SN)"/>
-      <property name="JLCPCB" value="C594379"/>
-      <property name="Assembly" value="JLCPCB"/>
-      <property name="Notes" value=""/>
+      <property name="MPN" value="SM03B-SURS-TF(LF)(SN)"/>
+      <property name="JLCPCB" value=""/>
+      <property name="Assembly" value="HAND"/>
+      <property name="Notes" value="JST SUR right-angle, outward toward right PCB edge; HAND; no paste"/>
       <property name="Sheetname" value="8  RS-485 interface"/>
       <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>b8bda4be-290e-5213-a509-a04d350d4ef9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R401">
       <value>10k</value>
@@ -2065,6 +2851,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>018aea3f-69bd-53e6-bcd9-644c6f3de751</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R402">
       <value>120R/0.25W</value>
@@ -2089,6 +2883,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>6d3aeb09-4b31-5f75-9adb-5b3770abbdd7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="R403">
       <value>0R/DNP</value>
@@ -2114,6 +2916,14 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>770d8c53-8c0e-57df-8957-3b6303063f6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
     <comp ref="U5">
       <value>SP3485EN-L/TR</value>
@@ -2136,12 +2946,25 @@
       <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>30317a1b-5088-5bd1-9eb8-016956e6e74c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
     </comp>
   </components>
   <libparts>
     <libpart lib="R2_Schematic" part="C">
       <description>Unpolarized capacitor</description>
-      <docs>~</docs>
       <footprints>
         <fp>C_*</fp>
       </footprints>
@@ -2149,7 +2972,7 @@
         <field name="Reference">C</field>
         <field name="Value">C</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Unpolarized capacitor</field>
       </fields>
       <pins>
@@ -2159,7 +2982,6 @@
     </libpart>
     <libpart lib="R2_Schematic" part="Crystal_GND24">
       <description>Four pin crystal, GND on pins 2 and 4</description>
-      <docs>~</docs>
       <footprints>
         <fp>Crystal*</fp>
       </footprints>
@@ -2167,7 +2989,7 @@
         <field name="Reference">Y</field>
         <field name="Value">Crystal_GND24</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Four pin crystal, GND on pins 2 and 4</field>
       </fields>
       <pins>
@@ -2193,7 +3015,6 @@
     </libpart>
     <libpart lib="R2_Schematic" part="D_Schottky">
       <description>Schottky diode</description>
-      <docs>~</docs>
       <footprints>
         <fp>TO-???*</fp>
         <fp>*_Diode_*</fp>
@@ -2204,7 +3025,7 @@
         <field name="Reference">D</field>
         <field name="Value">D_Schottky</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Schottky diode</field>
       </fields>
       <pins>
@@ -2214,7 +3035,6 @@
     </libpart>
     <libpart lib="R2_Schematic" part="D_TVS">
       <description>Bidirectional transient-voltage-suppression diode</description>
-      <docs>~</docs>
       <footprints>
         <fp>TO-???*</fp>
         <fp>*_Diode_*</fp>
@@ -2225,7 +3045,7 @@
         <field name="Reference">D</field>
         <field name="Value">D_TVS</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Bidirectional transient-voltage-suppression diode</field>
       </fields>
       <pins>
@@ -2235,7 +3055,6 @@
     </libpart>
     <libpart lib="R2_Schematic" part="D_Zener">
       <description>Zener diode</description>
-      <docs>~</docs>
       <footprints>
         <fp>TO-???*</fp>
         <fp>*_Diode_*</fp>
@@ -2246,12 +3065,43 @@
         <field name="Reference">D</field>
         <field name="Value">D_Zener</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Zener diode</field>
       </fields>
       <pins>
         <pin num="1" name="K" type="passive"/>
         <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="R2_Schematic" part="HDR20_GPIO">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">RP_GPIO_2x10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GPIO29" type="passive"/>
+        <pin num="3" name="GPIO28" type="passive"/>
+        <pin num="4" name="GPIO27" type="passive"/>
+        <pin num="5" name="GPIO25" type="passive"/>
+        <pin num="6" name="GPIO19" type="passive"/>
+        <pin num="7" name="GPIO18" type="passive"/>
+        <pin num="8" name="GPIO17" type="passive"/>
+        <pin num="9" name="GPIO16" type="passive"/>
+        <pin num="10" name="GPIO15" type="passive"/>
+        <pin num="11" name="GPIO13" type="passive"/>
+        <pin num="12" name="GPIO10" type="passive"/>
+        <pin num="13" name="GPIO9" type="passive"/>
+        <pin num="14" name="GPIO8" type="passive"/>
+        <pin num="15" name="GPIO3" type="passive"/>
+        <pin num="16" name="GPIO2" type="passive"/>
+        <pin num="17" name="GPIO1" type="passive"/>
+        <pin num="18" name="GPIO0" type="passive"/>
+        <pin num="19" name="+3V3" type="passive"/>
+        <pin num="20" name="GND" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="R2_Schematic" part="J1_CONNECTOR">
@@ -2326,6 +3176,8 @@
         <pin num="6" name="HALL_V" type="passive"/>
         <pin num="7" name="ENC_N" type="passive"/>
         <pin num="8" name="HALL_W" type="passive"/>
+        <pin num="9" name="PWM_IN" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
         <pin num="MP" name="SHIELD" type="passive"/>
       </pins>
     </libpart>
@@ -2359,7 +3211,6 @@
     </libpart>
     <libpart lib="R2_Schematic" part="L">
       <description>Inductor</description>
-      <docs>~</docs>
       <footprints>
         <fp>Choke_*</fp>
         <fp>*Coil*</fp>
@@ -2370,7 +3221,7 @@
         <field name="Reference">L</field>
         <field name="Value">L</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Inductor</field>
       </fields>
       <pins>
@@ -2378,9 +3229,8 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="LED">
+    <libpart lib="R2_Schematic" part="LED_EVERLIGHT_A1_K2">
       <description>Light emitting diode</description>
-      <docs>~</docs>
       <footprints>
         <fp>LED*</fp>
         <fp>LED_SMD:*</fp>
@@ -2390,19 +3240,19 @@
         <field name="Reference">D</field>
         <field name="Value">LED</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Light emitting diode</field>
-        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Sim.Pins">1=A 2=K</field>
       </fields>
       <pins>
-        <pin num="1" name="K" type="passive"/>
-        <pin num="2" name="A" type="passive"/>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="Q301_DEVICE">
+    <libpart lib="R2_Schematic" part="Q301_AON2260_DEVICE">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">Q301_DEVICE</field>
+        <field name="Value">Q301_AON2260_DEVICE</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2414,16 +3264,17 @@
         <pin num="4" name="S" type="passive"/>
         <pin num="5" name="D" type="passive"/>
         <pin num="6" name="D" type="passive"/>
+        <pin num="7" name="D" type="passive"/>
+        <pin num="8" name="S" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="R2_Schematic" part="Q_NMOS_GSD">
       <description>N-MOSFET transistor, gate/source/drain</description>
-      <docs>~</docs>
       <fields>
         <field name="Reference">Q</field>
         <field name="Value">Q_NMOS_GSD</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">N-MOSFET transistor, gate/source/drain</field>
       </fields>
       <pins>
@@ -2434,7 +3285,6 @@
     </libpart>
     <libpart lib="R2_Schematic" part="R">
       <description>Resistor</description>
-      <docs>~</docs>
       <footprints>
         <fp>R_*</fp>
       </footprints>
@@ -2442,7 +3292,7 @@
         <field name="Reference">R</field>
         <field name="Value">R</field>
         <field name="Footprint"/>
-        <field name="Datasheet">~</field>
+        <field name="Datasheet"/>
         <field name="Description">Resistor</field>
       </fields>
       <pins>
@@ -2620,21 +3470,26 @@
         <pin num="1" name="RUN" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="U3_DEVICE">
+    <libpart lib="R2_Schematic" part="TPSM365R6V3">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">U3_DEVICE</field>
+        <field name="Value">TPSM365R6V3</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="FB" type="input"/>
+        <pin num="1" name="PGOOD" type="open_collector"/>
         <pin num="2" name="EN" type="input"/>
         <pin num="3" name="VIN" type="power_in"/>
-        <pin num="4" name="GND" type="power_in"/>
-        <pin num="5" name="SW" type="power_out"/>
-        <pin num="6" name="BST" type="passive"/>
+        <pin num="4" name="VOUT" type="power_out"/>
+        <pin num="5" name="SW" type="passive"/>
+        <pin num="6" name="SW" type="passive"/>
+        <pin num="7" name="BOOT" type="passive"/>
+        <pin num="8" name="VCC" type="power_out"/>
+        <pin num="9" name="BIAS" type="power_in"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="MODE/SYNC" type="input"/>
       </pins>
     </libpart>
     <libpart lib="R2_Schematic" part="U5_DEVICE">
@@ -2690,22 +3545,22 @@
   </libparts>
   <libraries>
     <library logical="R2_Schematic">
-      <uri>/tmp/tmc6460_wired_schematic_8u1ieruy/R2_Schematic.kicad_sym</uri>
+      <uri>${KIPRJMOD}/R2_Schematic.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
-    <net code="1" name="+1V1" class="Default">
+    <net code="1" name="+1V1" class="PowerLogic,Default">
       <node ref="C102" pin="1" pintype="passive"/>
       <node ref="C110" pin="1" pintype="passive"/>
       <node ref="C111" pin="1" pintype="passive"/>
       <node ref="C112" pin="1" pintype="passive"/>
-      <node ref="L101" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U1" pin="23" pinfunction="DVDD" pintype="power_in"/>
-      <node ref="U1" pin="39" pinfunction="DVDD" pintype="power_in"/>
-      <node ref="U1" pin="50" pinfunction="VREG_FB" pintype="passive"/>
-      <node ref="U1" pin="6" pinfunction="DVDD" pintype="power_in"/>
+      <node ref="L101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="DVDD_23" pintype="power_in"/>
+      <node ref="U1" pin="39" pinfunction="DVDD_39" pintype="power_in"/>
+      <node ref="U1" pin="50" pinfunction="VREG_FB_50" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="DVDD_6" pintype="power_in"/>
     </net>
-    <net code="2" name="+3V3" class="Default">
+    <net code="2" name="+3V3" class="PowerLogic,Default">
       <node ref="C101" pin="1" pintype="passive"/>
       <node ref="C113" pin="1" pintype="passive"/>
       <node ref="C114" pin="1" pintype="passive"/>
@@ -2718,278 +3573,338 @@
       <node ref="C203" pin="1" pintype="passive"/>
       <node ref="C302" pin="1" pintype="passive"/>
       <node ref="C303" pin="1" pintype="passive"/>
-      <node ref="C307" pin="1" pintype="passive"/>
+      <node ref="C310" pin="1" pintype="passive"/>
       <node ref="C401" pin="1" pintype="passive"/>
-      <node ref="J4" pin="1" pinfunction="3V3" pintype="passive"/>
-      <node ref="L301" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="Q101" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="J4" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J6" pin="19" pinfunction="+3V3_19" pintype="passive"/>
+      <node ref="Q101" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R104" pin="1" pintype="passive"/>
       <node ref="R106" pin="1" pintype="passive"/>
       <node ref="R107" pin="1" pintype="passive"/>
       <node ref="R202" pin="1" pintype="passive"/>
       <node ref="R203" pin="1" pintype="passive"/>
       <node ref="R205" pin="1" pintype="passive"/>
-      <node ref="R301" pin="1" pintype="passive"/>
-      <node ref="U1" pin="1" pinfunction="IOVDD" pintype="power_in"/>
-      <node ref="U1" pin="11" pinfunction="IOVDD" pintype="power_in"/>
-      <node ref="U1" pin="20" pinfunction="IOVDD" pintype="power_in"/>
-      <node ref="U1" pin="30" pinfunction="IOVDD" pintype="power_in"/>
-      <node ref="U1" pin="38" pinfunction="IOVDD" pintype="power_in"/>
-      <node ref="U1" pin="44" pinfunction="ADC_AVDD" pintype="power_in"/>
-      <node ref="U1" pin="45" pinfunction="IOVDD" pintype="power_in"/>
-      <node ref="U1" pin="49" pinfunction="VREG_VIN" pintype="power_in"/>
-      <node ref="U1" pin="53" pinfunction="USB_OTP_VDD" pintype="power_in"/>
-      <node ref="U1" pin="54" pinfunction="QSPI_IOVDD" pintype="power_in"/>
-      <node ref="U2" pin="20" pinfunction="VCC_IOF" pintype="power_in"/>
-      <node ref="U2" pin="4" pinfunction="VCC_IO" pintype="power_in"/>
-      <node ref="U2" pin="9" pinfunction="UART_RXD" pintype="input"/>
-      <node ref="U5" pin="8" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U1" pin="1" pinfunction="IOVDD_1" pintype="power_in"/>
+      <node ref="U1" pin="11" pinfunction="IOVDD_11" pintype="power_in"/>
+      <node ref="U1" pin="20" pinfunction="IOVDD_20" pintype="power_in"/>
+      <node ref="U1" pin="30" pinfunction="IOVDD_30" pintype="power_in"/>
+      <node ref="U1" pin="38" pinfunction="IOVDD_38" pintype="power_in"/>
+      <node ref="U1" pin="44" pinfunction="ADC_AVDD_44" pintype="power_in"/>
+      <node ref="U1" pin="45" pinfunction="IOVDD_45" pintype="power_in"/>
+      <node ref="U1" pin="49" pinfunction="VREG_VIN_49" pintype="power_in"/>
+      <node ref="U1" pin="53" pinfunction="USB_OTP_VDD_53" pintype="power_in"/>
+      <node ref="U1" pin="54" pinfunction="QSPI_IOVDD_54" pintype="power_in"/>
+      <node ref="U2" pin="20" pinfunction="VCC_IOF_20" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="VCC_IO_4" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="UART_RXD_9" pintype="input"/>
+      <node ref="U3" pin="4" pinfunction="VOUT_4" pintype="power_out"/>
+      <node ref="U3" pin="9" pinfunction="BIAS_9" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="VCC_8" pintype="power_in"/>
     </net>
-    <net code="3" name="/2  Power input and 3.3 V buck/BUCK_BST" class="Default">
-      <node ref="C304" pin="1" pintype="passive"/>
-      <node ref="U3" pin="6" pinfunction="BST" pintype="passive"/>
+    <net code="3" name="/2  Power input and 3.3 V buck/BUCK_VCC" class="Default">
+      <node ref="C311" pin="1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="VCC_8" pintype="power_out"/>
     </net>
-    <net code="4" name="/2  Power input and 3.3 V buck/BUCK_FB" class="Default">
-      <node ref="C307" pin="2" pintype="passive"/>
-      <node ref="R301" pin="2" pintype="passive"/>
-      <node ref="R302" pin="1" pintype="passive"/>
-      <node ref="U3" pin="1" pinfunction="FB" pintype="input"/>
+    <net code="4" name="/2  Power input and 3.3 V buck/USB_IDEAL_GATE" class="Default">
+      <node ref="Q301" pin="3" pinfunction="G_3" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="GATE_5" pintype="output"/>
     </net>
-    <net code="5" name="/2  Power input and 3.3 V buck/BUCK_SW" class="Default">
-      <node ref="C304" pin="2" pintype="passive"/>
-      <node ref="L301" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U3" pin="5" pinfunction="SW" pintype="power_out"/>
-    </net>
-    <net code="6" name="/2  Power input and 3.3 V buck/USB_IDEAL_GATE" class="Default">
-      <node ref="Q301" pin="3" pinfunction="G" pintype="input"/>
-      <node ref="U7" pin="5" pinfunction="GATE" pintype="output"/>
-    </net>
-    <net code="7" name="/2  Power input and 3.3 V buck/USB_IDEAL_VCAP" class="Default">
+    <net code="5" name="/2  Power input and 3.3 V buck/USB_IDEAL_VCAP" class="Default">
       <node ref="C309" pin="1" pintype="passive"/>
-      <node ref="U7" pin="1" pinfunction="VCAP" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="VCAP_1" pintype="passive"/>
     </net>
-    <net code="8" name="/3  TMC6460 power stage and motor/CPI" class="Default">
+    <net code="6" name="/3  TMC6460 power stage and motor/CPI" class="Default">
       <node ref="C209" pin="2" pintype="passive"/>
-      <node ref="U2" pin="33" pinfunction="CPI" pintype="output"/>
+      <node ref="U2" pin="33" pinfunction="CPI_33" pintype="output"/>
     </net>
-    <net code="9" name="/3  TMC6460 power stage and motor/CPO" class="Default">
+    <net code="7" name="/3  TMC6460 power stage and motor/CPO" class="Default">
       <node ref="C209" pin="1" pintype="passive"/>
-      <node ref="U2" pin="32" pinfunction="CPO" pintype="output"/>
+      <node ref="U2" pin="32" pinfunction="CPO_32" pintype="output"/>
     </net>
-    <net code="10" name="/3  TMC6460 power stage and motor/IREF" class="Default">
+    <net code="8" name="/3  TMC6460 power stage and motor/IREF" class="Default">
       <node ref="R201" pin="1" pintype="passive"/>
-      <node ref="U2" pin="3" pinfunction="IREF" pintype="input"/>
+      <node ref="U2" pin="3" pinfunction="IREF_3" pintype="input"/>
     </net>
-    <net code="11" name="/3  TMC6460 power stage and motor/MOTOR_U" class="Default">
-      <node ref="J3" pin="1" pinfunction="U" pintype="passive"/>
-      <node ref="U2" pin="28" pinfunction="OUT1" pintype="output"/>
+    <net code="9" name="/3  TMC6460 power stage and motor/MOTOR_U" class="Default">
+      <node ref="J3" pin="1" pinfunction="U_1" pintype="passive"/>
+      <node ref="U2" pin="28" pinfunction="OUT1_28" pintype="output"/>
     </net>
-    <net code="12" name="/3  TMC6460 power stage and motor/MOTOR_V" class="Default">
-      <node ref="J3" pin="2" pinfunction="V" pintype="passive"/>
-      <node ref="U2" pin="25" pinfunction="OUT2" pintype="output"/>
+    <net code="10" name="/3  TMC6460 power stage and motor/MOTOR_V" class="Default">
+      <node ref="J3" pin="2" pinfunction="V_2" pintype="passive"/>
+      <node ref="U2" pin="25" pinfunction="OUT2_25" pintype="output"/>
     </net>
-    <net code="13" name="/3  TMC6460 power stage and motor/MOTOR_W" class="Default">
-      <node ref="J3" pin="3" pinfunction="W" pintype="passive"/>
-      <node ref="U2" pin="22" pinfunction="OUT3" pintype="output"/>
+    <net code="11" name="/3  TMC6460 power stage and motor/MOTOR_W" class="Default">
+      <node ref="J3" pin="3" pinfunction="W_3" pintype="passive"/>
+      <node ref="U2" pin="22" pinfunction="OUT3_22" pintype="output"/>
     </net>
-    <net code="14" name="/3  TMC6460 power stage and motor/TMC_1V8" class="Default">
+    <net code="12" name="/3  TMC6460 power stage and motor/TMC_1V8" class="Default">
       <node ref="C202" pin="1" pintype="passive"/>
-      <node ref="U2" pin="5" pinfunction="VDD1V8" pintype="power_out"/>
+      <node ref="U2" pin="5" pinfunction="VDD1V8_5" pintype="power_out"/>
     </net>
-    <net code="15" name="/3  TMC6460 power stage and motor/VCP" class="Default">
+    <net code="13" name="/3  TMC6460 power stage and motor/VCP" class="Default">
       <node ref="C208" pin="1" pintype="passive"/>
-      <node ref="U2" pin="31" pinfunction="VCP" pintype="power_out"/>
+      <node ref="U2" pin="31" pinfunction="VCP_31" pintype="power_out"/>
     </net>
-    <net code="16" name="/4  RP2354A to TMC6460 / encoder/ENC_A" class="Default">
-      <node ref="J4" pin="3" pinfunction="ENC_A" pintype="passive"/>
-      <node ref="U2" pin="14" pinfunction="ENC_A" pintype="bidirectional"/>
+    <net code="14" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO0" class="Default">
+      <node ref="J6" pin="18" pinfunction="GPIO0_18" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GPIO0_2" pintype="bidirectional"/>
     </net>
-    <net code="17" name="/4  RP2354A to TMC6460 / encoder/ENC_B" class="Default">
-      <node ref="J4" pin="5" pinfunction="ENC_B" pintype="passive"/>
-      <node ref="U2" pin="15" pinfunction="ENC_B" pintype="bidirectional"/>
+    <net code="15" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO1" class="Default">
+      <node ref="J6" pin="17" pinfunction="GPIO1_17" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="GPIO1_3" pintype="bidirectional"/>
     </net>
-    <net code="18" name="/4  RP2354A to TMC6460 / encoder/ENC_N" class="Default">
-      <node ref="J4" pin="7" pinfunction="ENC_N" pintype="passive"/>
-      <node ref="U2" pin="16" pinfunction="ENC_N" pintype="bidirectional"/>
+    <net code="16" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO2" class="Default">
+      <node ref="J6" pin="16" pinfunction="GPIO2_16" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GPIO2_4" pintype="bidirectional"/>
     </net>
-    <net code="19" name="/4  RP2354A to TMC6460 / encoder/HALL_U" class="Default">
-      <node ref="J4" pin="4" pinfunction="HALL_U" pintype="passive"/>
-      <node ref="U2" pin="17" pinfunction="HALL_U" pintype="bidirectional"/>
+    <net code="17" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO3" class="Default">
+      <node ref="J6" pin="15" pinfunction="GPIO3_15" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="GPIO3_5" pintype="bidirectional"/>
     </net>
-    <net code="20" name="/4  RP2354A to TMC6460 / encoder/HALL_V" class="Default">
-      <node ref="J4" pin="6" pinfunction="HALL_V" pintype="passive"/>
-      <node ref="U2" pin="18" pinfunction="HALL_V" pintype="bidirectional"/>
+    <net code="18" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO8" class="Default">
+      <node ref="J6" pin="14" pinfunction="GPIO8_14" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="GPIO8_12" pintype="bidirectional"/>
     </net>
-    <net code="21" name="/4  RP2354A to TMC6460 / encoder/HALL_W" class="Default">
-      <node ref="J4" pin="8" pinfunction="HALL_W" pintype="passive"/>
-      <node ref="U2" pin="19" pinfunction="HALL_W" pintype="bidirectional"/>
+    <net code="19" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO9" class="Default">
+      <node ref="J6" pin="13" pinfunction="GPIO9_13" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GPIO9_13" pintype="bidirectional"/>
     </net>
-    <net code="22" name="/4  RP2354A to TMC6460 / encoder/TMC_CSN" class="Default">
+    <net code="20" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO10" class="Default">
+      <node ref="J6" pin="12" pinfunction="GPIO10_12" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GPIO10_14" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO13" class="Default">
+      <node ref="J6" pin="11" pinfunction="GPIO13_11" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="GPIO13_17" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO15" class="Default">
+      <node ref="J6" pin="10" pinfunction="GPIO15_10" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="GPIO15_19" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO16" class="Default">
+      <node ref="J6" pin="9" pinfunction="GPIO16_9" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="GPIO16_27" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO17" class="Default">
+      <node ref="J6" pin="8" pinfunction="GPIO17_8" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="GPIO17_28" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO18" class="Default">
+      <node ref="J6" pin="7" pinfunction="GPIO18_7" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="GPIO18_29" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO19" class="Default">
+      <node ref="J6" pin="6" pinfunction="GPIO19_6" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="GPIO19_31" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO25" class="Default">
+      <node ref="J6" pin="5" pinfunction="GPIO25_5" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="GPIO25_37" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO27" class="Default">
+      <node ref="J6" pin="4" pinfunction="GPIO27_4" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="GPIO27_ADC1_41" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO28" class="Default">
+      <node ref="J6" pin="3" pinfunction="GPIO28_3" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="GPIO28_ADC2_42" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/4  RP2354A to TMC6460 / encoder/AUX_GPIO29" class="Default">
+      <node ref="J6" pin="2" pinfunction="GPIO29_2" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="GPIO29_ADC3_43" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/4  RP2354A to TMC6460 / encoder/ENC_A" class="Default">
+      <node ref="J4" pin="3" pinfunction="ENC_A_3" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="ENC_A_14" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/4  RP2354A to TMC6460 / encoder/ENC_B" class="Default">
+      <node ref="J4" pin="5" pinfunction="ENC_B_5" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="ENC_B_15" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="/4  RP2354A to TMC6460 / encoder/ENC_N" class="Default">
+      <node ref="J4" pin="7" pinfunction="ENC_N_7" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="ENC_N_16" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/4  RP2354A to TMC6460 / encoder/HALL_U" class="Default">
+      <node ref="J4" pin="4" pinfunction="HALL_U_4" pintype="passive"/>
+      <node ref="U2" pin="17" pinfunction="HALL_U_17" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/4  RP2354A to TMC6460 / encoder/HALL_V" class="Default">
+      <node ref="J4" pin="6" pinfunction="HALL_V_6" pintype="passive"/>
+      <node ref="U2" pin="18" pinfunction="HALL_V_18" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="/4  RP2354A to TMC6460 / encoder/HALL_W" class="Default">
+      <node ref="J4" pin="8" pinfunction="HALL_W_8" pintype="passive"/>
+      <node ref="U2" pin="19" pinfunction="HALL_W_19" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/4  RP2354A to TMC6460 / encoder/TMC_CSN" class="Default">
       <node ref="R202" pin="2" pintype="passive"/>
-      <node ref="U1" pin="8" pinfunction="GPIO5" pintype="bidirectional"/>
-      <node ref="U2" pin="1" pinfunction="CSN" pintype="input"/>
+      <node ref="U1" pin="8" pinfunction="GPIO5_8" pintype="bidirectional"/>
+      <node ref="U2" pin="1" pinfunction="CSN_1" pintype="input"/>
     </net>
-    <net code="23" name="/4  RP2354A to TMC6460 / encoder/TMC_EN" class="Default">
+    <net code="38" name="/4  RP2354A to TMC6460 / encoder/TMC_EN" class="Default">
       <node ref="R204" pin="1" pintype="passive"/>
-      <node ref="U1" pin="16" pinfunction="GPIO12" pintype="bidirectional"/>
-      <node ref="U2" pin="34" pinfunction="DRV_EN" pintype="input"/>
+      <node ref="U1" pin="16" pinfunction="GPIO12_16" pintype="bidirectional"/>
+      <node ref="U2" pin="34" pinfunction="DRV_EN_34" pintype="input"/>
     </net>
-    <net code="24" name="/4  RP2354A to TMC6460 / encoder/TMC_SCLK" class="Default">
-      <node ref="U1" pin="9" pinfunction="GPIO6" pintype="bidirectional"/>
-      <node ref="U2" pin="36" pinfunction="SCK" pintype="input"/>
+    <net code="39" name="/4  RP2354A to TMC6460 / encoder/TMC_SCLK" class="Default">
+      <node ref="U1" pin="9" pinfunction="GPIO6_9" pintype="bidirectional"/>
+      <node ref="U2" pin="36" pinfunction="SCK_36" pintype="input"/>
     </net>
-    <net code="25" name="/4  RP2354A to TMC6460 / encoder/TMC_SDI" class="Default">
-      <node ref="U1" pin="10" pinfunction="GPIO7" pintype="bidirectional"/>
-      <node ref="U2" pin="37" pinfunction="SDI" pintype="input"/>
+    <net code="40" name="/4  RP2354A to TMC6460 / encoder/TMC_SDI" class="Default">
+      <node ref="U1" pin="10" pinfunction="GPIO7_10" pintype="bidirectional"/>
+      <node ref="U2" pin="37" pinfunction="SDI_37" pintype="input"/>
     </net>
-    <net code="26" name="/4  RP2354A to TMC6460 / encoder/TMC_SDO" class="Default">
-      <node ref="U1" pin="7" pinfunction="GPIO4" pintype="bidirectional"/>
-      <node ref="U2" pin="38" pinfunction="SDO" pintype="tri_state"/>
+    <net code="41" name="/4  RP2354A to TMC6460 / encoder/TMC_SDO" class="Default">
+      <node ref="U1" pin="7" pinfunction="GPIO4_7" pintype="bidirectional"/>
+      <node ref="U2" pin="38" pinfunction="SDO_38" pintype="tri_state"/>
     </net>
-    <net code="27" name="/4  RP2354A to TMC6460 / encoder/TMC_SLEEPN" class="Default">
+    <net code="42" name="/4  RP2354A to TMC6460 / encoder/TMC_SLEEPN" class="Default">
       <node ref="R203" pin="2" pintype="passive"/>
-      <node ref="U1" pin="35" pinfunction="GPIO23" pintype="bidirectional"/>
-      <node ref="U2" pin="2" pinfunction="SLEEPN" pintype="input"/>
+      <node ref="U1" pin="35" pinfunction="GPIO23_35" pintype="bidirectional"/>
+      <node ref="U2" pin="2" pinfunction="SLEEPN_2" pintype="input"/>
     </net>
-    <net code="28" name="/4  RP2354A to TMC6460 / encoder/TMC_nFAULT" class="Default">
+    <net code="43" name="/4  RP2354A to TMC6460 / encoder/TMC_nFAULT" class="Default">
       <node ref="R205" pin="2" pintype="passive"/>
-      <node ref="U1" pin="15" pinfunction="GPIO11" pintype="bidirectional"/>
-      <node ref="U2" pin="35" pinfunction="FAULTN" pintype="open_collector"/>
+      <node ref="U1" pin="15" pinfunction="GPIO11_15" pintype="bidirectional"/>
+      <node ref="U2" pin="35" pinfunction="FAULTN_35" pintype="open_collector"/>
     </net>
-    <net code="29" name="/5  RP2354A supplies and internal regulator/VREG_LX" class="Default">
-      <node ref="L101" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="U1" pin="48" pinfunction="VREG_LX" pintype="power_out"/>
+    <net code="44" name="/5  RP2354A supplies and internal regulator/VREG_LX" class="Default">
+      <node ref="L101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="VREG_LX_48" pintype="power_out"/>
     </net>
-    <net code="30" name="/6  RP2354A clock / boot / debug / analog/BOOTSEL_PAD" class="Default">
-      <node ref="JBOOT" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="45" name="/6  RP2354A clock / boot / debug / analog/BOOTSEL_PAD" class="Default">
+      <node ref="JP1" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R105" pin="2" pintype="passive"/>
     </net>
-    <net code="31" name="/6  RP2354A clock / boot / debug / analog/LED_A" class="Default">
-      <node ref="D101" pin="2" pinfunction="A" pintype="passive"/>
+    <net code="46" name="/6  RP2354A clock / boot / debug / analog/LED_A" class="Default">
+      <node ref="D101" pin="1" pinfunction="A_1" pintype="passive"/>
       <node ref="R122" pin="2" pintype="passive"/>
     </net>
-    <net code="32" name="/6  RP2354A clock / boot / debug / analog/RP_QSPI_CSN" class="Default">
+    <net code="47" name="/6  RP2354A clock / boot / debug / analog/RP_QSPI_CSN" class="Default">
       <node ref="R105" pin="1" pintype="passive"/>
       <node ref="R107" pin="2" pintype="passive"/>
-      <node ref="U1" pin="60" pinfunction="QSPI_~{SS}" pintype="bidirectional"/>
+      <node ref="U1" pin="60" pinfunction="QSPI_~{SS}_60" pintype="bidirectional"/>
     </net>
-    <net code="33" name="/6  RP2354A clock / boot / debug / analog/RUN" class="Default">
+    <net code="48" name="/6  RP2354A clock / boot / debug / analog/RUN" class="Default">
       <node ref="R106" pin="2" pintype="passive"/>
-      <node ref="TP4" pin="1" pinfunction="RUN" pintype="passive"/>
-      <node ref="U1" pin="26" pinfunction="RUN" pintype="input"/>
+      <node ref="TP4" pin="1" pinfunction="RUN_1" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="RUN_26" pintype="input"/>
     </net>
-    <net code="34" name="/6  RP2354A clock / boot / debug / analog/STATUS_LED" class="Default">
+    <net code="49" name="/6  RP2354A clock / boot / debug / analog/STATUS_LED" class="Default">
       <node ref="R122" pin="1" pintype="passive"/>
-      <node ref="U1" pin="18" pinfunction="GPIO14" pintype="bidirectional"/>
+      <node ref="U1" pin="18" pinfunction="GPIO14_18" pintype="bidirectional"/>
     </net>
-    <net code="35" name="/6  RP2354A clock / boot / debug / analog/SWCLK" class="Default">
-      <node ref="TP1" pin="1" pinfunction="SWCLK" pintype="passive"/>
-      <node ref="U1" pin="24" pinfunction="SWCLK" pintype="input"/>
+    <net code="50" name="/6  RP2354A clock / boot / debug / analog/SWCLK" class="Default">
+      <node ref="TP1" pin="1" pinfunction="SWCLK_1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="SWCLK_24" pintype="input"/>
     </net>
-    <net code="36" name="/6  RP2354A clock / boot / debug / analog/SWDIO" class="Default">
-      <node ref="TP2" pin="1" pinfunction="SWDIO" pintype="passive"/>
-      <node ref="U1" pin="25" pinfunction="SWDIO" pintype="bidirectional"/>
+    <net code="51" name="/6  RP2354A clock / boot / debug / analog/SWDIO" class="Default">
+      <node ref="TP2" pin="1" pinfunction="SWDIO_1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="SWDIO_25" pintype="bidirectional"/>
     </net>
-    <net code="37" name="/6  RP2354A clock / boot / debug / analog/VM_SENSE" class="Default">
-      <node ref="D102" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="Q101" pin="2" pinfunction="S" pintype="passive"/>
+    <net code="52" name="/6  RP2354A clock / boot / debug / analog/VM_SENSE" class="Default">
+      <node ref="D102" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q101" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="R121" pin="1" pintype="passive"/>
-      <node ref="U1" pin="40" pinfunction="GPIO26_ADC0" pintype="bidirectional"/>
+      <node ref="U1" pin="40" pinfunction="GPIO26_ADC0_40" pintype="bidirectional"/>
     </net>
-    <net code="38" name="/6  RP2354A clock / boot / debug / analog/VM_SENSE_RAW" class="Default">
+    <net code="53" name="/6  RP2354A clock / boot / debug / analog/VM_SENSE_RAW" class="Default">
       <node ref="C120" pin="1" pintype="passive"/>
-      <node ref="Q101" pin="3" pinfunction="D" pintype="passive"/>
+      <node ref="Q101" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R120" pin="2" pintype="passive"/>
     </net>
-    <net code="39" name="/6  RP2354A clock / boot / debug / analog/XIN" class="Default">
+    <net code="54" name="/6  RP2354A clock / boot / debug / analog/XIN" class="Default">
       <node ref="C104" pin="1" pintype="passive"/>
-      <node ref="U1" pin="21" pinfunction="XIN" pintype="passive"/>
-      <node ref="Y101" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="XIN_21" pintype="passive"/>
+      <node ref="Y101" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="40" name="/6  RP2354A clock / boot / debug / analog/XOUT" class="Default">
+    <net code="55" name="/6  RP2354A clock / boot / debug / analog/XOUT" class="Default">
       <node ref="R103" pin="1" pintype="passive"/>
-      <node ref="U1" pin="22" pinfunction="XOUT" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="XOUT_22" pintype="passive"/>
     </net>
-    <net code="41" name="/6  RP2354A clock / boot / debug / analog/XTAL_OUT" class="Default">
+    <net code="56" name="/6  RP2354A clock / boot / debug / analog/XTAL_OUT" class="Default">
       <node ref="C105" pin="1" pintype="passive"/>
       <node ref="R103" pin="2" pintype="passive"/>
-      <node ref="Y101" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="Y101" pin="3" pinfunction="3_3" pintype="passive"/>
     </net>
-    <net code="42" name="/7  USB-C interface/RP_USB_DM" class="Default">
+    <net code="57" name="/7  USB-C interface/RP_USB_DM" class="USB90,Default">
       <node ref="R102" pin="1" pintype="passive"/>
-      <node ref="U1" pin="51" pinfunction="USB_DM" pintype="bidirectional"/>
+      <node ref="U1" pin="51" pinfunction="USB_DM_51" pintype="bidirectional"/>
     </net>
-    <net code="43" name="/7  USB-C interface/RP_USB_DP" class="Default">
+    <net code="58" name="/7  USB-C interface/RP_USB_DP" class="USB90,Default">
       <node ref="R101" pin="1" pintype="passive"/>
-      <node ref="U1" pin="52" pinfunction="USB_DP" pintype="bidirectional"/>
+      <node ref="U1" pin="52" pinfunction="USB_DP_52" pintype="bidirectional"/>
     </net>
-    <net code="44" name="/7  USB-C interface/USB_CC1" class="Default">
-      <node ref="J1" pin="A5" pinfunction="CC1" pintype="passive"/>
+    <net code="59" name="/7  USB-C interface/USB_CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
       <node ref="R108" pin="1" pintype="passive"/>
     </net>
-    <net code="45" name="/7  USB-C interface/USB_CC2" class="Default">
-      <node ref="J1" pin="B5" pinfunction="CC2" pintype="passive"/>
+    <net code="60" name="/7  USB-C interface/USB_CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
       <node ref="R109" pin="1" pintype="passive"/>
     </net>
-    <net code="46" name="/7  USB-C interface/USB_DM" class="Default">
-      <node ref="J1" pin="A7" pinfunction="D-" pintype="passive"/>
-      <node ref="J1" pin="B7" pinfunction="D-" pintype="passive"/>
+    <net code="61" name="/7  USB-C interface/USB_DM" class="USB90,Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
       <node ref="R102" pin="2" pintype="passive"/>
-      <node ref="U6" pin="2" pinfunction="D2" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="D2_2" pintype="passive"/>
     </net>
-    <net code="47" name="/7  USB-C interface/USB_DP" class="Default">
-      <node ref="J1" pin="A6" pinfunction="D+" pintype="passive"/>
-      <node ref="J1" pin="B6" pinfunction="D+" pintype="passive"/>
+    <net code="62" name="/7  USB-C interface/USB_DP" class="USB90,Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
       <node ref="R101" pin="2" pintype="passive"/>
-      <node ref="U6" pin="1" pinfunction="D1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="D1_1" pintype="passive"/>
     </net>
-    <net code="48" name="/7  USB-C interface/USB_VBUS_SENSE" class="Default">
+    <net code="63" name="/7  USB-C interface/USB_VBUS_SENSE" class="Default">
       <node ref="R112" pin="2" pintype="passive"/>
       <node ref="R113" pin="1" pintype="passive"/>
-      <node ref="U1" pin="36" pinfunction="GPIO24" pintype="bidirectional"/>
+      <node ref="U1" pin="36" pinfunction="GPIO24_36" pintype="bidirectional"/>
     </net>
-    <net code="49" name="/8  RS-485 interface/RS485_A" class="Default">
-      <node ref="D401" pin="1" pinfunction="IO1/A" pintype="passive"/>
-      <node ref="J5" pin="2" pinfunction="A" pintype="passive"/>
+    <net code="64" name="/8  RS-485 interface/RS485_A" class="Default">
+      <node ref="D401" pin="1" pinfunction="IO1/A_1" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R402" pin="1" pintype="passive"/>
-      <node ref="U5" pin="6" pinfunction="A" pintype="bidirectional"/>
+      <node ref="U5" pin="6" pinfunction="A_6" pintype="bidirectional"/>
     </net>
-    <net code="50" name="/8  RS-485 interface/RS485_B" class="Default">
-      <node ref="D401" pin="2" pinfunction="IO2/B" pintype="passive"/>
-      <node ref="J5" pin="3" pinfunction="B" pintype="passive"/>
+    <net code="65" name="/8  RS-485 interface/RS485_B" class="Default">
+      <node ref="D401" pin="2" pinfunction="IO2/B_2" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="B_3" pintype="passive"/>
       <node ref="R403" pin="2" pintype="passive"/>
-      <node ref="U5" pin="7" pinfunction="B" pintype="bidirectional"/>
+      <node ref="U5" pin="7" pinfunction="B_7" pintype="bidirectional"/>
     </net>
-    <net code="51" name="/8  RS-485 interface/RS485_DE" class="Default">
+    <net code="66" name="/8  RS-485 interface/RS485_DE" class="Default">
       <node ref="R401" pin="1" pintype="passive"/>
-      <node ref="U1" pin="34" pinfunction="GPIO22" pintype="bidirectional"/>
-      <node ref="U5" pin="2" pinfunction="nRE" pintype="input"/>
-      <node ref="U5" pin="3" pinfunction="DE" pintype="input"/>
+      <node ref="U1" pin="34" pinfunction="GPIO22_34" pintype="bidirectional"/>
+      <node ref="U5" pin="2" pinfunction="nRE_2" pintype="input"/>
+      <node ref="U5" pin="3" pinfunction="DE_3" pintype="input"/>
     </net>
-    <net code="52" name="/8  RS-485 interface/RS485_RX" class="Default">
-      <node ref="U1" pin="33" pinfunction="GPIO21" pintype="bidirectional"/>
-      <node ref="U5" pin="1" pinfunction="RO" pintype="output"/>
+    <net code="67" name="/8  RS-485 interface/RS485_RX" class="Default">
+      <node ref="U1" pin="33" pinfunction="GPIO21_33" pintype="bidirectional"/>
+      <node ref="U5" pin="1" pinfunction="RO_1" pintype="output"/>
     </net>
-    <net code="53" name="/8  RS-485 interface/RS485_TX" class="Default">
-      <node ref="U1" pin="32" pinfunction="GPIO20" pintype="bidirectional"/>
-      <node ref="U5" pin="4" pinfunction="DI" pintype="input"/>
+    <net code="68" name="/8  RS-485 interface/RS485_TX" class="Default">
+      <node ref="U1" pin="32" pinfunction="GPIO20_32" pintype="bidirectional"/>
+      <node ref="U5" pin="4" pinfunction="DI_4" pintype="input"/>
     </net>
-    <net code="54" name="/8  RS-485 interface/TERM_LINK" class="Default">
+    <net code="69" name="/8  RS-485 interface/TERM_LINK" class="Default">
       <node ref="R402" pin="2" pintype="passive"/>
       <node ref="R403" pin="1" pintype="passive"/>
     </net>
-    <net code="55" name="BUCK_VIN" class="Default">
+    <net code="70" name="BUCK_VIN" class="PowerCritical,Default">
       <node ref="C301" pin="1" pintype="passive"/>
-      <node ref="D303" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="Q301" pin="1" pinfunction="D" pintype="passive"/>
-      <node ref="Q301" pin="2" pinfunction="D" pintype="passive"/>
-      <node ref="Q301" pin="5" pinfunction="D" pintype="passive"/>
-      <node ref="Q301" pin="6" pinfunction="D" pintype="passive"/>
-      <node ref="U3" pin="2" pinfunction="EN" pintype="input"/>
-      <node ref="U3" pin="3" pinfunction="VIN" pintype="power_in"/>
-      <node ref="U7" pin="4" pinfunction="CATHODE" pintype="passive"/>
+      <node ref="C307" pin="1" pintype="passive"/>
+      <node ref="D303" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q301" pin="1" pinfunction="D_1" pintype="passive"/>
+      <node ref="Q301" pin="2" pinfunction="D_2" pintype="passive"/>
+      <node ref="Q301" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="Q301" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="Q301" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="EN_2" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="VIN_3" pintype="power_in"/>
+      <node ref="U7" pin="4" pinfunction="CATHODE_4" pintype="passive"/>
     </net>
-    <net code="56" name="GND" class="Default">
+    <net code="71" name="GND" class="Default">
       <node ref="C101" pin="2" pintype="passive"/>
       <node ref="C102" pin="2" pintype="passive"/>
       <node ref="C103" pin="2" pintype="passive"/>
@@ -3016,161 +3931,132 @@
       <node ref="C301" pin="2" pintype="passive"/>
       <node ref="C302" pin="2" pintype="passive"/>
       <node ref="C303" pin="2" pintype="passive"/>
+      <node ref="C307" pin="2" pintype="passive"/>
       <node ref="C308" pin="2" pintype="passive"/>
+      <node ref="C310" pin="2" pintype="passive"/>
+      <node ref="C311" pin="2" pintype="passive"/>
       <node ref="C401" pin="2" pintype="passive"/>
-      <node ref="D101" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="D102" pin="2" pinfunction="A" pintype="passive"/>
-      <node ref="D301" pin="2" pinfunction="A" pintype="passive"/>
-      <node ref="D304" pin="2" pinfunction="A2" pintype="passive"/>
-      <node ref="D401" pin="3" pinfunction="GND" pintype="passive"/>
-      <node ref="J1" pin="A1" pinfunction="GND" pintype="passive"/>
-      <node ref="J1" pin="A12" pinfunction="GND" pintype="passive"/>
-      <node ref="J1" pin="B1" pinfunction="GND" pintype="passive"/>
-      <node ref="J1" pin="B12" pinfunction="GND" pintype="passive"/>
-      <node ref="J1" pin="S1" pinfunction="SHIELD" pintype="passive"/>
-      <node ref="J2" pin="2" pinfunction="GND" pintype="passive"/>
-      <node ref="J4" pin="2" pinfunction="GND" pintype="passive"/>
-      <node ref="J4" pin="MP" pinfunction="SHIELD" pintype="passive"/>
-      <node ref="J5" pin="1" pinfunction="GND" pintype="passive"/>
-      <node ref="J5" pin="MP" pinfunction="SHIELD" pintype="passive"/>
-      <node ref="JBOOT" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="D101" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="D102" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D301" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D304" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="D401" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="S1" pinfunction="SHIELD_S1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="MP" pinfunction="SHIELD_MP" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J5" pin="MP" pinfunction="SHIELD_MP" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J6" pin="20" pinfunction="GND_20" pintype="passive"/>
+      <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R108" pin="2" pintype="passive"/>
       <node ref="R109" pin="2" pintype="passive"/>
       <node ref="R113" pin="2" pintype="passive"/>
       <node ref="R121" pin="2" pintype="passive"/>
       <node ref="R201" pin="2" pintype="passive"/>
       <node ref="R204" pin="2" pintype="passive"/>
-      <node ref="R302" pin="2" pintype="passive"/>
       <node ref="R401" pin="2" pintype="passive"/>
-      <node ref="TP3" pin="1" pinfunction="GND" pintype="passive"/>
-      <node ref="U1" pin="47" pinfunction="VREG_PGND" pintype="power_in"/>
-      <node ref="U1" pin="61" pinfunction="GND" pintype="power_in"/>
-      <node ref="U2" pin="10" pinfunction="REF_L" pintype="input"/>
-      <node ref="U2" pin="11" pinfunction="REF_R" pintype="input"/>
-      <node ref="U2" pin="12" pinfunction="PWM_IN" pintype="input"/>
-      <node ref="U2" pin="13" pinfunction="TEMP" pintype="input"/>
-      <node ref="U2" pin="21" pinfunction="PGND" pintype="power_in"/>
-      <node ref="U2" pin="26" pinfunction="PGND" pintype="power_in"/>
-      <node ref="U2" pin="27" pinfunction="PGND" pintype="power_in"/>
-      <node ref="U2" pin="39" pinfunction="EP_GND" pintype="power_in"/>
-      <node ref="U2" pin="6" pinfunction="GND" pintype="power_in"/>
-      <node ref="U2" pin="7" pinfunction="CLK" pintype="input"/>
-      <node ref="U3" pin="4" pinfunction="GND" pintype="power_in"/>
-      <node ref="U5" pin="5" pinfunction="GND" pintype="power_in"/>
-      <node ref="U6" pin="3" pinfunction="GND" pintype="passive"/>
-      <node ref="U7" pin="2" pinfunction="GND" pintype="power_in"/>
-      <node ref="Y101" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="Y101" pin="4" pinfunction="4" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="VREG_PGND_47" pintype="power_in"/>
+      <node ref="U1" pin="61" pinfunction="GND_61" pintype="power_in"/>
+      <node ref="U2" pin="10" pinfunction="REF_L_10" pintype="input"/>
+      <node ref="U2" pin="11" pinfunction="REF_R_11" pintype="input"/>
+      <node ref="U2" pin="13" pinfunction="TEMP_13" pintype="input"/>
+      <node ref="U2" pin="21" pinfunction="PGND_21" pintype="power_in"/>
+      <node ref="U2" pin="26" pinfunction="PGND_26" pintype="power_in"/>
+      <node ref="U2" pin="27" pinfunction="PGND_27" pintype="power_in"/>
+      <node ref="U2" pin="39" pinfunction="EP_GND_39" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="CLK_7" pintype="input"/>
+      <node ref="U3" pin="10" pinfunction="GND_10" pintype="power_in"/>
+      <node ref="U3" pin="11" pinfunction="MODE/SYNC_11" pintype="input"/>
+      <node ref="U5" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="Y101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Y101" pin="4" pinfunction="4_4" pintype="passive"/>
     </net>
-    <net code="57" name="USB_VBUS" class="Default">
+    <net code="72" name="TMC_PWM_IN" class="Default">
+      <node ref="J4" pin="9" pinfunction="PWM_IN_9" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="PWM_IN_12" pintype="input"/>
+    </net>
+    <net code="73" name="USB_VBUS" class="PowerLogic,Default">
       <node ref="C308" pin="1" pintype="passive"/>
       <node ref="C309" pin="2" pintype="passive"/>
-      <node ref="D304" pin="1" pinfunction="A1" pintype="passive"/>
-      <node ref="J1" pin="A4" pinfunction="VBUS" pintype="passive"/>
-      <node ref="J1" pin="A9" pinfunction="VBUS" pintype="passive"/>
-      <node ref="J1" pin="B4" pinfunction="VBUS" pintype="passive"/>
-      <node ref="J1" pin="B9" pinfunction="VBUS" pintype="passive"/>
-      <node ref="Q301" pin="4" pinfunction="S" pintype="passive"/>
+      <node ref="D304" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="Q301" pin="4" pinfunction="S_4" pintype="passive"/>
+      <node ref="Q301" pin="8" pinfunction="S_8" pintype="passive"/>
       <node ref="R112" pin="1" pintype="passive"/>
-      <node ref="U7" pin="3" pinfunction="EN" pintype="input"/>
-      <node ref="U7" pin="6" pinfunction="ANODE" pintype="power_in"/>
+      <node ref="U7" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U7" pin="6" pinfunction="ANODE_6" pintype="power_in"/>
     </net>
-    <net code="58" name="VM" class="Default">
+    <net code="74" name="VM" class="PowerCritical,Default">
       <node ref="C204" pin="1" pintype="passive"/>
       <node ref="C205" pin="1" pintype="passive"/>
       <node ref="C206" pin="1" pintype="passive"/>
       <node ref="C207" pin="1" pintype="passive"/>
       <node ref="C208" pin="2" pintype="passive"/>
-      <node ref="D301" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="D303" pin="2" pinfunction="A" pintype="passive"/>
-      <node ref="J2" pin="1" pinfunction="12V" pintype="passive"/>
+      <node ref="D301" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D303" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="12V_1" pintype="passive"/>
       <node ref="R120" pin="1" pintype="passive"/>
-      <node ref="U2" pin="23" pinfunction="VS" pintype="power_in"/>
-      <node ref="U2" pin="24" pinfunction="VS" pintype="power_in"/>
-      <node ref="U2" pin="29" pinfunction="VS" pintype="power_in"/>
+      <node ref="U2" pin="23" pinfunction="VS_23" pintype="power_in"/>
+      <node ref="U2" pin="24" pinfunction="VS_24" pintype="power_in"/>
+      <node ref="U2" pin="29" pinfunction="VS_29" pintype="power_in"/>
     </net>
-    <net code="59" name="VREG_AVDD" class="Default">
+    <net code="75" name="VREG_AVDD" class="Default">
       <node ref="C103" pin="1" pintype="passive"/>
       <node ref="R104" pin="2" pintype="passive"/>
-      <node ref="U1" pin="46" pinfunction="VREG_AVDD" pintype="power_in"/>
+      <node ref="U1" pin="46" pinfunction="VREG_AVDD_46" pintype="power_in"/>
     </net>
-    <net code="60" name="unconnected-(J1-SBU1-PadA8)" class="Default">
-      <node ref="J1" pin="A8" pinfunction="SBU1" pintype="passive+no_connect"/>
+    <net code="76" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
     </net>
-    <net code="61" name="unconnected-(J1-SBU2-PadB8)" class="Default">
-      <node ref="J1" pin="B8" pinfunction="SBU2" pintype="passive+no_connect"/>
+    <net code="77" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
     </net>
-    <net code="62" name="unconnected-(U1A-GPIO0-Pad2)" class="Default">
-      <node ref="U1" pin="2" pinfunction="GPIO0" pintype="bidirectional+no_connect"/>
+    <net code="78" name="unconnected-(U1C-QSPI_SCLK-Pad56)" class="Default">
+      <node ref="U1" pin="56" pinfunction="QSPI_SCLK_56" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="63" name="unconnected-(U1A-GPIO1-Pad3)" class="Default">
-      <node ref="U1" pin="3" pinfunction="GPIO1" pintype="bidirectional+no_connect"/>
+    <net code="79" name="unconnected-(U1C-QSPI_SD0-Pad57)" class="Default">
+      <node ref="U1" pin="57" pinfunction="QSPI_SD0_57" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="64" name="unconnected-(U1A-GPIO2-Pad4)" class="Default">
-      <node ref="U1" pin="4" pinfunction="GPIO2" pintype="bidirectional+no_connect"/>
+    <net code="80" name="unconnected-(U1C-QSPI_SD1-Pad59)" class="Default">
+      <node ref="U1" pin="59" pinfunction="QSPI_SD1_59" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="65" name="unconnected-(U1A-GPIO3-Pad5)" class="Default">
-      <node ref="U1" pin="5" pinfunction="GPIO3" pintype="bidirectional+no_connect"/>
+    <net code="81" name="unconnected-(U1C-QSPI_SD2-Pad58)" class="Default">
+      <node ref="U1" pin="58" pinfunction="QSPI_SD2_58" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="66" name="unconnected-(U1A-GPIO8-Pad12)" class="Default">
-      <node ref="U1" pin="12" pinfunction="GPIO8" pintype="bidirectional+no_connect"/>
+    <net code="82" name="unconnected-(U1C-QSPI_SD3-Pad55)" class="Default">
+      <node ref="U1" pin="55" pinfunction="QSPI_SD3_55" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="67" name="unconnected-(U1A-GPIO9-Pad13)" class="Default">
-      <node ref="U1" pin="13" pinfunction="GPIO9" pintype="bidirectional+no_connect"/>
+    <net code="83" name="unconnected-(U2B-NC-Pad30)" class="Default">
+      <node ref="U2" pin="30" pinfunction="NC_30" pintype="no_connect"/>
     </net>
-    <net code="68" name="unconnected-(U1A-GPIO10-Pad14)" class="Default">
-      <node ref="U1" pin="14" pinfunction="GPIO10" pintype="bidirectional+no_connect"/>
+    <net code="84" name="unconnected-(U2B-UART_TXD-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="UART_TXD_8" pintype="output+no_connect"/>
     </net>
-    <net code="69" name="unconnected-(U1A-GPIO13-Pad17)" class="Default">
-      <node ref="U1" pin="17" pinfunction="GPIO13" pintype="bidirectional+no_connect"/>
+    <net code="85" name="unconnected-(U3-BOOT-Pad7)" class="Default">
+      <node ref="U3" pin="7" pinfunction="BOOT_7" pintype="passive+no_connect"/>
     </net>
-    <net code="70" name="unconnected-(U1A-GPIO15-Pad19)" class="Default">
-      <node ref="U1" pin="19" pinfunction="GPIO15" pintype="bidirectional+no_connect"/>
+    <net code="86" name="unconnected-(U3-PGOOD-Pad1)" class="Default">
+      <node ref="U3" pin="1" pinfunction="PGOOD_1" pintype="open_collector+no_connect"/>
     </net>
-    <net code="71" name="unconnected-(U1A-GPIO16-Pad27)" class="Default">
-      <node ref="U1" pin="27" pinfunction="GPIO16" pintype="bidirectional+no_connect"/>
+    <net code="87" name="unconnected-(U3-SW-Pad5)" class="Default">
+      <node ref="U3" pin="5" pinfunction="SW_5" pintype="passive+no_connect"/>
     </net>
-    <net code="72" name="unconnected-(U1A-GPIO17-Pad28)" class="Default">
-      <node ref="U1" pin="28" pinfunction="GPIO17" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="73" name="unconnected-(U1A-GPIO18-Pad29)" class="Default">
-      <node ref="U1" pin="29" pinfunction="GPIO18" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="74" name="unconnected-(U1A-GPIO19-Pad31)" class="Default">
-      <node ref="U1" pin="31" pinfunction="GPIO19" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="75" name="unconnected-(U1A-GPIO25-Pad37)" class="Default">
-      <node ref="U1" pin="37" pinfunction="GPIO25" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="76" name="unconnected-(U1A-GPIO27_ADC1-Pad41)" class="Default">
-      <node ref="U1" pin="41" pinfunction="GPIO27_ADC1" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="77" name="unconnected-(U1A-GPIO28_ADC2-Pad42)" class="Default">
-      <node ref="U1" pin="42" pinfunction="GPIO28_ADC2" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="78" name="unconnected-(U1A-GPIO29_ADC3-Pad43)" class="Default">
-      <node ref="U1" pin="43" pinfunction="GPIO29_ADC3" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="79" name="unconnected-(U1C-QSPI_SCLK-Pad56)" class="Default">
-      <node ref="U1" pin="56" pinfunction="QSPI_SCLK" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="80" name="unconnected-(U1C-QSPI_SD0-Pad57)" class="Default">
-      <node ref="U1" pin="57" pinfunction="QSPI_SD0" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="81" name="unconnected-(U1C-QSPI_SD1-Pad59)" class="Default">
-      <node ref="U1" pin="59" pinfunction="QSPI_SD1" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="82" name="unconnected-(U1C-QSPI_SD2-Pad58)" class="Default">
-      <node ref="U1" pin="58" pinfunction="QSPI_SD2" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="83" name="unconnected-(U1C-QSPI_SD3-Pad55)" class="Default">
-      <node ref="U1" pin="55" pinfunction="QSPI_SD3" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="84" name="unconnected-(U2B-NC-Pad30)" class="Default">
-      <node ref="U2" pin="30" pinfunction="NC" pintype="no_connect"/>
-    </net>
-    <net code="85" name="unconnected-(U2B-UART_TXD-Pad8)" class="Default">
-      <node ref="U2" pin="8" pinfunction="UART_TXD" pintype="output+no_connect"/>
+    <net code="88" name="unconnected-(U3-SW-Pad6)" class="Default">
+      <node ref="U3" pin="6" pinfunction="SW_6" pintype="passive+no_connect"/>
     </net>
   </nets>
 </export>

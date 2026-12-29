@@ -18,7 +18,7 @@
 			)
 		)
 	)
-	(property "Value" "220k/1%"
+	(property "Value" "56k/1%"
 		(at 0 1.17 0)
 		(layer "F.Fab")
 		(hide yes)

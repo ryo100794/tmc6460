@@ -1,0 +1,138 @@
+{
+  "status": "QUOTE_REVIEW_ONLY",
+  "thickness_mm": 0.1,
+  "copies_each": 4,
+  "total_openings": 196,
+  "cut_contours": 8,
+  "groups": [
+    {
+      "part": "U2",
+      "copy": 1,
+      "translation_mm": [
+        10,
+        10
+      ],
+      "openings": 47,
+      "edge_min_mm": 0.17999999999999966,
+      "bounds": [
+        10.22,
+        10.005,
+        18.42,
+        15.995
+      ]
+    },
+    {
+      "part": "L101",
+      "copy": 1,
+      "translation_mm": [
+        40,
+        10
+      ],
+      "openings": 2,
+      "edge_min_mm": 0.16999999999999993,
+      "bounds": [
+        40.0,
+        10.0,
+        42.5,
+        12.74
+      ]
+    },
+    {
+      "part": "U2",
+      "copy": 2,
+      "translation_mm": [
+        22,
+        10
+      ],
+      "openings": 47,
+      "edge_min_mm": 0.17999999999999966,
+      "bounds": [
+        22.22,
+        10.005,
+        30.42,
+        15.995
+      ]
+    },
+    {
+      "part": "L101",
+      "copy": 2,
+      "translation_mm": [
+        45,
+        10
+      ],
+      "openings": 2,
+      "edge_min_mm": 0.16999999999999993,
+      "bounds": [
+        45.0,
+        10.0,
+        47.5,
+        12.74
+      ]
+    },
+    {
+      "part": "U2",
+      "copy": 3,
+      "translation_mm": [
+        10,
+        20
+      ],
+      "openings": 47,
+      "edge_min_mm": 0.1799999999999997,
+      "bounds": [
+        10.22,
+        20.005,
+        18.42,
+        25.995
+      ]
+    },
+    {
+      "part": "L101",
+      "copy": 3,
+      "translation_mm": [
+        40,
+        15
+      ],
+      "openings": 2,
+      "edge_min_mm": 0.1700000000000017,
+      "bounds": [
+        40.0,
+        15.0,
+        42.5,
+        17.74
+      ]
+    },
+    {
+      "part": "U2",
+      "copy": 4,
+      "translation_mm": [
+        22,
+        20
+      ],
+      "openings": 47,
+      "edge_min_mm": 0.1799999999999997,
+      "bounds": [
+        22.22,
+        20.005,
+        30.42,
+        25.995
+      ]
+    },
+    {
+      "part": "L101",
+      "copy": 4,
+      "translation_mm": [
+        45,
+        15
+      ],
+      "openings": 2,
+      "edge_min_mm": 0.1700000000000017,
+      "bounds": [
+        45.0,
+        15.0,
+        47.5,
+        17.74
+      ]
+    }
+  ],
+  "warning": "Not factory stencil; no manufacture until custom cutting/foil and actual paste qualification. BS0 copper unchanged. L101 upper edge inset .05 mm from previous review, apertures unchanged."
+}

@@ -5,7 +5,7 @@
  (descr "Littelfuse SMF SOD-123FL, datasheet JC 2023-11-02 p5; manufacturer land 1.60x1.30, gap1.40, centres3.00; maximum body3.10x2.00 mm")
  (attr smd)
  (property "Reference" "REF**" (at 0 -1.5 0) (layer "F.SilkS") (effects (font (size 0.65 0.65) (thickness 0.1))))
- (property "Value" "SMF15A" (at 0 1.5 0) (layer "F.Fab") (effects (font (size 0.65 0.65) (thickness 0.1))))
+ (property "Value" "SMF28A" (at 0 1.5 0) (layer "F.Fab") (effects (font (size 0.65 0.65) (thickness 0.1))))
  (fp_rect (start -1.55 -1.00) (end 1.55 1.00) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
  (fp_line (start -1.15 -1.00) (end -1.15 1.00) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
  
