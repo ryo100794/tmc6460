@@ -1,0 +1,48 @@
+{
+  "comparison_not_adopted": true,
+  "original_center_mm": [
+    19.195,
+    18.515
+  ],
+  "shift_trial_mm": [
+    19.195,
+    18.815
+  ],
+  "official_pad_width_height_mm": [
+    0.806475,
+    0.864006
+  ],
+  "center_pitch_mm": 1.506728,
+  "trial_same_center": {
+    "DRC": 6,
+    "shorts": 2,
+    "hole_clearance": 1,
+    "mask_bridge": 2,
+    "library_mismatch": 1
+  },
+  "trial_shift_copper_only": {
+    "DRC": 1,
+    "library_mismatch": 1,
+    "shorts": 0
+  },
+  "trial_full_footprint": {
+    "DRC": 3,
+    "courtyard_overlap_refs": [
+      "D102",
+      "Q101",
+      "C120"
+    ],
+    "ERC": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "local_scan": {
+    "radius_mm": 2,
+    "step_mm": 0.025,
+    "tested": 40162,
+    "courtyard_bbox_fit": 76,
+    "orientation_candidates": 152,
+    "strict_0p2mm_foreign_copper_fit": 0
+  },
+  "decision": "Do not adopt by shrinking the courtyard or moving unrelated parts solely for an estimated $3 feeder saving. Need joint placement/routing to satisfy design constraints. Keep BASIC01 branch unchanged."
+}

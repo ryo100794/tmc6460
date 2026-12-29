@@ -1,0 +1,25 @@
+{
+  "source": "JLCEDA/EasyEDA Official Library",
+  "links": [
+    "https://lceda.cn/",
+    "https://easyeda.com/",
+    "https://easyeda.com/api/products/C23206/components?version=6.4.19"
+  ],
+  "official_json_sha256": "c1b4a245d6bc899d603b588cdf9cf4cf07e07b25ce63b8b5ddd21709a4390a6c",
+  "pads": [
+    {
+      "number": "2",
+      "x_mm": 0.7533639999999732,
+      "y_mm": 0.0,
+      "w_mm": 0.8064754000000001,
+      "h_mm": 0.8640064000000001
+    },
+    {
+      "number": "1",
+      "x_mm": -0.7533639999999732,
+      "y_mm": 0.0,
+      "w_mm": 0.8064754000000001,
+      "h_mm": 0.8640064000000001
+    }
+  ]
+}

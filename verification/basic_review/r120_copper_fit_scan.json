@@ -1,0 +1,289 @@
+{
+  "bbox_candidates": 76,
+  "orientation_candidates": 152,
+  "zero_foreign_copper_conflicts": 0,
+  "top10": [
+    {
+      "x": 18.27,
+      "y": 19.615000000000002,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.4372282351804826
+    },
+    {
+      "x": 18.245,
+      "y": 19.615000000000002,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.4534441853748639
+    },
+    {
+      "x": 18.22,
+      "y": 19.615000000000002,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.469906459608912
+    },
+    {
+      "x": 18.195,
+      "y": 19.615000000000002,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.4866068747318517
+    },
+    {
+      "x": 18.22,
+      "y": 19.64,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.4887074930959414
+    },
+    {
+      "x": 18.17,
+      "y": 19.615000000000002,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.5035374953754896
+    },
+    {
+      "x": 18.195,
+      "y": 19.64,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.505199322349037
+    },
+    {
+      "x": 18.145,
+      "y": 19.615000000000002,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.5206906325745564
+    },
+    {
+      "x": 18.17,
+      "y": 19.64,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.5219231255224415
+    },
+    {
+      "x": 18.195,
+      "y": 19.665,
+      "angle": 180,
+      "foreign_copper_conflicts": [
+        [
+          "2",
+          "C104.2",
+          "GND"
+        ],
+        [
+          "2",
+          "track 8efca749",
+          "GND"
+        ],
+        [
+          "2",
+          "via 45dc65a1",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO10"
+        ],
+        [
+          "2",
+          "via 0166b703",
+          "/4  RP2354A to TMC6460 {slash} encoder/AUX_GPIO15"
+        ]
+      ],
+      "distance_mm": 1.523975065412816
+    }
+  ],
+  "clearance_mm": 0.2,
+  "note": "polygon outward max error .002mm; actual zones frozen; candidate routing connectivity not verified; hole/assembly separate"
+}

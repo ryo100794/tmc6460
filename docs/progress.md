@@ -9,8 +9,8 @@
 
 | 対象 | Basic候補 | 現在の判定 |
 |---|---|---|
-| R121 | [C11702](https://jlcpcb.com/partdetail/C11702) | 既存R105と同SKU。30V条件の計算損失0.285mW。実CAD・BOM/CPL比較検証中 |
-| C308 | [C307331](https://jlcpcb.com/partdetail/C307331) | 100nF/50V/X7R/0402。同定格、5.5V時の実効容量91.469→90.637nF。実ランド・配置・電気比較検証中 |
+| R121 | [C11702](https://jlcpcb.com/partdetail/C11702) | 既存R105と同SKU。30V条件の計算損失0.285mW。実CAD・BOM/CPL比較検証完了（未採用） |
+| C308 | [C307331](https://jlcpcb.com/partdetail/C307331) | 100nF/50V/X7R/0402。同定格、5.5V時の実効容量91.469→90.637nF。実ランド・配置・電気比較検証完了（未採用） |
 | C303 | [C45783](https://jlcpcb.com/partdetail/C45783) | 22µF/25V/X5R/0805。3.3V時12.217→14.896µF。NRND、ランド・ESR等の確認が必要 |
 
 3候補のBasic区分と現行在庫は確認済み。R121/C308の2種類なら通常Extended種類手数料を最大$6、C303を含む3種類なら最大$9削減できる可能性。実際の請求内訳・Preferred免除・部品価格の差は別。まだ採用版ではない。
@@ -28,3 +28,14 @@
 - C303追加案は別比較：Extended 24種類、同検査0、CAM16ファイル一致。しかしNRNDとheel最大寸法時の端子包含率57.0%（正規ランド77.2%）等が残るのでこのブランチの採用候補CADには含めない。
 - R121/C308も実装工場の個別DFM/実機は未承認。C308既存最低実効22nFに対し保守仮定62.4nF、R121とR105既存ランド一致。
 - [検証記録](../verification/basic_review/) / [全6層＋表裏](../verification/basic_review/layers_and_placement.png)。A255固定版の見積は変更していない。
+
+## 追加候補の検討（12/29 10:15 JST）
+
+| 対象 | Basic候補 | 結果・残件 |
+|---|---|---|
+| R120 | [C23206](https://jlcpcb.com/partdetail/C23206) 56k/1%、0603、75V/100mW | 125℃35.29mWに対し30V故障時16.398mW。公式新ランドの固定位置は短絡等6件、0.30mm移動で銅箔DRC解消後、外形まで反映するとC120/Q101/D102のcourtyard重複3件。半径2mmを25µm刻みで40,162点探索、76配置×2向きの152候補で0.20mm銅箔余裕を満たすもの0。未採用。 |
+| C101/C102/C103/C111 | [C23733](https://jlcpcb.com/partdetail/C23733) 4.7µF/10V X5R 0402、現行量産品 | 3.63V典型1.551µF、保守係数後0.949µF、旧Murata同条件比較不足。4個全部の適合が必要。 |
+| C303 | [C16780](https://jlcpcb.com/partdetail/C16780) 47µF/6.3V X5R 0805、現行量産品 | 3.63V典型19.717µF、保守係数後12.067µF。起動電流・容量上限・電圧余裕・実ランドを確認前。C45783のNRNDを解消する別案だが未採用。 |
+
+R101/R102 27ΩとD101黄緑LEDは同等のBasicが確認できず、既存保持。この時点では追加採用0、現在の比較CADはR121/C308の2種類のまま。
+[R120の実CAD比較・探索結果](../verification/basic_review/r120_placement_review.json)、[銅箔探索詳細](../verification/basic_review/r120_copper_fit_scan.json)、[正規ランドの出典](../verification/basic_review/r120_footprint_source.json) を参照。固定版、既存見積、製造入力の変更なし。
