@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/tmp/A253/doc_compare/TMC6460_R2_01.kicad_sch</source>
-    <date>2026-12-29T00:24:53</date>
+    <source>/tmp/a255_basic_work/basic01/CAD/TMC6460_R2_01.kicad_sch</source>
+    <date>2026-12-29T10:01:52</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -282,8 +282,8 @@
       <value>100nF/50V/X7R</value>
       <footprint>RP1_Assembly:C308_C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">CL05B104KB5NNNC</field>
-        <field name="JLCPCB">C960916</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="JLCPCB">C307331</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Local ANODE input bypass. LM74700 minimum effective CIN 22 nF. Place close to U7/Q301 USB source.</field>
         <field name="Footprint">RP1_Assembly:C308_C_0402_1005Metric</field>
@@ -291,8 +291,8 @@
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL05B104KB5NNNC"/>
-      <property name="JLCPCB" value="C960916"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="JLCPCB" value="C307331"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Local ANODE input bypass. LM74700 minimum effective CIN 22 nF. Place close to U7/Q301 USB source."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
@@ -2249,8 +2249,8 @@
       <value>1k/1%</value>
       <footprint>RP1_Assembly:R121_R_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">RK73H1ETTP1001F</field>
-        <field name="JLCPCB">C131360</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="JLCPCB">C11702</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
         <field name="Footprint">RP1_Assembly:R121_R_0402_1005Metric</field>
@@ -2258,8 +2258,8 @@
         <field name="Description"/>
       </fields>
       <libsource lib="R2_Schematic" part="R" description="Resistor"/>
-      <property name="MPN" value="RK73H1ETTP1001F"/>
-      <property name="JLCPCB" value="C131360"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="JLCPCB" value="C11702"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>

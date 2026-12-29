@@ -1,0 +1,10 @@
+{
+  "basic01": {
+    "nets": 88,
+    "exact_equal": true
+  },
+  "basic02": {
+    "nets": 88,
+    "exact_equal": true
+  }
+}

@@ -1,14 +1,14 @@
 # TMC6460 モータードライバ基板
 
-**現行基準：12–24 V入力 A255（2026-12-29 JST）。設計・比較見積用。製造承認・発注・通電済みではありません。**
+**作業ブランチ：A255からR121/C308をBasicに置換した比較版。固定基準はmain。製造承認・見積提出・発注・通電なし。**
 
 12 V専用版は保守終了。過去の構成・資料・改修はGit履歴から参照できます。
-A255は固定基準とし、以後のBasic部品置換は別の比較変更として検討します。
+A255はmainで固定。[作業進捗と残件](docs/progress.md) / [今回の検証](verification/basic_review/) を参照。
 
 | フォルダ | 内容 |
 |---|---|
 | [design/kicad](design/kicad/) | 編集用KiCad PCB・回路図・プロジェクト・ローカルライブラリ |
-| [assembly](assembly/) | 工場実装用BOM・CPL（41品種／69参照）、手実装区分は検証記録 |
+| [assembly](assembly/) | 工場実装用BOM・CPL（40品種／69参照）、手実装区分は検証記録 |
 | [manufacturing/pcb/gerbers](manufacturing/pcb/gerbers/) | 工場見積用Gerber（F.Pasteは手実装部品を除外） |
 | [manufacturing/stencil](manufacturing/stencil/) | 手実装専用ステンシル（工場用と別） |
 | [verification](verification/) | DRC/ERC、回路・配線・製造余裕、BOM/CPL監査、再現資料 |

@@ -1,0 +1,93 @@
+{
+  "comparison_only": true,
+  "manufacturing_authorized": false,
+  "a255_bundle_sha256": "072e4619427b78d6f2079c35ae13d4fb5cb55efd5d93d105602b51da82e5f585",
+  "ref_changes": {
+    "R121": [
+      [
+        "C131360",
+        "RK73H1ETTP1001F",
+        "1k/1%"
+      ],
+      [
+        "C11702",
+        "0402WGF1001TCE",
+        "1k/1%"
+      ]
+    ],
+    "C308": [
+      [
+        "C960916",
+        "CL05B104KB5NNNC",
+        "100nF/50V/X7R"
+      ],
+      [
+        "C307331",
+        "CL05B104KB54PNC",
+        "100nF/50V/X7R"
+      ]
+    ],
+    "C303": [
+      [
+        "C98190",
+        "CL21A226MOQNNNE",
+        "22uF/16V/X5R"
+      ],
+      [
+        "C45783",
+        "CL21A226MAQNNNE",
+        "22uF/25V/X5R"
+      ]
+    ]
+  },
+  "bom_skus": [
+    41,
+    40
+  ],
+  "placements": 69,
+  "extended_before": 27,
+  "extended_after": 24,
+  "basic_before": 14,
+  "basic_after": 16,
+  "nominal_savings_max_usd": 9,
+  "geometry_proof": "exact reverse metadata patch yields pristine source PCB and both sheets; all PCB copper/mask/paste/silk/holes/footprint positions unchanged; independent native checks pending",
+  "unchanged_files": [
+    "quote/A255_CPL_QUOTE.csv",
+    "quote/A255_FACTORY_GERBER_QUOTE.zip",
+    "quote/A255_MANUAL_STENCIL_QUOTE.zip"
+  ],
+  "native_drc": "not_run_by_this_script",
+  "native_erc": "not_run_by_this_script",
+  "individual_factory_dfm": "not_run",
+  "C303_status": "conditional NRND/ESR/land comparison only",
+  "files": {
+    "CAD/TMC6460_R2_01.kicad_pcb": {
+      "before": "b414a6a27dd32285c1d5d6cc1b356c3641ee46dbb5b5593d02cfd5840f707fe1",
+      "after": "a829b2e8d5cc641d14e67c7a564afbe6199b732342e98742fc0804e64736d409"
+    },
+    "CAD/TMC6460_R2_01_Power.kicad_sch": {
+      "before": "3c38c5b79fccf11d3af7e38d88b393eebbefedc87c8d837d8120d07843d52cdc",
+      "after": "ae16b6b666594871f8d53b66a576361ba492e2d4da80fb589d91ad44162064ad"
+    },
+    "CAD/TMC6460_R2_01_Clock_Debug.kicad_sch": {
+      "before": "b9ece761a48819158e5d853caf2f081c5eb8ff814c8ca5e14d2b95651bfe19b3",
+      "after": "a714697f92e9af61b00be10da167adcf3b1127f2eacd24a05f997e49b50c5842"
+    },
+    "quote/A255_BOM_QUOTE.csv": {
+      "before": "81a4c5c4ab29be6d74a19380a2bdba817233753811739992c14d987f5d586c1b",
+      "after": "274f2698d33eb5636cfc323de56047435634c94816348483a695c60f49ceada6"
+    },
+    "quote/A255_CPL_QUOTE.csv": {
+      "before": "2b5cdf38a5a0cface8efa6f7bd83035497e11ce074d1c88db788bae4d54bd25f",
+      "after": "2b5cdf38a5a0cface8efa6f7bd83035497e11ce074d1c88db788bae4d54bd25f"
+    },
+    "quote/A255_FACTORY_GERBER_QUOTE.zip": {
+      "before": "35b89d8e3b49ecaf5448b468ca1f20428c532fb8208f3f3bee340fe8cfe77e9a",
+      "after": "35b89d8e3b49ecaf5448b468ca1f20428c532fb8208f3f3bee340fe8cfe77e9a"
+    },
+    "quote/A255_MANUAL_STENCIL_QUOTE.zip": {
+      "before": "49f4b70f816d77a3e92db9797476c469f2f461a370a84328a4b6038d3605748a",
+      "after": "49f4b70f816d77a3e92db9797476c469f2f461a370a84328a4b6038d3605748a"
+    }
+  }
+}
