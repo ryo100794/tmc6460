@@ -8,7 +8,7 @@
     "previous_available": 184261,
     "stock": 196053,
     "available": 184223,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C82453",
       "componentModelEn": "GRM155R60J475ME47D",
@@ -36,7 +36,7 @@
     "previous_available": 1286196,
     "stock": 1506081,
     "available": 1284177,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C1548",
       "componentModelEn": "0402CG150J500NT",
@@ -64,7 +64,7 @@
     "previous_available": 31443416,
     "stock": 40065614,
     "available": 31418744,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C1525",
       "componentModelEn": "CL05B104KO5NNNC",
@@ -92,7 +92,7 @@
     "previous_available": 3284573,
     "stock": 4504534,
     "available": 3280080,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C15195",
       "componentModelEn": "CL05B103KB5NNNC",
@@ -120,7 +120,7 @@
     "previous_available": 2138475,
     "stock": 2263918,
     "available": 2137689,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C5199872",
       "componentModelEn": "CL10B105KB8NQNC",
@@ -148,7 +148,7 @@
     "previous_available": 89709,
     "stock": 103045,
     "available": 89701,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C2997286",
       "componentModelEn": "GRM155Z71A225KE01D",
@@ -176,7 +176,7 @@
     "previous_available": 14503480,
     "stock": 32538666,
     "available": 14386507,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C14663",
       "componentModelEn": "CC0603KRX7R9BB104",
@@ -204,7 +204,7 @@
     "previous_available": 188354,
     "stock": 287567,
     "available": 187861,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C89632",
       "componentModelEn": "CL31B106KBHNNNE",
@@ -232,7 +232,7 @@
     "previous_available": 1129006,
     "stock": 1359394,
     "available": 1128477,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C1622",
       "componentModelEn": "CL10B473KB8NNNC",
@@ -260,7 +260,7 @@
     "previous_available": 4379,
     "stock": 4408,
     "available": 4379,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C3840810",
       "componentModelEn": "CL32Y106KCVZNWE",
@@ -288,7 +288,7 @@
     "previous_available": 13956,
     "stock": 21006,
     "available": 13876,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C23742",
       "componentModelEn": "CL32A107MPVNNNE",
@@ -316,7 +316,7 @@
     "previous_available": 1202331,
     "stock": 1311301,
     "available": 1198924,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C98190",
       "componentModelEn": "CL21A226MOQNNNE",
@@ -344,7 +344,7 @@
     "previous_available": 159970,
     "stock": 190726,
     "available": 139285,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C113803",
       "componentModelEn": "CC0603KRX7R0BB104",
@@ -364,34 +364,6 @@
     "source": "https://jlcpcb.com/partdetail/C113803"
   },
   {
-    "code": "C960916",
-    "refs": "C308",
-    "mpn_expected": "CL05B104KB5NNNC",
-    "qty_two_boards": 2,
-    "previous_stock": 508534,
-    "previous_available": 317440,
-    "stock": 508654,
-    "available": 317560,
-    "result": "catalog available not reserved",
-    "raw_current": {
-      "componentCode": "C960916",
-      "componentModelEn": "CL05B104KB5NNNC",
-      "componentBrandEn": "Samsung Electro-Mechanics",
-      "componentSpecificationEn": "0402",
-      "overseasStockCount": 508654,
-      "canPresaleNumber": 317560,
-      "preMinPurchaseNum": 1456,
-      "isBuyComponent": "1",
-      "assemblyMode": "smtWeld",
-      "componentLibraryType": "expand",
-      "leastPatchNumber": 20,
-      "lossNumber": 10,
-      "noBuyReason": null
-    },
-    "checked_utc": "2026-12-28T15:26:20.044057+00:00",
-    "source": "https://jlcpcb.com/partdetail/C960916"
-  },
-  {
     "code": "C342857",
     "refs": "C309",
     "mpn_expected": "CGA3E3X7R1H474KT000N",
@@ -400,7 +372,7 @@
     "previous_available": 5352,
     "stock": 5660,
     "available": 5352,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C342857",
       "componentModelEn": "CGA3E3X7R1H474KT000N",
@@ -428,7 +400,7 @@
     "previous_available": 5295203,
     "stock": 6243838,
     "available": 5292860,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C96446",
       "componentModelEn": "CL10A106MA8NRNC",
@@ -456,7 +428,7 @@
     "previous_available": 1425,
     "stock": 2532,
     "available": 1425,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C471422",
       "componentModelEn": "16-213/G6C-AK2L2VY/3T",
@@ -484,7 +456,7 @@
     "previous_available": 782,
     "stock": 1023,
     "available": 778,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C232576",
       "componentModelEn": "RB751S40T1G",
@@ -512,7 +484,7 @@
     "previous_available": 357,
     "stock": 360,
     "available": 357,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C1973046",
       "componentModelEn": "SMF4L28A",
@@ -540,7 +512,7 @@
     "previous_available": 12186,
     "stock": 12376,
     "available": 12179,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C50704",
       "componentModelEn": "PMEG4010CEJ,115",
@@ -568,7 +540,7 @@
     "previous_available": 50950,
     "stock": 50947,
     "available": 50950,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C443643",
       "componentModelEn": "D5V0H1B2LP-7B",
@@ -596,7 +568,7 @@
     "previous_available": 10959,
     "stock": 11336,
     "available": 10954,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C12067",
       "componentModelEn": "SM712.TCT",
@@ -624,7 +596,7 @@
     "previous_available": 12389,
     "stock": 12811,
     "available": 12409,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C5224278",
       "componentModelEn": "BSS138PW",
@@ -652,7 +624,7 @@
     "previous_available": 9142,
     "stock": 9166,
     "available": 9142,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C3277753",
       "componentModelEn": "AON2260",
@@ -680,7 +652,7 @@
     "previous_available": 215416,
     "stock": 293246,
     "available": 215394,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C25100",
       "componentModelEn": "0402WGF270JTCE",
@@ -701,30 +673,22 @@
   },
   {
     "code": "C11702",
-    "refs": "R103,R105,R122",
+    "refs": "R103,R105,R121,R122",
     "mpn_expected": "0402WGF1001TCE",
-    "qty_two_boards": 6,
-    "previous_stock": 16551733,
-    "previous_available": 13179122,
-    "stock": 16511248,
-    "available": 13139101,
-    "result": "catalog available not reserved",
+    "qty_two_boards": 8,
+    "stock": 16459045,
+    "available": 13087567,
+    "result": "official 10:54 catalog observation, not reserved",
     "raw_current": {
+      "componentLibraryType": "base",
       "componentCode": "C11702",
       "componentModelEn": "0402WGF1001TCE",
       "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
       "componentSpecificationEn": "0402",
-      "overseasStockCount": 16511248,
-      "canPresaleNumber": 13139101,
-      "preMinPurchaseNum": 10000,
-      "isBuyComponent": "1",
-      "assemblyMode": "smtWeld",
-      "componentLibraryType": "base",
-      "leastPatchNumber": 20,
-      "lossNumber": 10,
-      "noBuyReason": null
+      "overseasStockCount": 16459045,
+      "canPresaleNumber": 13087567
     },
-    "checked_utc": "2026-12-28T15:26:20.172812+00:00",
+    "checked_utc": "2026-12-29T01:54:00+00:00",
     "source": "https://jlcpcb.com/partdetail/C11702"
   },
   {
@@ -736,7 +700,7 @@
     "previous_available": 2712525,
     "stock": 3519509,
     "available": 2709535,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C25105",
       "componentModelEn": "0402WGF330JTCE",
@@ -764,7 +728,7 @@
     "previous_available": 29330012,
     "stock": 35412835,
     "available": 29353950,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C25744",
       "componentModelEn": "0402WGF1002TCE",
@@ -792,7 +756,7 @@
     "previous_available": 6016791,
     "stock": 6919347,
     "available": 6015502,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C25905",
       "componentModelEn": "0402WGF5101TCE",
@@ -820,7 +784,7 @@
     "previous_available": 10683296,
     "stock": 12904083,
     "available": 10694919,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C25741",
       "componentModelEn": "0402WGF1003TCE",
@@ -848,7 +812,7 @@
     "previous_available": 73668,
     "stock": 74604,
     "available": 73668,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C71703",
       "componentModelEn": "RK73H1ETTP5602F",
@@ -868,34 +832,6 @@
     "source": "https://jlcpcb.com/partdetail/C71703"
   },
   {
-    "code": "C131360",
-    "refs": "R121",
-    "mpn_expected": "RK73H1ETTP1001F",
-    "qty_two_boards": 2,
-    "previous_stock": 579832,
-    "previous_available": 564572,
-    "stock": 579812,
-    "available": 564552,
-    "result": "catalog available not reserved",
-    "raw_current": {
-      "componentCode": "C131360",
-      "componentModelEn": "RK73H1ETTP1001F",
-      "componentBrandEn": "KOA Speer Elec",
-      "componentSpecificationEn": "0402",
-      "overseasStockCount": 579812,
-      "canPresaleNumber": 564552,
-      "preMinPurchaseNum": 2911,
-      "isBuyComponent": "1",
-      "assemblyMode": "smtWeld",
-      "componentLibraryType": "expand",
-      "leastPatchNumber": 20,
-      "lossNumber": 10,
-      "noBuyReason": null
-    },
-    "checked_utc": "2026-12-28T15:26:20.181825+00:00",
-    "source": "https://jlcpcb.com/partdetail/C131360"
-  },
-  {
     "code": "C852866",
     "refs": "R201",
     "mpn_expected": "RT0402BRD0760K4L",
@@ -904,7 +840,7 @@
     "previous_available": 278,
     "stock": 1146,
     "available": 278,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C852866",
       "componentModelEn": "RT0402BRD0760K4L",
@@ -932,7 +868,7 @@
     "previous_available": 10623582,
     "stock": 12904642,
     "available": 10659753,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C25900",
       "componentModelEn": "0402WGF4701TCE",
@@ -960,7 +896,7 @@
     "previous_available": 569906,
     "stock": 665161,
     "available": 569453,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C17909",
       "componentModelEn": "1206W4F1200T5E",
@@ -988,7 +924,7 @@
     "previous_available": 13051,
     "stock": 14837,
     "available": 13026,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C41378174",
       "componentModelEn": "RP2354A",
@@ -1016,7 +952,7 @@
     "previous_available": 2905,
     "stock": 2964,
     "available": 2905,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C18208843",
       "componentModelEn": "TPSM365R6V3RDNR",
@@ -1044,7 +980,7 @@
     "previous_available": 319499,
     "stock": 365933,
     "available": 319268,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C8963",
       "componentModelEn": "SP3485EN-L/TR",
@@ -1072,7 +1008,7 @@
     "previous_available": 9797,
     "stock": 10140,
     "available": 9797,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C94934",
       "componentModelEn": "TPD2EUSB30ADRTR",
@@ -1100,7 +1036,7 @@
     "previous_available": 4009,
     "stock": 5070,
     "available": 4002,
-    "result": "catalog available not reserved",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C2941042",
       "componentModelEn": "LM74700QDBVRQ1",
@@ -1128,7 +1064,7 @@
     "previous_available": 0,
     "stock": 924,
     "available": 0,
-    "result": "stock/allocation review",
+    "result": "historical catalog observation; recheck current JLC quote; not reserved",
     "raw_current": {
       "componentCode": "C20625731",
       "componentModelEn": "ABM8-272-T3",
@@ -1146,5 +1082,25 @@
     },
     "checked_utc": "2026-12-28T15:26:20.272640+00:00",
     "source": "https://jlcpcb.com/partdetail/C20625731"
+  },
+  {
+    "code": "C307331",
+    "refs": "C308",
+    "mpn_expected": "CL05B104KB54PNC",
+    "qty_two_boards": 2,
+    "stock": 24460418,
+    "available": 19376326,
+    "result": "official 10:54 catalog observation, not reserved",
+    "raw_current": {
+      "componentLibraryType": "base",
+      "componentCode": "C307331",
+      "componentModelEn": "CL05B104KB54PNC",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentSpecificationEn": "0402",
+      "overseasStockCount": 24460418,
+      "canPresaleNumber": 19376326
+    },
+    "checked_utc": "2026-12-29T01:54:00+00:00",
+    "source": "https://jlcpcb.com/partdetail/C307331"
   }
 ]

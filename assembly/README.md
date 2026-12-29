@@ -1,2 +1,2 @@
 # 工場実装用ファイル
-BOM/CPLは該当版の見積用CSV（メタデータ上の旧フットプリント名は登録済み入力互換性のため維持）。現在のCADライブラリ名は TMC6460:<ref> に統一しており、名称の対応は ../verification/repository_normalization.json を参照。部品、ネット、座標、角度は整理前と同じ。手実装区分は hand_assembly.json。発注承認ではない。
+R121 C11702・C308 C307331のみ採用。40品種・69参照。CPLはA255と同一で、手実装区分・配置・基板形状・ステンシルに変更なし。名称の対応は ../verification/repository_normalization.json。旧品種と新旧価格を混同しない。新規見積・個別DFMは未確定。

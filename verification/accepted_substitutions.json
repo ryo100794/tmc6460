@@ -1,0 +1,53 @@
+{
+  "design_stage": "BASIC01 adopted for comparison quote; not manufacturing release",
+  "source_baseline": "a1ae93883840f17fee71c7c5574ee5aeda988f25",
+  "normalized_baseline": "21bd54b10c71a64ef655ee017125b2d8e08edc69",
+  "verified_comparison": "0b595ee81fed4e67fce1d8cc3431a2f56bba5e12",
+  "ref_changes": {
+    "C308": {
+      "before": [
+        "C960916",
+        "CL05B104KB5NNNC"
+      ],
+      "after": [
+        "C307331",
+        "CL05B104KB54PNC"
+      ]
+    },
+    "R121": {
+      "before": [
+        "C131360",
+        "RK73H1ETTP1001F"
+      ],
+      "after": [
+        "C11702",
+        "0402WGF1001TCE"
+      ]
+    }
+  },
+  "sku_count": 40,
+  "factory_references": 69,
+  "basic_skus": 15,
+  "extended_skus": 25,
+  "files": {
+    "TMC6460_BASIC_BOM.csv": "971df2e6cebc5658bcc0acbff4e31e4caf6f32aaf06a925ef41270e0e6b0062a",
+    "A255_FACTORY_GERBER_QUOTE.zip": "35b89d8e3b49ecaf5448b468ca1f20428c532fb8208f3f3bee340fe8cfe77e9a",
+    "A255_MANUAL_STENCIL_QUOTE.zip": "49f4b70f816d77a3e92db9797476c469f2f461a370a84328a4b6038d3605748a",
+    "A255_CPL_QUOTE.csv": "2b5cdf38a5a0cface8efa6f7bd83035497e11ce074d1c88db788bae4d54bd25f"
+  },
+  "native_normalized_pcb_sha256": "69438672bb945914290e3d73a8b5a5a1889c8dd635ad01b641c1105a6ef6f841",
+  "old_quote_usd": 238.48,
+  "new_quote_status": "pending; no order/payment",
+  "manufacturer_DFM": "pending",
+  "physical_tests": "pending",
+  "checks": {
+    "DRC": 0,
+    "ERC": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "nets": 88,
+    "net_endpoints_identical": true,
+    "comparison_cad_and_bom_byte_exact": true,
+    "manufacturing_CPL_stencil_files_byte_exact": true
+  }
+}

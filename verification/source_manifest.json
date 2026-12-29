@@ -8,5 +8,5 @@
     "A255_CPL_QUOTE.csv": "2b5cdf38a5a0cface8efa6f7bd83035497e11ce074d1c88db788bae4d54bd25f",
     "A255_MANUAL_STENCIL_QUOTE.zip": "49f4b70f816d77a3e92db9797476c469f2f461a370a84328a4b6038d3605748a"
   },
-  "archive_note": "Archives are not committed; individual original data are retained without modification, except filename normalization and excluding per-user KiCad .kicad_prl settings. No credentials or private resource links."
+  "archive_note": "Archives are not committed; individual original data are retained without modification, except filename normalization and excluding per-user KiCad .kicad_prl settings. No credentials or private resource links. This is the original A255 baseline, not the new adopted BOM. Current source and quote hashes: accepted_substitutions.json."
 }

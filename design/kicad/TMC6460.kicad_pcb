@@ -1464,7 +1464,7 @@
 				)
 			)
 		)
-		(property "MPN" "RK73H1ETTP1001F"
+		(property "MPN" "0402WGF1001TCE"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1476,7 +1476,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C131360"
+		(property "JLCPCB" "C11702"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14355,7 +14355,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB5NNNC"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14367,7 +14367,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C960916"
+		(property "JLCPCB" "C307331"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

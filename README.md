@@ -1,23 +1,23 @@
 # TMC6460 モータードライバ基板
 
-**現行基準：12–24 V入力 A255（2026-12-29 JST）。設計・比較見積用。製造承認・発注・通電済みではありません。**
+**現行：12–24 V入力 BASIC01（R121・C308採用）（2026-12-29 JST）。設計・比較見積用。製造承認・発注・通電済みではありません。**
 
 12 V専用版は保守終了。過去の構成・資料・改修はGit履歴から参照できます。
-A255は固定基準とし、以後のBasic部品置換は別の比較変更として検討します。
+A255はGit履歴に保全。承認済みのBASIC01のみを現行とし、その他の比較案は別ブランチのままです。
 
 ## まず開く場所
 
-- **固定設計・見積資料**：[A255固定コミット](https://github.com/ryo100794/tmc6460/commit/a1ae93883840f17fee71c7c5574ee5aeda988f25)（mainの設計元）
-- **作業中のBasic化**：[検討ブランチ](https://github.com/ryo100794/tmc6460/tree/basic-cost-review)／[最新の進捗・残件](https://github.com/ryo100794/tmc6460/blob/basic-cost-review/docs/progress.md)／[検証一式](https://github.com/ryo100794/tmc6460/tree/basic-cost-review/verification/basic_review)
+- **固定設計・見積資料**：[A255固定コミット](https://github.com/ryo100794/tmc6460/commit/a1ae93883840f17fee71c7c5574ee5aeda988f25)（変更前の固定基準）
+- **BASIC化の比較根拠**：[検討ブランチ](https://github.com/ryo100794/tmc6460/tree/basic-cost-review)／[最新の進捗・残件](https://github.com/ryo100794/tmc6460/blob/basic-cost-review/docs/progress.md)／[検証一式](https://github.com/ryo100794/tmc6460/tree/basic-cost-review/verification/basic_review)
 - **過去の設計**：[コミット履歴](https://github.com/ryo100794/tmc6460/commits/main/)（12V専用版は保守終了、過去参照のみ）
 - **フォルダと保存ルール**：[リポジトリ案内](docs/repository-map.md)
 
-## 固定版のファイル配置
+## 現行版のファイル配置
 
 | フォルダ | 内容 |
 |---|---|
 | [design/kicad](design/kicad/) | [TMC6460.kicad_pro](design/kicad/TMC6460.kicad_pro)、PCB・回路図・現行ライブラリのみ |
-| [assembly](assembly/) | 工場実装用BOM・CPL（41品種／69参照）、手実装区分は検証記録 |
+| [assembly](assembly/) | 工場実装用BOM・CPL（40品種／69参照）、手実装区分は検証記録 |
 | [manufacturing/pcb/gerbers](manufacturing/pcb/gerbers/) | 工場見積用Gerber（F.Pasteは手実装部品を除外） |
 | [manufacturing/stencil](manufacturing/stencil/) | 手実装専用ステンシル（工場用と別） |
 | [verification](verification/) | 現行DRC/ERC・回路差・CAM同一性・命名整理の検査 |

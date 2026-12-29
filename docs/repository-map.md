@@ -4,8 +4,8 @@
 
 | ブランチ | 何が入るか | 更新ルール |
 |---|---|---|
-| [main](https://github.com/ryo100794/tmc6460/tree/main) | 固定した現行設計、対応する製造・実装データ、検証記録、保存済み見積の条件 | 採用を決めた版のみ。A255設計は固定コミット a1ae938 に保持 |
-| [basic-cost-review](https://github.com/ryo100794/tmc6460/tree/basic-cost-review) | Basic置換比較の実CAD、評価資料、[進捗・未解決事項](https://github.com/ryo100794/tmc6460/blob/basic-cost-review/docs/progress.md) | 未採用の比較。工場提出用・発注用ではない |
+| [main](https://github.com/ryo100794/tmc6460/tree/main) | 固定した現行設計、対応する製造・実装データ、検証記録、保存済み見積の条件 | 採用を決めた版のみ。現在BASIC01。A255は固定コミット a1ae938 に保持 |
+| [basic-cost-review](https://github.com/ryo100794/tmc6460/tree/basic-cost-review) | Basic置換比較の実CAD、評価資料、[進捗・未解決事項](https://github.com/ryo100794/tmc6460/blob/basic-cost-review/docs/progress.md) | BASIC01採用2件の根拠と未採用比較を保全。mainだけが現行設計 |
 
 過去版はGitコミット履歴で保持する。前のGit設計版は b56bf19。12V専用版の保守は終了し、別の新規作業を作らない。Git以前の比較・復旧資料は既存の保存先に保全（公開リポジトリの履歴と混同しない）。
 
@@ -20,7 +20,8 @@ manufacturing/pcb/gerbers/   # 基板出力
 manufacturing/stencil/       # 手実装用ステンシル、開口・輪郭
 docs/                        # 設計方針、リポジトリ案内、作業中枝のprogress.md
 verification/                # 現行CADの検証証跡
-verification/basic_review/   # Basic作業枝のみ：現行比較の根拠・図・生成コード
+verification/accepted_substitutions.json # main採用2品と現行見積入力SHA
+verification/basic_review/   # 比較枝：採用根拠・図・生成コード
 review/alternatives/        # Basic作業枝のみ：未採用候補の結果（別CADを含めない）
 verification/reproduction/   # 版の再現に使用したコード、再実行の前提を明記
 quote/current.md             # 実際に保存した見積条件・価格・未確認事項
