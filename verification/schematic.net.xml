@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/tmp/a255_basic_work/basic01/CAD/TMC6460_R2_01.kicad_sch</source>
-    <date>2026-12-29T10:01:52</date>
+    <source>/tmp/tmc6460_cleanup/basic/design/kicad/TMC6460.kicad_sch</source>
+    <date>2026-12-29T10:22:02</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -10,7 +10,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01.kicad_sch</source>
+        <source>TMC6460.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -28,7 +28,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_Power.kicad_sch</source>
+        <source>TMC6460_Power.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -46,7 +46,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_Motor_Power.kicad_sch</source>
+        <source>TMC6460_Motor_Power.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -64,7 +64,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_Host_Feedback.kicad_sch</source>
+        <source>TMC6460_Host_Feedback.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -82,7 +82,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_MCU_Power.kicad_sch</source>
+        <source>TMC6460_MCU_Power.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -100,7 +100,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_Clock_Debug.kicad_sch</source>
+        <source>TMC6460_Clock_Debug.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -118,7 +118,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_USB.kicad_sch</source>
+        <source>TMC6460_USB.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -136,7 +136,7 @@
         <company/>
         <rev>A254-DOC</rev>
         <date>2026-12-29</date>
-        <source>TMC6460_R2_01_RS485.kicad_sch</source>
+        <source>TMC6460_RS485.kicad_sch</source>
         <comment number="1" value="REVIEW: no fabrication release; see ERC and PCB review reports"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -152,23 +152,23 @@
   <components>
     <comp ref="C301">
       <value>10uF/100V/X7S</value>
-      <footprint>RP1_Assembly:C301_Samsung_1210_Wide</footprint>
+      <footprint>TMC6460:C301</footprint>
       <fields>
         <field name="MPN">CL32Y106KCVZNWE</field>
         <field name="JLCPCB">C3840810</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">2.91uF derated comparison at30V; local input energy capacitor.</field>
-        <field name="Footprint">RP1_Assembly:C301_Samsung_1210_Wide</field>
+        <field name="Footprint">TMC6460:C301</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL32Y106KCVZNWE"/>
       <property name="JLCPCB" value="C3840810"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="2.91uF derated comparison at30V; local input energy capacitor."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -184,23 +184,23 @@
     </comp>
     <comp ref="C302">
       <value>100uF/10V/X5R</value>
-      <footprint>RP1_Assembly:C302_Samsung_1210_Wide</footprint>
+      <footprint>TMC6460:C302</footprint>
       <fields>
         <field name="MPN">CL32A107MPVNNNE</field>
         <field name="JLCPCB">C23742</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Output capacitor with C310; 42.71uF combined conservative comparison.</field>
-        <field name="Footprint">RP1_Assembly:C302_Samsung_1210_Wide</field>
+        <field name="Footprint">TMC6460:C302</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL32A107MPVNNNE"/>
       <property name="JLCPCB" value="C23742"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Output capacitor with C310; 42.71uF combined conservative comparison."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -216,23 +216,23 @@
     </comp>
     <comp ref="C303">
       <value>22uF/16V/X5R</value>
-      <footprint>RP1_Assembly:C303_C303__C_0805_2012Metric</footprint>
+      <footprint>TMC6460:C303</footprint>
       <fields>
         <field name="MPN">CL21A226MOQNNNE</field>
         <field name="JLCPCB">C98190</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">22uF/16V buckoutputon3V3. BothC302/C303 fitted.</field>
-        <field name="Footprint">RP1_Assembly:C303_C303__C_0805_2012Metric</field>
+        <field name="Footprint">TMC6460:C303</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL21A226MOQNNNE"/>
       <property name="JLCPCB" value="C98190"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="22uF/16V buckoutputon3V3. BothC302/C303 fitted."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -248,23 +248,23 @@
     </comp>
     <comp ref="C307">
       <value>100nF/100V/X7R</value>
-      <footprint>RP1_Assembly:C307_0603_Wide_HF</footprint>
+      <footprint>TMC6460:C307</footprint>
       <fields>
         <field name="MPN">CC0603KRX7R0BB104</field>
         <field name="JLCPCB">C113803</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Local HF bypass, VIN-GND; actual current JLC stock confirmation required.</field>
-        <field name="Footprint">RP1_Assembly:C307_0603_Wide_HF</field>
+        <field name="Footprint">TMC6460:C307</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CC0603KRX7R0BB104"/>
       <property name="JLCPCB" value="C113803"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Local HF bypass, VIN-GND; actual current JLC stock confirmation required."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -280,23 +280,23 @@
     </comp>
     <comp ref="C308">
       <value>100nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C308_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C308</footprint>
       <fields>
         <field name="MPN">CL05B104KB54PNC</field>
         <field name="JLCPCB">C307331</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Local ANODE input bypass. LM74700 minimum effective CIN 22 nF. Place close to U7/Q301 USB source.</field>
-        <field name="Footprint">RP1_Assembly:C308_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C308</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KB54PNC"/>
       <property name="JLCPCB" value="C307331"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Local ANODE input bypass. LM74700 minimum effective CIN 22 nF. Place close to U7/Q301 USB source."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -312,23 +312,23 @@
     </comp>
     <comp ref="C309">
       <value>470nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C309_TDK_0603_080x080_REVIEW</footprint>
+      <footprint>TMC6460:C309</footprint>
       <fields>
         <field name="MPN">CGA3E3X7R1H474KT000N</field>
         <field name="JLCPCB">C342857</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; selected CGA3E3X7R1H474KT000N 470 nF X7R 50 V; actual DC bias/temperature/tolerance and transient behavior remain to be qualified. Keep adjacent U7 and away from Q301 hot copper.</field>
-        <field name="Footprint">RP1_Assembly:C309_TDK_0603_080x080_REVIEW</field>
+        <field name="Footprint">TMC6460:C309</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CGA3E3X7R1H474KT000N"/>
       <property name="JLCPCB" value="C342857"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Floating charge-pump capacitor: VCAP to ANODE, NOT ground. Minimum effective capacitance 100 nF at up to 13.9 V differential over conditions; selected CGA3E3X7R1H474KT000N 470 nF X7R 50 V; actual DC bias/temperature/tolerance and transient behavior remain to be qualified. Keep adjacent U7 and away from Q301 hot copper."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -344,23 +344,23 @@
     </comp>
     <comp ref="C310">
       <value>10uF/25V/X5R</value>
-      <footprint>RP1_Assembly:C310_0603_Wide_Output</footprint>
+      <footprint>TMC6460:C310</footprint>
       <fields>
         <field name="MPN">CL10A106MA8NRNC</field>
         <field name="JLCPCB">C96446</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Additional 3V3 output bypass.</field>
-        <field name="Footprint">RP1_Assembly:C310_0603_Wide_Output</field>
+        <field name="Footprint">TMC6460:C310</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL10A106MA8NRNC"/>
       <property name="JLCPCB" value="C96446"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Additional 3V3 output bypass."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -376,23 +376,23 @@
     </comp>
     <comp ref="C311">
       <value>1uF/50V/X7R</value>
-      <footprint>RP1_Assembly:C311_0603_Wide_VCC</footprint>
+      <footprint>TMC6460:C311</footprint>
       <fields>
         <field name="MPN">CL10B105KB8NQNC</field>
         <field name="JLCPCB">C5199872</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">VCC bypass 1uF nominal; higher DC bias retention, do not load externally.</field>
-        <field name="Footprint">RP1_Assembly:C311_0603_Wide_VCC</field>
+        <field name="Footprint">TMC6460:C311</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL10B105KB8NQNC"/>
       <property name="JLCPCB" value="C5199872"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="VCC bypass 1uF nominal; higher DC bias retention, do not load externally."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -408,23 +408,23 @@
     </comp>
     <comp ref="D301">
       <value>28V400WTVS</value>
-      <footprint>RP1_Assembly:D301_D301__Littelfuse_SMF_SOD123FL_RevJC</footprint>
+      <footprint>TMC6460:D301</footprint>
       <fields>
         <field name="MPN">SMF4L28A</field>
         <field name="JLCPCB">C1973046</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">12-24V nominal. 28V standoff,45.4V clamp at 8.8A 10/1000us. Backup only; external protection mandatory; VM&lt;=30V peak.</field>
-        <field name="Footprint">RP1_Assembly:D301_D301__Littelfuse_SMF_SOD123FL_RevJC</field>
+        <field name="Footprint">TMC6460:D301</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="D_Zener" description="Zener diode"/>
+      <libsource lib="TMC6460" part="D_Zener" description="Zener diode"/>
       <property name="MPN" value="SMF4L28A"/>
       <property name="JLCPCB" value="C1973046"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="12-24V nominal. 28V standoff,45.4V clamp at 8.8A 10/1000us. Backup only; external protection mandatory; VM&lt;=30V peak."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="diode"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -440,23 +440,23 @@
     </comp>
     <comp ref="D303">
       <value>Schottky1A40V</value>
-      <footprint>RP1_Assembly:D303_D_SOD-323F</footprint>
+      <footprint>TMC6460:D303</footprint>
       <fields>
         <field name="MPN">PMEG4010CEJ,115</field>
         <field name="JLCPCB">C50704</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 10.8-26.4V to 3V3/0.5A budget gives input&lt;=0.24A assuming efficiency&gt;=75%. VF&lt;=0.49V@0.5A25C,RthetaJA&lt;=350K/W standardpad; thermal budget/qualification required. USB must not energize VM.</field>
-        <field name="Footprint">RP1_Assembly:D303_D_SOD-323F</field>
+        <field name="Footprint">TMC6460:D303</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="D_Schottky" description="Schottky diode"/>
+      <libsource lib="TMC6460" part="D_Schottky" description="Schottky diode"/>
       <property name="MPN" value="PMEG4010CEJ,115"/>
       <property name="JLCPCB" value="C50704"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="VM-side ORing diode retained electrically; smaller SOD323F. MOTOR current does not flow through this diode. 10.8-26.4V to 3V3/0.5A budget gives input&lt;=0.24A assuming efficiency&gt;=75%. VF&lt;=0.49V@0.5A25C,RthetaJA&lt;=350K/W standardpad; thermal budget/qualification required. USB must not energize VM."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="diode Schottky"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -472,25 +472,25 @@
     </comp>
     <comp ref="D304">
       <value>VBUS ESD TVS 5.5V</value>
-      <footprint>RP1_Assembly:D304_Diodes_X1_DFN1006_2_P0.70_REVIEW</footprint>
+      <footprint>TMC6460:D304</footprint>
       <fields>
         <field name="MPN">D5V0H1B2LP-7B</field>
         <field name="JLCPCB">C443643</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Diodes D5V0H1B2LP-7B C443643, symmetric bidirectional; X1-DFN1006-2. DS38722: 5.5 V VRWM, max clamp 9 V at 1 A / 12.5 V at 30 A (8/20 us); typical TLP clamp 9.3 V at 16 A / 100 ns. Board ESD and actual loop unverified. J1 DNP in current configuration.</field>
         <field name="Display_Value">5.5 V TVS</field>
-        <field name="Footprint">RP1_Assembly:D304_Diodes_X1_DFN1006_2_P0.70_REVIEW</field>
+        <field name="Footprint">TMC6460:D304</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
+      <libsource lib="TMC6460" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
       <property name="MPN" value="D5V0H1B2LP-7B"/>
       <property name="JLCPCB" value="C443643"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Diodes D5V0H1B2LP-7B C443643, symmetric bidirectional; X1-DFN1006-2. DS38722: 5.5 V VRWM, max clamp 9 V at 1 A / 12.5 V at 30 A (8/20 us); typical TLP clamp 9.3 V at 16 A / 100 ns. Board ESD and actual loop unverified. J1 DNP in current configuration."/>
       <property name="Display_Value" value="5.5 V TVS"/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <property name="ki_keywords" value="diode TVS thyrector"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
@@ -506,23 +506,23 @@
     </comp>
     <comp ref="J2">
       <value>12-24V POWER</value>
-      <footprint>RP1_Assembly:J2_Phoenix_1751248</footprint>
+      <footprint>TMC6460:J2</footprint>
       <fields>
         <field name="MPN">1751248</field>
         <field name="JLCPCB"/>
         <field name="Assembly">HAND</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:J2_Phoenix_1751248</field>
+        <field name="Footprint">TMC6460:J2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="J2_CONNECTOR" description=""/>
+      <libsource lib="TMC6460" part="J2_CONNECTOR" description=""/>
       <property name="MPN" value="1751248"/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="HAND"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>f432ef87-8b43-5d24-82a5-16031e1022df</tstamps>
       <units>
@@ -536,23 +536,23 @@
     </comp>
     <comp ref="Q301">
       <value>60V N-MOS ideal diode</value>
-      <footprint>RP1_Assembly:Q301_AON2260_DFN2x2B_6L_EP1_S_REVIEW</footprint>
+      <footprint>TMC6460:Q301</footprint>
       <fields>
         <field name="MPN">AON2260</field>
         <field name="JLCPCB">C3277753</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">AON2260 C3277753 PO-00140D recommended lands; perimeter pins 1-6, exposed D7/S8 aliases verified against AOS underside and JLC registration. Review only.</field>
-        <field name="Footprint">RP1_Assembly:Q301_AON2260_DFN2x2B_6L_EP1_S_REVIEW</field>
+        <field name="Footprint">TMC6460:Q301</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="Q301_AON2260_DEVICE" description=""/>
+      <libsource lib="TMC6460" part="Q301_AON2260_DEVICE" description=""/>
       <property name="MPN" value="AON2260"/>
       <property name="JLCPCB" value="C3277753"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="AON2260 C3277753 PO-00140D recommended lands; perimeter pins 1-6, exposed D7/S8 aliases verified against AOS underside and JLC registration. Review only."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>817dfc90-879e-55f1-93c7-97e2dc3d75d4</tstamps>
       <units>
@@ -572,24 +572,24 @@
     </comp>
     <comp ref="U3">
       <value>TPSM365R6V3RDNR</value>
-      <footprint>RP1_Assembly:U3_TPSM365R6_RDN0011A</footprint>
+      <footprint>TMC6460:U3</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tpsm365r6.pdf</datasheet>
       <fields>
         <field name="MPN">TPSM365R6V3RDNR</field>
         <field name="JLCPCB">C18208843</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">65V 0.6A fixed 3.3V module, external 30V protected input. 1MHz auto mode.</field>
-        <field name="Footprint">RP1_Assembly:U3_TPSM365R6_RDN0011A</field>
+        <field name="Footprint">TMC6460:U3</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpsm365r6.pdf</field>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="TPSM365R6V3" description=""/>
+      <libsource lib="TMC6460" part="TPSM365R6V3" description=""/>
       <property name="MPN" value="TPSM365R6V3RDNR"/>
       <property name="JLCPCB" value="C18208843"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="65V 0.6A fixed 3.3V module, external 30V protected input. 1MHz auto mode."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>c1492ebc-bf40-545a-ae48-31fda3361ec8</tstamps>
       <units>
@@ -612,23 +612,23 @@
     </comp>
     <comp ref="U7">
       <value>LM74700QDBVRQ1</value>
-      <footprint>RP1_Assembly:U7_U7_LM74700_DBV0006A_TI</footprint>
+      <footprint>TMC6460:U7</footprint>
       <fields>
         <field name="MPN">LM74700QDBVRQ1</field>
         <field name="JLCPCB">C2941042</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60V recommended CATHODE range; external VM clamp &lt;=30V mandatory.</field>
-        <field name="Footprint">RP1_Assembly:U7_U7_LM74700_DBV0006A_TI</field>
+        <field name="Footprint">TMC6460:U7</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="U7_DEVICE" description=""/>
+      <libsource lib="TMC6460" part="U7_DEVICE" description=""/>
       <property name="MPN" value="LM74700QDBVRQ1"/>
       <property name="JLCPCB" value="C2941042"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="DBV 6-pin package only. EN tied to ANODE. Kelvin ANODE/CATHODE to Q301 source/drain. Reverse current controller replaces D302; D303 retained. 60V recommended CATHODE range; external VM clamp &lt;=30V mandatory."/>
       <property name="Sheetname" value="2  Power input and 3.3 V buck"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Power.kicad_sch"/>
       <sheetpath names="/2  Power input and 3.3 V buck/" tstamps="/aea63ea4-d505-5a0b-96c4-5d0ca8a90d59/"/>
       <tstamps>f3c0dfda-5de7-5ab0-bcd6-c4f3532179fd</tstamps>
       <units>
@@ -646,23 +646,23 @@
     </comp>
     <comp ref="C201">
       <value>1uF/50V/X7R</value>
-      <footprint>RP1_Assembly:C201_C201__C_0603_1608Metric</footprint>
+      <footprint>TMC6460:C201</footprint>
       <fields>
         <field name="MPN">CL10B105KB8NQNC</field>
         <field name="JLCPCB">C5199872</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C201_C201__C_0603_1608Metric</field>
+        <field name="Footprint">TMC6460:C201</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL10B105KB8NQNC"/>
       <property name="JLCPCB" value="C5199872"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -678,23 +678,23 @@
     </comp>
     <comp ref="C202">
       <value>2.2uF/10V/X7R</value>
-      <footprint>RP1_Assembly:C202_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C202</footprint>
       <fields>
         <field name="MPN">GRM155Z71A225KE01D</field>
         <field name="JLCPCB">C2997286</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C202_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C202</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="GRM155Z71A225KE01D"/>
       <property name="JLCPCB" value="C2997286"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -710,23 +710,23 @@
     </comp>
     <comp ref="C203">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C203_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C203</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C203_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C203</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -742,23 +742,23 @@
     </comp>
     <comp ref="C204">
       <value>100nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C204_C_0603_1608Metric</footprint>
+      <footprint>TMC6460:C204</footprint>
       <fields>
         <field name="MPN">CC0603KRX7R9BB104</field>
         <field name="JLCPCB">C14663</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C204_C_0603_1608Metric</field>
+        <field name="Footprint">TMC6460:C204</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CC0603KRX7R9BB104"/>
       <property name="JLCPCB" value="C14663"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -774,23 +774,23 @@
     </comp>
     <comp ref="C205">
       <value>100nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C205_C205__C_0603_1608Metric</footprint>
+      <footprint>TMC6460:C205</footprint>
       <fields>
         <field name="MPN">CC0603KRX7R9BB104</field>
         <field name="JLCPCB">C14663</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C205_C205__C_0603_1608Metric</field>
+        <field name="Footprint">TMC6460:C205</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CC0603KRX7R9BB104"/>
       <property name="JLCPCB" value="C14663"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -806,23 +806,23 @@
     </comp>
     <comp ref="C206">
       <value>10uF/50V/X7R</value>
-      <footprint>RP1_Assembly:C206_C206__C_1206_3216Metric</footprint>
+      <footprint>TMC6460:C206</footprint>
       <fields>
         <field name="MPN">CL31B106KBHNNNE</field>
         <field name="JLCPCB">C89632</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C206_C206__C_1206_3216Metric</field>
+        <field name="Footprint">TMC6460:C206</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL31B106KBHNNNE"/>
       <property name="JLCPCB" value="C89632"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -838,23 +838,23 @@
     </comp>
     <comp ref="C207">
       <value>10uF/50V/X7R</value>
-      <footprint>RP1_Assembly:C207_C_1206_3216Metric</footprint>
+      <footprint>TMC6460:C207</footprint>
       <fields>
         <field name="MPN">CL31B106KBHNNNE</field>
         <field name="JLCPCB">C89632</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C207_C_1206_3216Metric</field>
+        <field name="Footprint">TMC6460:C207</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL31B106KBHNNNE"/>
       <property name="JLCPCB" value="C89632"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -870,23 +870,23 @@
     </comp>
     <comp ref="C208">
       <value>1uF/50V/X7R</value>
-      <footprint>RP1_Assembly:C208_C_0603_1608Metric</footprint>
+      <footprint>TMC6460:C208</footprint>
       <fields>
         <field name="MPN">CL10B105KB8NQNC</field>
         <field name="JLCPCB">C5199872</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C208_C_0603_1608Metric</field>
+        <field name="Footprint">TMC6460:C208</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL10B105KB8NQNC"/>
       <property name="JLCPCB" value="C5199872"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -902,23 +902,23 @@
     </comp>
     <comp ref="C209">
       <value>47nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C209_C_0603_1608Metric</footprint>
+      <footprint>TMC6460:C209</footprint>
       <fields>
         <field name="MPN">CL10B473KB8NNNC</field>
         <field name="JLCPCB">C1622</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C209_C_0603_1608Metric</field>
+        <field name="Footprint">TMC6460:C209</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL10B473KB8NNNC"/>
       <property name="JLCPCB" value="C1622"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -934,23 +934,23 @@
     </comp>
     <comp ref="J3">
       <value>U V W</value>
-      <footprint>RP1_Assembly:J3_Phoenix_1751251</footprint>
+      <footprint>TMC6460:J3</footprint>
       <fields>
         <field name="MPN">1751251</field>
         <field name="JLCPCB"/>
         <field name="Assembly">HAND</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:J3_Phoenix_1751251</field>
+        <field name="Footprint">TMC6460:J3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="J3_CONNECTOR" description=""/>
+      <libsource lib="TMC6460" part="J3_CONNECTOR" description=""/>
       <property name="MPN" value="1751251"/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="HAND"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>e90a49c4-aabc-55f8-b8d8-4134187b28d0</tstamps>
       <units>
@@ -965,23 +965,23 @@
     </comp>
     <comp ref="R201">
       <value>60.4k/0.1%/25ppm</value>
-      <footprint>RP1_Assembly:R201_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R201</footprint>
       <fields>
         <field name="MPN">RT0402BRD0760K4L</field>
         <field name="JLCPCB">C852866</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">60.4kohm precision IREF resistor;0.1%,25ppm/K,0402. Placement moved to preserve top-only assembly with ADC protection. Quotation and current assembly stock require recheck.</field>
-        <field name="Footprint">RP1_Assembly:R201_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R201</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="RT0402BRD0760K4L"/>
       <property name="JLCPCB" value="C852866"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="60.4kohm precision IREF resistor;0.1%,25ppm/K,0402. Placement moved to preserve top-only assembly with ADC protection. Quotation and current assembly stock require recheck."/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
@@ -997,23 +997,23 @@
     </comp>
     <comp ref="U2">
       <value>TMC6460ATU+T</value>
-      <footprint>RP1_Assembly:U2_TMC6460_EVK_U301</footprint>
+      <footprint>TMC6460:U2</footprint>
       <fields>
         <field name="MPN">TMC6460ATU+T</field>
         <field name="JLCPCB"/>
         <field name="Assembly">HAND</field>
         <field name="Notes">ADI EVK 39-pad geometry; no factory paste; local reflow by user</field>
-        <field name="Footprint">RP1_Assembly:U2_TMC6460_EVK_U301</field>
+        <field name="Footprint">TMC6460:U2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="TMC6460" description=""/>
+      <libsource lib="TMC6460" part="TMC6460" description=""/>
       <property name="MPN" value="TMC6460ATU+T"/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="HAND"/>
       <property name="Notes" value="ADI EVK 39-pad geometry; no factory paste; local reflow by user"/>
       <property name="Sheetname" value="3  TMC6460 power stage and motor"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Motor_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Motor_Power.kicad_sch"/>
       <sheetpath names="/3  TMC6460 power stage and motor/" tstamps="/a48588d5-7522-586c-b9ff-43b963cc5708/"/>
       <tstamps>e376fbfa-203c-505b-8804-bef522ac4d24</tstamps>
       <units>
@@ -1068,24 +1068,24 @@
     </comp>
     <comp ref="J4">
       <value>ENCODER 3V3 + DIRECT TMC PWM</value>
-      <footprint>Connector_JST:JST_SUR_SM10B-SURS-TF_1x10-1MP_P0.80mm_Horizontal_HandSolder</footprint>
+      <footprint>TMC6460:J4</footprint>
       <datasheet>https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</datasheet>
       <fields>
         <field name="MPN">SM10B-SURS-TF(LF)(SN)</field>
         <field name="JLCPCB"/>
         <field name="Assembly">HAND</field>
         <field name="Notes">JST SUR right-angle, outward toward right PCB edge; HAND; no paste; 3.3V logic only</field>
-        <field name="Footprint">Connector_JST:JST_SUR_SM10B-SURS-TF_1x10-1MP_P0.80mm_Horizontal_HandSolder</field>
+        <field name="Footprint">TMC6460:J4</field>
         <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</field>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="J4_CONNECTOR" description=""/>
+      <libsource lib="TMC6460" part="J4_CONNECTOR" description=""/>
       <property name="MPN" value="SM10B-SURS-TF(LF)(SN)"/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="HAND"/>
       <property name="Notes" value="JST SUR right-angle, outward toward right PCB edge; HAND; no paste; 3.3V logic only"/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>055f9220-8d0a-5aec-8eff-e8d758797c4a</tstamps>
       <units>
@@ -1108,15 +1108,15 @@
     </comp>
     <comp ref="J6">
       <value>RP GPIO 2x10</value>
-      <footprint>Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical</footprint>
+      <footprint>TMC6460:J6</footprint>
       <fields>
-        <field name="Footprint">Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical</field>
+        <field name="Footprint">TMC6460:J6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="HDR20_GPIO" description=""/>
+      <libsource lib="TMC6460" part="HDR20_GPIO" description=""/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <property name="dnp"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
@@ -1150,23 +1150,23 @@
     </comp>
     <comp ref="R202">
       <value>4.7k/1%</value>
-      <footprint>RP1_Assembly:R202_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R202</footprint>
       <fields>
         <field name="MPN">0402WGF4701TCE</field>
         <field name="JLCPCB">C25900</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R202_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R202</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF4701TCE"/>
       <property name="JLCPCB" value="C25900"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
@@ -1182,23 +1182,23 @@
     </comp>
     <comp ref="R203">
       <value>4.7k/1%</value>
-      <footprint>RP1_Assembly:R203_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R203</footprint>
       <fields>
         <field name="MPN">0402WGF4701TCE</field>
         <field name="JLCPCB">C25900</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R203_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R203</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF4701TCE"/>
       <property name="JLCPCB" value="C25900"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
@@ -1214,23 +1214,23 @@
     </comp>
     <comp ref="R204">
       <value>4.7k/1%</value>
-      <footprint>RP1_Assembly:R204_R204__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R204</footprint>
       <fields>
         <field name="MPN">0402WGF4701TCE</field>
         <field name="JLCPCB">C25900</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R204_R204__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R204</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF4701TCE"/>
       <property name="JLCPCB" value="C25900"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
@@ -1246,23 +1246,23 @@
     </comp>
     <comp ref="R205">
       <value>4.7k/1%</value>
-      <footprint>RP1_Assembly:R205_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R205</footprint>
       <fields>
         <field name="MPN">0402WGF4701TCE</field>
         <field name="JLCPCB">C25900</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R205_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R205</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF4701TCE"/>
       <property name="JLCPCB" value="C25900"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
@@ -1278,23 +1278,23 @@
     </comp>
     <comp ref="U1">
       <value>RP2354A</value>
-      <footprint>RP1_Assembly:U1_RP2354A_QFN60_RPI_R4_CORE_ENTRY</footprint>
+      <footprint>TMC6460:U1</footprint>
       <fields>
         <field name="MPN">RP2354A</field>
         <field name="JLCPCB">C41378174</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Unrouted QSPI pins 55..59 are externally NC, not GND. EP61 is GND.</field>
-        <field name="Footprint">RP1_Assembly:U1_RP2354A_QFN60_RPI_R4_CORE_ENTRY</field>
+        <field name="Footprint">TMC6460:U1</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="RP2354A" description=""/>
+      <libsource lib="TMC6460" part="RP2354A" description=""/>
       <property name="MPN" value="RP2354A"/>
       <property name="JLCPCB" value="C41378174"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Unrouted QSPI pins 55..59 are externally NC, not GND. EP61 is GND."/>
       <property name="Sheetname" value="4  RP2354A to TMC6460 / encoder"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Host_Feedback.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Host_Feedback.kicad_sch"/>
       <sheetpath names="/4  RP2354A to TMC6460 / encoder/" tstamps="/6c07378b-c938-5edf-871f-145213b32995/"/>
       <tstamps>56718262-246f-5328-a00b-dc86fb92d25c</tstamps>
       <units>
@@ -1383,23 +1383,23 @@
     </comp>
     <comp ref="C101">
       <value>4.7uF/6.3V/X5R</value>
-      <footprint>RP1_Assembly:C101_RPI_R4_C6</footprint>
+      <footprint>TMC6460:C101</footprint>
       <fields>
         <field name="MPN">GRM155R60J475ME47D</field>
         <field name="JLCPCB">C82453</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C101_RPI_R4_C6</field>
+        <field name="Footprint">TMC6460:C101</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="GRM155R60J475ME47D"/>
       <property name="JLCPCB" value="C82453"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1415,23 +1415,23 @@
     </comp>
     <comp ref="C102">
       <value>4.7uF/6.3V/X5R</value>
-      <footprint>RP1_Assembly:C102_RPI_R4_C7</footprint>
+      <footprint>TMC6460:C102</footprint>
       <fields>
         <field name="MPN">GRM155R60J475ME47D</field>
         <field name="JLCPCB">C82453</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C102_RPI_R4_C7</field>
+        <field name="Footprint">TMC6460:C102</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="GRM155R60J475ME47D"/>
       <property name="JLCPCB" value="C82453"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1447,23 +1447,23 @@
     </comp>
     <comp ref="C103">
       <value>4.7uF/6.3V/X5R</value>
-      <footprint>RP1_Assembly:C103_RPI_R4_C9</footprint>
+      <footprint>TMC6460:C103</footprint>
       <fields>
         <field name="MPN">GRM155R60J475ME47D</field>
         <field name="JLCPCB">C82453</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C103_RPI_R4_C9</field>
+        <field name="Footprint">TMC6460:C103</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="GRM155R60J475ME47D"/>
       <property name="JLCPCB" value="C82453"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1479,23 +1479,23 @@
     </comp>
     <comp ref="C110">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C110_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C110</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 6</field>
-        <field name="Footprint">RP1_Assembly:C110_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C110</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 6"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1511,23 +1511,23 @@
     </comp>
     <comp ref="C111">
       <value>4.7uF/6.3V/X5R</value>
-      <footprint>RP1_Assembly:C111_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C111</footprint>
       <fields>
         <field name="MPN">GRM155R60J475ME47D</field>
         <field name="JLCPCB">C82453</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">RP2350 datasheet Release9 sections6.1.3 and6.3.8.1 recommend4.7uF at remote DVDD pin23; direct F.Cu local branch.</field>
-        <field name="Footprint">RP1_Assembly:C111_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C111</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="GRM155R60J475ME47D"/>
       <property name="JLCPCB" value="C82453"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="RP2350 datasheet Release9 sections6.1.3 and6.3.8.1 recommend4.7uF at remote DVDD pin23; direct F.Cu local branch."/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1543,23 +1543,23 @@
     </comp>
     <comp ref="C112">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C112_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C112</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 39</field>
-        <field name="Footprint">RP1_Assembly:C112_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C112</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 39"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1575,23 +1575,23 @@
     </comp>
     <comp ref="C113">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C113_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C113</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 53/54</field>
-        <field name="Footprint">RP1_Assembly:C113_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C113</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 53/54"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1607,23 +1607,23 @@
     </comp>
     <comp ref="C114">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C114_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C114</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 1</field>
-        <field name="Footprint">RP1_Assembly:C114_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C114</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 1"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1639,23 +1639,23 @@
     </comp>
     <comp ref="C115">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C115_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C115</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 38</field>
-        <field name="Footprint">RP1_Assembly:C115_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C115</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 38"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1671,23 +1671,23 @@
     </comp>
     <comp ref="C116">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C116_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C116</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 11</field>
-        <field name="Footprint">RP1_Assembly:C116_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C116</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 11"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1703,23 +1703,23 @@
     </comp>
     <comp ref="C117">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C117_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C117</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 30</field>
-        <field name="Footprint">RP1_Assembly:C117_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C117</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 30"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1735,23 +1735,23 @@
     </comp>
     <comp ref="C118">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C118_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C118</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 44/45</field>
-        <field name="Footprint">RP1_Assembly:C118_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C118</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 44/45"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1767,23 +1767,23 @@
     </comp>
     <comp ref="C119">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C119_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C119</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near U1 pin 20</field>
-        <field name="Footprint">RP1_Assembly:C119_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C119</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near U1 pin 20"/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1799,23 +1799,23 @@
     </comp>
     <comp ref="L101">
       <value>3.3uH</value>
-      <footprint>RP1_Assembly:L101_L101__Abracon_AOTA_B201610_RPI_R4</footprint>
+      <footprint>TMC6460:L101</footprint>
       <fields>
         <field name="MPN">AOTA-B201610S3R3-101-T</field>
         <field name="JLCPCB">C42411119</field>
         <field name="Assembly">DNP AT FACTORY / HAND ASSEMBLY ONLY</field>
         <field name="Notes">POLARIZED WINDING: marked pad1 to +1V1, pad2 to VREG_LX; preserve official group geometry.</field>
-        <field name="Footprint">RP1_Assembly:L101_L101__Abracon_AOTA_B201610_RPI_R4</field>
+        <field name="Footprint">TMC6460:L101</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="L" description="Inductor"/>
+      <libsource lib="TMC6460" part="L" description="Inductor"/>
       <property name="MPN" value="AOTA-B201610S3R3-101-T"/>
       <property name="JLCPCB" value="C42411119"/>
       <property name="Assembly" value="DNP AT FACTORY / HAND ASSEMBLY ONLY"/>
       <property name="Notes" value="POLARIZED WINDING: marked pad1 to +1V1, pad2 to VREG_LX; preserve official group geometry."/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="dnp"/>
       <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
       <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
@@ -1832,23 +1832,23 @@
     </comp>
     <comp ref="R104">
       <value>33R/1%</value>
-      <footprint>RP1_Assembly:R104_RPI_R4_R3</footprint>
+      <footprint>TMC6460:R104</footprint>
       <fields>
         <field name="MPN">0402WGF330JTCE</field>
         <field name="JLCPCB">C25105</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R104_RPI_R4_R3</field>
+        <field name="Footprint">TMC6460:R104</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF330JTCE"/>
       <property name="JLCPCB" value="C25105"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="5  RP2354A supplies and internal regulator"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_MCU_Power.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_MCU_Power.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/5  RP2354A supplies and internal regulator/" tstamps="/7049f084-4529-5057-9d99-16583932cc95/"/>
@@ -1864,23 +1864,23 @@
     </comp>
     <comp ref="C104">
       <value>15pF/50V/C0G</value>
-      <footprint>RP1_Assembly:C104_RPI_R4_C3</footprint>
+      <footprint>TMC6460:C104</footprint>
       <fields>
         <field name="MPN">0402CG150J500NT</field>
         <field name="JLCPCB">C1548</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C104_RPI_R4_C3</field>
+        <field name="Footprint">TMC6460:C104</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="0402CG150J500NT"/>
       <property name="JLCPCB" value="C1548"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -1896,23 +1896,23 @@
     </comp>
     <comp ref="C105">
       <value>15pF/50V/C0G</value>
-      <footprint>RP1_Assembly:C105_RPI_R4_C4</footprint>
+      <footprint>TMC6460:C105</footprint>
       <fields>
         <field name="MPN">0402CG150J500NT</field>
         <field name="JLCPCB">C1548</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:C105_RPI_R4_C4</field>
+        <field name="Footprint">TMC6460:C105</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="0402CG150J500NT"/>
       <property name="JLCPCB" value="C1548"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -1928,23 +1928,23 @@
     </comp>
     <comp ref="C120">
       <value>10nF/50V/X7R</value>
-      <footprint>RP1_Assembly:C120_C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C120</footprint>
       <fields>
         <field name="MPN">CL05B103KB5NNNC</field>
         <field name="JLCPCB">C15195</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">10nF50V filter is on Q101 DRAIN side. It can charge up to VM while+3V3 is off. Never reconnect this10nF directly to MCU ADC/source; that defeats fast rail tracking. Effective5nF minimum used for transient calculation; nominal maximum with tolerance and X7R is12.65nF.</field>
-        <field name="Footprint">RP1_Assembly:C120_C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C120</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B103KB5NNNC"/>
       <property name="JLCPCB" value="C15195"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="10nF50V filter is on Q101 DRAIN side. It can charge up to VM while+3V3 is off. Never reconnect this10nF directly to MCU ADC/source; that defeats fast rail tracking. Effective5nF minimum used for transient calculation; nominal maximum with tolerance and X7R is12.65nF."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -1960,23 +1960,23 @@
     </comp>
     <comp ref="D101">
       <value>YELLOW_GREEN</value>
-      <footprint>RP1_Assembly:D101_D101__LED_0402_1005Metric</footprint>
+      <footprint>TMC6460:D101</footprint>
       <fields>
         <field name="MPN">16-213/G6C-AK2L2VY/3T</field>
         <field name="JLCPCB">C471422</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:D101_D101__LED_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:D101</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="LED_EVERLIGHT_A1_K2" description="Light emitting diode"/>
+      <libsource lib="TMC6460" part="LED_EVERLIGHT_A1_K2" description="Light emitting diode"/>
       <property name="MPN" value="16-213/G6C-AK2L2VY/3T"/>
       <property name="JLCPCB" value="C471422"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="LED diode"/>
       <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -1992,23 +1992,23 @@
     </comp>
     <comp ref="D102">
       <value>ADC negative clamp</value>
-      <footprint>RP1_Assembly:D102_D_SOD-523</footprint>
+      <footprint>TMC6460:D102</footprint>
       <fields>
         <field name="MPN">RB751S40T1G</field>
         <field name="JLCPCB">C232576</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">onsemi original. GND anode to ADC cathode. No clamp into3V3. Vf max0.37V@1mA25C; C2.5pFmax@1V;reverseleak0.5uAmax@30V25C. Provides negative transient assistance; temperature/ramp envelope still applies.</field>
-        <field name="Footprint">RP1_Assembly:D102_D_SOD-523</field>
+        <field name="Footprint">TMC6460:D102</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="D_Schottky" description="Schottky diode"/>
+      <libsource lib="TMC6460" part="D_Schottky" description="Schottky diode"/>
       <property name="MPN" value="RB751S40T1G"/>
       <property name="JLCPCB" value="C232576"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="onsemi original. GND anode to ADC cathode. No clamp into3V3. Vf max0.37V@1mA25C; C2.5pFmax@1V;reverseleak0.5uAmax@30V25C. Provides negative transient assistance; temperature/ramp envelope still applies."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="diode Schottky"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2024,23 +2024,23 @@
     </comp>
     <comp ref="JP1">
       <value>BOOTSEL</value>
-      <footprint>RP1_Assembly:JBOOT_BOOT_ContactPair</footprint>
+      <footprint>TMC6460:JP1</footprint>
       <fields>
         <field name="MPN"/>
         <field name="JLCPCB"/>
         <field name="Assembly">PCB_ONLY</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:JBOOT_BOOT_ContactPair</field>
+        <field name="Footprint">TMC6460:JP1</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="JBOOT_CONNECTOR" description=""/>
+      <libsource lib="TMC6460" part="JBOOT_CONNECTOR" description=""/>
       <property name="MPN" value=""/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="PCB_ONLY"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>2556aa7c-d998-5fb5-affc-0185bfc7ee41</tstamps>
@@ -2055,23 +2055,23 @@
     </comp>
     <comp ref="Q101">
       <value>60V N-MOS VM_SENSE isolation</value>
-      <footprint>RP1_Assembly:Q101_SOT-323_SC-70</footprint>
+      <footprint>TMC6460:Q101</footprint>
       <fields>
         <field name="MPN">BSS138PW</field>
         <field name="JLCPCB">C5224278</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Gate +3V3; source ADC40/R121; drain R120/C120. 60V VDS,+/-20V VGS. ElecSuper IDSS max100uA@125C/40V, RDSon max4.5ohm@VGS2.5V25C. JLC C5224278 indexed stock positive; actual lot/current stock and JLC orientation HOLD. Startup/shutdown/backfeed qualification required.</field>
-        <field name="Footprint">RP1_Assembly:Q101_SOT-323_SC-70</field>
+        <field name="Footprint">TMC6460:Q101</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
+      <libsource lib="TMC6460" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
       <property name="MPN" value="BSS138PW"/>
       <property name="JLCPCB" value="C5224278"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Gate +3V3; source ADC40/R121; drain R120/C120. 60V VDS,+/-20V VGS. ElecSuper IDSS max100uA@125C/40V, RDSon max4.5ohm@VGS2.5V25C. JLC C5224278 indexed stock positive; actual lot/current stock and JLC orientation HOLD. Startup/shutdown/backfeed qualification required."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>55da9e1c-5611-5a50-bca1-76a0d0fb7c5c</tstamps>
@@ -2087,23 +2087,23 @@
     </comp>
     <comp ref="R103">
       <value>1k/1%</value>
-      <footprint>RP1_Assembly:R103_RPI_R4_R2</footprint>
+      <footprint>TMC6460:R103</footprint>
       <fields>
         <field name="MPN">0402WGF1001TCE</field>
         <field name="JLCPCB">C11702</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R103_RPI_R4_R2</field>
+        <field name="Footprint">TMC6460:R103</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1001TCE"/>
       <property name="JLCPCB" value="C11702"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2119,23 +2119,23 @@
     </comp>
     <comp ref="R105">
       <value>1k/1%</value>
-      <footprint>RP1_Assembly:R105_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R105</footprint>
       <fields>
         <field name="MPN">0402WGF1001TCE</field>
         <field name="JLCPCB">C11702</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Top-side pair pads BOOTSEL_PAD/GND, short while resetting RUN; no mechanical switch required</field>
-        <field name="Footprint">RP1_Assembly:R105_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R105</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1001TCE"/>
       <property name="JLCPCB" value="C11702"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Top-side pair pads BOOTSEL_PAD/GND, short while resetting RUN; no mechanical switch required"/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2151,23 +2151,23 @@
     </comp>
     <comp ref="R106">
       <value>10k/1%</value>
-      <footprint>RP1_Assembly:R106_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R106</footprint>
       <fields>
         <field name="MPN">0402WGF1002TCE</field>
         <field name="JLCPCB">C25744</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">External reset pullup optional; recommended for external probe connection</field>
-        <field name="Footprint">RP1_Assembly:R106_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R106</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1002TCE"/>
       <property name="JLCPCB" value="C25744"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="External reset pullup optional; recommended for external probe connection"/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2183,23 +2183,23 @@
     </comp>
     <comp ref="R107">
       <value>10k/1%</value>
-      <footprint>RP1_Assembly:R107_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R107</footprint>
       <fields>
         <field name="MPN">0402WGF1002TCE</field>
         <field name="JLCPCB">C25744</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Optional flash-CS pullup, official reference DNF; fit for robust defined startup unless contrary flash requirement</field>
-        <field name="Footprint">RP1_Assembly:R107_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R107</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1002TCE"/>
       <property name="JLCPCB" value="C25744"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Optional flash-CS pullup, official reference DNF; fit for robust defined startup unless contrary flash requirement"/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2215,23 +2215,23 @@
     </comp>
     <comp ref="R120">
       <value>56k/1%</value>
-      <footprint>RP1_Assembly:R120_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R120</footprint>
       <fields>
         <field name="MPN">RK73H1ETTP5602F</field>
         <field name="JLCPCB">C71703</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">56k/1k gives nominal VM/57; +3V3&gt;=3.15V, VM&lt;=30V peak, ADC scale recalibration required. Ignore ADC until20ms after supply stable; validate power sequence.</field>
-        <field name="Footprint">RP1_Assembly:R120_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R120</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="RK73H1ETTP5602F"/>
       <property name="JLCPCB" value="C71703"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="56k/1k gives nominal VM/57; +3V3&gt;=3.15V, VM&lt;=30V peak, ADC scale recalibration required. Ignore ADC until20ms after supply stable; validate power sequence."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2247,23 +2247,23 @@
     </comp>
     <comp ref="R121">
       <value>1k/1%</value>
-      <footprint>RP1_Assembly:R121_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R121</footprint>
       <fields>
         <field name="MPN">0402WGF1001TCE</field>
         <field name="JLCPCB">C11702</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R121_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R121</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1001TCE"/>
       <property name="JLCPCB" value="C11702"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2279,23 +2279,23 @@
     </comp>
     <comp ref="R122">
       <value>1k/1%</value>
-      <footprint>RP1_Assembly:R122_R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R122</footprint>
       <fields>
         <field name="MPN">0402WGF1001TCE</field>
         <field name="JLCPCB">C11702</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R122_R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R122</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1001TCE"/>
       <property name="JLCPCB" value="C11702"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2311,23 +2311,23 @@
     </comp>
     <comp ref="TP1">
       <value>SWCLK</value>
-      <footprint>RP1_Assembly:TP1_SWD_Pad_1p2</footprint>
+      <footprint>TMC6460:TP1</footprint>
       <fields>
         <field name="MPN"/>
         <field name="JLCPCB"/>
         <field name="Assembly">PCB_ONLY</field>
         <field name="Notes">1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side.</field>
-        <field name="Footprint">RP1_Assembly:TP1_SWD_Pad_1p2</field>
+        <field name="Footprint">TMC6460:TP1</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="TP1_LAND" description=""/>
+      <libsource lib="TMC6460" part="TP1_LAND" description=""/>
       <property name="MPN" value=""/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="PCB_ONLY"/>
       <property name="Notes" value="1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>a998ee93-ad27-592b-b864-7a121430e220</tstamps>
@@ -2341,23 +2341,23 @@
     </comp>
     <comp ref="TP2">
       <value>SWDIO</value>
-      <footprint>RP1_Assembly:TP2_SWD_Pad_1p2</footprint>
+      <footprint>TMC6460:TP2</footprint>
       <fields>
         <field name="MPN"/>
         <field name="JLCPCB"/>
         <field name="Assembly">PCB_ONLY</field>
         <field name="Notes">1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side.</field>
-        <field name="Footprint">RP1_Assembly:TP2_SWD_Pad_1p2</field>
+        <field name="Footprint">TMC6460:TP2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="TP2_LAND" description=""/>
+      <libsource lib="TMC6460" part="TP2_LAND" description=""/>
       <property name="MPN" value=""/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="PCB_ONLY"/>
       <property name="Notes" value="1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>c9a89f53-e777-5e9b-87b8-21cb7364fd3a</tstamps>
@@ -2371,23 +2371,23 @@
     </comp>
     <comp ref="TP3">
       <value>GND</value>
-      <footprint>RP1_Assembly:TP3_SWD_Pad_1p2</footprint>
+      <footprint>TMC6460:TP3</footprint>
       <fields>
         <field name="MPN"/>
         <field name="JLCPCB"/>
         <field name="Assembly">PCB_ONLY</field>
         <field name="Notes">1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side.</field>
-        <field name="Footprint">RP1_Assembly:TP3_SWD_Pad_1p2</field>
+        <field name="Footprint">TMC6460:TP3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="TP3_LAND" description=""/>
+      <libsource lib="TMC6460" part="TP3_LAND" description=""/>
       <property name="MPN" value=""/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="PCB_ONLY"/>
       <property name="Notes" value="1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>4a542626-0517-53bb-adce-55a6ef2ac80f</tstamps>
@@ -2401,23 +2401,23 @@
     </comp>
     <comp ref="TP4">
       <value>RUN</value>
-      <footprint>RP1_Assembly:TP4_SWD_Pad_1p2</footprint>
+      <footprint>TMC6460:TP4</footprint>
       <fields>
         <field name="MPN"/>
         <field name="JLCPCB"/>
         <field name="Assembly">PCB_ONLY</field>
         <field name="Notes">1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side.</field>
-        <field name="Footprint">RP1_Assembly:TP4_SWD_Pad_1p2</field>
+        <field name="Footprint">TMC6460:TP4</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="TP4_LAND" description=""/>
+      <libsource lib="TMC6460" part="TP4_LAND" description=""/>
       <property name="MPN" value=""/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="PCB_ONLY"/>
       <property name="Notes" value="1.2 mm square ENIG contact, 2.0 mm pitch, no paste, bottom side."/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
       <tstamps>fa723f99-b631-5fc8-99a3-7a30fd5d4b66</tstamps>
@@ -2431,23 +2431,23 @@
     </comp>
     <comp ref="Y101">
       <value>12MHz</value>
-      <footprint>RP1_Assembly:Y101_Abracon_ABM8_RPI_R4</footprint>
+      <footprint>TMC6460:Y101</footprint>
       <fields>
         <field name="MPN">ABM8-272-T3</field>
         <field name="JLCPCB">C20625731</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:Y101_Abracon_ABM8_RPI_R4</field>
+        <field name="Footprint">TMC6460:Y101</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="Crystal_GND24" description="Four pin crystal, GND on pins 2 and 4"/>
+      <libsource lib="TMC6460" part="Crystal_GND24" description="Four pin crystal, GND on pins 2 and 4"/>
       <property name="MPN" value="ABM8-272-T3"/>
       <property name="JLCPCB" value="C20625731"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="6  RP2354A clock / boot / debug / analog"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_Clock_Debug.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_Clock_Debug.kicad_sch"/>
       <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
       <property name="ki_fp_filters" value="Crystal*"/>
       <sheetpath names="/6  RP2354A clock / boot / debug / analog/" tstamps="/f495665d-d709-5b64-a455-9702be86ebc0/"/>
@@ -2465,23 +2465,23 @@
     </comp>
     <comp ref="J1">
       <value>USB4110-GF-A</value>
-      <footprint>RP1_Assembly:J1_J1__USB4110_R2_NPTHClearance</footprint>
+      <footprint>TMC6460:J1</footprint>
       <fields>
         <field name="MPN">USB4110-GF-A</field>
         <field name="JLCPCB">C5143397</field>
         <field name="Assembly">DNP AT FACTORY / HAND ASSEMBLY ONLY</field>
         <field name="Notes">GCT nominal pad centres and dimensions retained; hole-facing GND pad corners locally chamfered 0.24 mm; minimum nominal NPTH-to-Cu 0.234 mm.</field>
-        <field name="Footprint">RP1_Assembly:J1_J1__USB4110_R2_NPTHClearance</field>
+        <field name="Footprint">TMC6460:J1</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="J1_CONNECTOR" description=""/>
+      <libsource lib="TMC6460" part="J1_CONNECTOR" description=""/>
       <property name="MPN" value="USB4110-GF-A"/>
       <property name="JLCPCB" value="C5143397"/>
       <property name="Assembly" value="DNP AT FACTORY / HAND ASSEMBLY ONLY"/>
       <property name="Notes" value="GCT nominal pad centres and dimensions retained; hole-facing GND pad corners locally chamfered 0.24 mm; minimum nominal NPTH-to-Cu 0.234 mm."/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="dnp"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>e3ac3755-e42f-5f5d-b157-8e7d211ed365</tstamps>
@@ -2511,23 +2511,23 @@
     </comp>
     <comp ref="R101">
       <value>27R/1%</value>
-      <footprint>RP1_Assembly:R101_R101__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R101</footprint>
       <fields>
         <field name="MPN">0402WGF270JTCE</field>
         <field name="JLCPCB">C25100</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near MCU pin52</field>
-        <field name="Footprint">RP1_Assembly:R101_R101__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R101</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF270JTCE"/>
       <property name="JLCPCB" value="C25100"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near MCU pin52"/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
@@ -2543,23 +2543,23 @@
     </comp>
     <comp ref="R102">
       <value>27R/1%</value>
-      <footprint>RP1_Assembly:R102_R102__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R102</footprint>
       <fields>
         <field name="MPN">0402WGF270JTCE</field>
         <field name="JLCPCB">C25100</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Near MCU pin51</field>
-        <field name="Footprint">RP1_Assembly:R102_R102__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R102</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF270JTCE"/>
       <property name="JLCPCB" value="C25100"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Near MCU pin51"/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
@@ -2575,23 +2575,23 @@
     </comp>
     <comp ref="R108">
       <value>5.1k/1%</value>
-      <footprint>RP1_Assembly:R108_R108__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R108</footprint>
       <fields>
         <field name="MPN">0402WGF5101TCE</field>
         <field name="JLCPCB">C25905</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R108_R108__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R108</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF5101TCE"/>
       <property name="JLCPCB" value="C25905"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
@@ -2607,23 +2607,23 @@
     </comp>
     <comp ref="R109">
       <value>5.1k/1%</value>
-      <footprint>RP1_Assembly:R109_R109__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R109</footprint>
       <fields>
         <field name="MPN">0402WGF5101TCE</field>
         <field name="JLCPCB">C25905</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R109_R109__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R109</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF5101TCE"/>
       <property name="JLCPCB" value="C25905"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
@@ -2639,23 +2639,23 @@
     </comp>
     <comp ref="R112">
       <value>100k/1%</value>
-      <footprint>RP1_Assembly:R112_R112__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R112</footprint>
       <fields>
         <field name="MPN">0402WGF1003TCE</field>
         <field name="JLCPCB">C25741</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R112_R112__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R112</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1003TCE"/>
       <property name="JLCPCB" value="C25741"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
@@ -2671,23 +2671,23 @@
     </comp>
     <comp ref="R113">
       <value>100k/1%</value>
-      <footprint>RP1_Assembly:R113_R113__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R113</footprint>
       <fields>
         <field name="MPN">0402WGF1003TCE</field>
         <field name="JLCPCB">C25741</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes"/>
-        <field name="Footprint">RP1_Assembly:R113_R113__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R113</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1003TCE"/>
       <property name="JLCPCB" value="C25741"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value=""/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
@@ -2703,23 +2703,23 @@
     </comp>
     <comp ref="U6">
       <value>TPD2EUSB30ADRTR</value>
-      <footprint>RP1_Assembly:U6_Texas_DRT-3</footprint>
+      <footprint>TMC6460:U6</footprint>
       <fields>
         <field name="MPN">TPD2EUSB30ADRTR</field>
         <field name="JLCPCB">C94934</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">TI2-channel USB ESD protection,0.7pF typ. Pin1D+,pin2D-,pin3GND. Place at J1. Dedicated D304 protects VBUS.</field>
-        <field name="Footprint">RP1_Assembly:U6_Texas_DRT-3</field>
+        <field name="Footprint">TMC6460:U6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="U6_DEVICE" description=""/>
+      <libsource lib="TMC6460" part="U6_DEVICE" description=""/>
       <property name="MPN" value="TPD2EUSB30ADRTR"/>
       <property name="JLCPCB" value="C94934"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="TI2-channel USB ESD protection,0.7pF typ. Pin1D+,pin2D-,pin3GND. Place at J1. Dedicated D304 protects VBUS."/>
       <property name="Sheetname" value="7  USB-C interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_USB.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_USB.kicad_sch"/>
       <sheetpath names="/7  USB-C interface/" tstamps="/199f594b-bcbf-5931-8753-bc72004bfe7f/"/>
       <tstamps>b41a9493-9343-542f-8310-79e5f1c9222e</tstamps>
       <units>
@@ -2734,23 +2734,23 @@
     </comp>
     <comp ref="C401">
       <value>100nF/16V/X7R</value>
-      <footprint>RP1_Assembly:C401_C401__C_0402_1005Metric</footprint>
+      <footprint>TMC6460:C401</footprint>
       <fields>
         <field name="MPN">CL05B104KO5NNNC</field>
         <field name="JLCPCB">C1525</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Directly atSP3485pin8-5.</field>
-        <field name="Footprint">RP1_Assembly:C401_C401__C_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:C401</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="C" description="Unpolarized capacitor"/>
+      <libsource lib="TMC6460" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="CL05B104KO5NNNC"/>
       <property name="JLCPCB" value="C1525"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Directly atSP3485pin8-5."/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
@@ -2766,23 +2766,23 @@
     </comp>
     <comp ref="D401">
       <value>SM712.TCT</value>
-      <footprint>RP1_Assembly:D401_D401__SOT-23</footprint>
+      <footprint>TMC6460:D401</footprint>
       <fields>
         <field name="MPN">SM712.TCT</field>
         <field name="JLCPCB">C12067</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Placeatbusconnector beforetransceiverwithshortGNDreturn. Optionalifspaceprohibits, butdesignlistincludesit.</field>
-        <field name="Footprint">RP1_Assembly:D401_D401__SOT-23</field>
+        <field name="Footprint">TMC6460:D401</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="D401_DEVICE" description=""/>
+      <libsource lib="TMC6460" part="D401_DEVICE" description=""/>
       <property name="MPN" value="SM712.TCT"/>
       <property name="JLCPCB" value="C12067"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Placeatbusconnector beforetransceiverwithshortGNDreturn. Optionalifspaceprohibits, butdesignlistincludesit."/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>c8b5cb35-f806-57a3-87cc-3c129a6db535</tstamps>
       <units>
@@ -2797,24 +2797,24 @@
     </comp>
     <comp ref="J5">
       <value>RS485</value>
-      <footprint>Connector_JST:JST_SUR_SM03B-SURS-TF_1x03-1MP_P0.80mm_Horizontal_HandSolder</footprint>
+      <footprint>TMC6460:J5</footprint>
       <datasheet>https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</datasheet>
       <fields>
         <field name="MPN">SM03B-SURS-TF(LF)(SN)</field>
         <field name="JLCPCB"/>
         <field name="Assembly">HAND</field>
         <field name="Notes">JST SUR right-angle, outward toward right PCB edge; HAND; no paste</field>
-        <field name="Footprint">Connector_JST:JST_SUR_SM03B-SURS-TF_1x03-1MP_P0.80mm_Horizontal_HandSolder</field>
+        <field name="Footprint">TMC6460:J5</field>
         <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf#page=3</field>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="J5_CONNECTOR" description=""/>
+      <libsource lib="TMC6460" part="J5_CONNECTOR" description=""/>
       <property name="MPN" value="SM03B-SURS-TF(LF)(SN)"/>
       <property name="JLCPCB" value=""/>
       <property name="Assembly" value="HAND"/>
       <property name="Notes" value="JST SUR right-angle, outward toward right PCB edge; HAND; no paste"/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>b8bda4be-290e-5213-a509-a04d350d4ef9</tstamps>
       <units>
@@ -2830,23 +2830,23 @@
     </comp>
     <comp ref="R401">
       <value>10k</value>
-      <footprint>RP1_Assembly:R401_R401__R_0402_1005Metric</footprint>
+      <footprint>TMC6460:R401</footprint>
       <fields>
         <field name="MPN">0402WGF1002TCE</field>
         <field name="JLCPCB">C25744</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Defaultreceive anddriverdisabledwhileRPreset.</field>
-        <field name="Footprint">RP1_Assembly:R401_R401__R_0402_1005Metric</field>
+        <field name="Footprint">TMC6460:R401</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF1002TCE"/>
       <property name="JLCPCB" value="C25744"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Defaultreceive anddriverdisabledwhileRPreset."/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
@@ -2862,23 +2862,23 @@
     </comp>
     <comp ref="R402">
       <value>120R/0.25W</value>
-      <footprint>RP1_Assembly:R402_R_1206_3216Metric</footprint>
+      <footprint>TMC6460:R402</footprint>
       <fields>
         <field name="MPN">1206W4F1200T5E</field>
         <field name="JLCPCB">C17909</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">Serieswithseparate0ohmlink. 0.25W chosen toallow5Vbus208mW atroomtemperature. Thermalderatingstillapplies. 0402 62.5mW isinsufficientfor3.3Vfullswing91mW.</field>
-        <field name="Footprint">RP1_Assembly:R402_R_1206_3216Metric</field>
+        <field name="Footprint">TMC6460:R402</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="1206W4F1200T5E"/>
       <property name="JLCPCB" value="C17909"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="Serieswithseparate0ohmlink. 0.25W chosen toallow5Vbus208mW atroomtemperature. Thermalderatingstillapplies. 0402 62.5mW isinsufficientfor3.3Vfullswing91mW."/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
@@ -2894,23 +2894,23 @@
     </comp>
     <comp ref="R403">
       <value>0R/DNP</value>
-      <footprint>RP1_Assembly:R403_R403__R_0402_DNP_NoPaste</footprint>
+      <footprint>TMC6460:R403</footprint>
       <fields>
         <field name="MPN">0402WGF0000TCE</field>
         <field name="JLCPCB">C17168</field>
         <field name="Assembly">DNP</field>
         <field name="Notes">DNPbydefault avoidsunintendedthirdtermination. Fitonlyatphysicalbusend; optionalJLCvariantcanfitit. Do notshortA-B:120Risinseries.</field>
-        <field name="Footprint">RP1_Assembly:R403_R403__R_0402_DNP_NoPaste</field>
+        <field name="Footprint">TMC6460:R403</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="R" description="Resistor"/>
+      <libsource lib="TMC6460" part="R" description="Resistor"/>
       <property name="MPN" value="0402WGF0000TCE"/>
       <property name="JLCPCB" value="C17168"/>
       <property name="Assembly" value="DNP"/>
       <property name="Notes" value="DNPbydefault avoidsunintendedthirdtermination. Fitonlyatphysicalbusend; optionalJLCvariantcanfitit. Do notshortA-B:120Risinseries."/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <property name="dnp"/>
       <property name="ki_keywords" value="R res resistor"/>
       <property name="ki_fp_filters" value="R_*"/>
@@ -2927,23 +2927,23 @@
     </comp>
     <comp ref="U5">
       <value>SP3485EN-L/TR</value>
-      <footprint>RP1_Assembly:U5_U5__SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <footprint>TMC6460:U5</footprint>
       <fields>
         <field name="MPN">SP3485EN-L/TR</field>
         <field name="JLCPCB">C8963</field>
         <field name="Assembly">JLCPCB</field>
         <field name="Notes">CommonDE/nRE:0=receive,1=transmit. UARTlogic3.3V. A is noninverting,Binverting; connectorlabelsshouldmatchthismapping. Noisolation.</field>
-        <field name="Footprint">RP1_Assembly:U5_U5__SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Footprint">TMC6460:U5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="R2_Schematic" part="U5_DEVICE" description=""/>
+      <libsource lib="TMC6460" part="U5_DEVICE" description=""/>
       <property name="MPN" value="SP3485EN-L/TR"/>
       <property name="JLCPCB" value="C8963"/>
       <property name="Assembly" value="JLCPCB"/>
       <property name="Notes" value="CommonDE/nRE:0=receive,1=transmit. UARTlogic3.3V. A is noninverting,Binverting; connectorlabelsshouldmatchthismapping. Noisolation."/>
       <property name="Sheetname" value="8  RS-485 interface"/>
-      <property name="Sheetfile" value="TMC6460_R2_01_RS485.kicad_sch"/>
+      <property name="Sheetfile" value="TMC6460_RS485.kicad_sch"/>
       <sheetpath names="/8  RS-485 interface/" tstamps="/697dd174-3460-57f3-8acf-6e409cb1541c/"/>
       <tstamps>30317a1b-5088-5bd1-9eb8-016956e6e74c</tstamps>
       <units>
@@ -2963,7 +2963,7 @@
     </comp>
   </components>
   <libparts>
-    <libpart lib="R2_Schematic" part="C">
+    <libpart lib="TMC6460" part="C">
       <description>Unpolarized capacitor</description>
       <footprints>
         <fp>C_*</fp>
@@ -2980,7 +2980,7 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="Crystal_GND24">
+    <libpart lib="TMC6460" part="Crystal_GND24">
       <description>Four pin crystal, GND on pins 2 and 4</description>
       <footprints>
         <fp>Crystal*</fp>
@@ -2999,7 +2999,7 @@
         <pin num="4" name="4" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="D401_DEVICE">
+    <libpart lib="TMC6460" part="D401_DEVICE">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">D401_DEVICE</field>
@@ -3013,7 +3013,7 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="D_Schottky">
+    <libpart lib="TMC6460" part="D_Schottky">
       <description>Schottky diode</description>
       <footprints>
         <fp>TO-???*</fp>
@@ -3033,7 +3033,7 @@
         <pin num="2" name="A" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="D_TVS">
+    <libpart lib="TMC6460" part="D_TVS">
       <description>Bidirectional transient-voltage-suppression diode</description>
       <footprints>
         <fp>TO-???*</fp>
@@ -3053,7 +3053,7 @@
         <pin num="2" name="A2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="D_Zener">
+    <libpart lib="TMC6460" part="D_Zener">
       <description>Zener diode</description>
       <footprints>
         <fp>TO-???*</fp>
@@ -3073,7 +3073,7 @@
         <pin num="2" name="A" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="HDR20_GPIO">
+    <libpart lib="TMC6460" part="HDR20_GPIO">
       <fields>
         <field name="Reference">J</field>
         <field name="Value">RP_GPIO_2x10</field>
@@ -3104,7 +3104,7 @@
         <pin num="20" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="J1_CONNECTOR">
+    <libpart lib="TMC6460" part="J1_CONNECTOR">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">J1_CONNECTOR</field>
@@ -3132,7 +3132,7 @@
         <pin num="S1" name="SHIELD" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="J2_CONNECTOR">
+    <libpart lib="TMC6460" part="J2_CONNECTOR">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">J2_CONNECTOR</field>
@@ -3145,7 +3145,7 @@
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="J3_CONNECTOR">
+    <libpart lib="TMC6460" part="J3_CONNECTOR">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">J3_CONNECTOR</field>
@@ -3159,7 +3159,7 @@
         <pin num="3" name="W" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="J4_CONNECTOR">
+    <libpart lib="TMC6460" part="J4_CONNECTOR">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">J4_CONNECTOR</field>
@@ -3181,7 +3181,7 @@
         <pin num="MP" name="SHIELD" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="J5_CONNECTOR">
+    <libpart lib="TMC6460" part="J5_CONNECTOR">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">J5_CONNECTOR</field>
@@ -3196,7 +3196,7 @@
         <pin num="MP" name="SHIELD" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="JBOOT_CONNECTOR">
+    <libpart lib="TMC6460" part="JBOOT_CONNECTOR">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">JBOOT_CONNECTOR</field>
@@ -3209,7 +3209,7 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="L">
+    <libpart lib="TMC6460" part="L">
       <description>Inductor</description>
       <footprints>
         <fp>Choke_*</fp>
@@ -3229,7 +3229,7 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="LED_EVERLIGHT_A1_K2">
+    <libpart lib="TMC6460" part="LED_EVERLIGHT_A1_K2">
       <description>Light emitting diode</description>
       <footprints>
         <fp>LED*</fp>
@@ -3249,7 +3249,7 @@
         <pin num="2" name="K" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="Q301_AON2260_DEVICE">
+    <libpart lib="TMC6460" part="Q301_AON2260_DEVICE">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">Q301_AON2260_DEVICE</field>
@@ -3268,7 +3268,7 @@
         <pin num="8" name="S" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="Q_NMOS_GSD">
+    <libpart lib="TMC6460" part="Q_NMOS_GSD">
       <description>N-MOSFET transistor, gate/source/drain</description>
       <fields>
         <field name="Reference">Q</field>
@@ -3283,7 +3283,7 @@
         <pin num="3" name="D" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="R">
+    <libpart lib="TMC6460" part="R">
       <description>Resistor</description>
       <footprints>
         <fp>R_*</fp>
@@ -3300,7 +3300,7 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="RP2354A">
+    <libpart lib="TMC6460" part="RP2354A">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">RP2354A</field>
@@ -3372,7 +3372,7 @@
         <pin num="61" name="GND" type="power_in"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="TMC6460">
+    <libpart lib="TMC6460" part="TMC6460">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">TMC6460</field>
@@ -3422,7 +3422,7 @@
         <pin num="39" name="EP_GND" type="power_in"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="TP1_LAND">
+    <libpart lib="TMC6460" part="TP1_LAND">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">TP1_LAND</field>
@@ -3434,7 +3434,7 @@
         <pin num="1" name="SWCLK" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="TP2_LAND">
+    <libpart lib="TMC6460" part="TP2_LAND">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">TP2_LAND</field>
@@ -3446,7 +3446,7 @@
         <pin num="1" name="SWDIO" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="TP3_LAND">
+    <libpart lib="TMC6460" part="TP3_LAND">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">TP3_LAND</field>
@@ -3458,7 +3458,7 @@
         <pin num="1" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="TP4_LAND">
+    <libpart lib="TMC6460" part="TP4_LAND">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">TP4_LAND</field>
@@ -3470,7 +3470,7 @@
         <pin num="1" name="RUN" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="TPSM365R6V3">
+    <libpart lib="TMC6460" part="TPSM365R6V3">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">TPSM365R6V3</field>
@@ -3492,7 +3492,7 @@
         <pin num="11" name="MODE/SYNC" type="input"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="U5_DEVICE">
+    <libpart lib="TMC6460" part="U5_DEVICE">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">U5_DEVICE</field>
@@ -3511,7 +3511,7 @@
         <pin num="8" name="VCC" type="power_in"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="U6_DEVICE">
+    <libpart lib="TMC6460" part="U6_DEVICE">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">U6_DEVICE</field>
@@ -3525,7 +3525,7 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="R2_Schematic" part="U7_DEVICE">
+    <libpart lib="TMC6460" part="U7_DEVICE">
       <fields>
         <field name="Reference">U</field>
         <field name="Value">U7_DEVICE</field>
@@ -3544,8 +3544,8 @@
     </libpart>
   </libparts>
   <libraries>
-    <library logical="R2_Schematic">
-      <uri>${KIPRJMOD}/R2_Schematic.kicad_sym</uri>
+    <library logical="TMC6460">
+      <uri>${KIPRJMOD}/TMC6460.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
