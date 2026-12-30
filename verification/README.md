@@ -1,6 +1,5 @@
-# 現行チェックアウトの検証
-- native_drc.json / native_erc.json / schematic.net.xml: この命名・ライブラリ整理後の実CAD検査。
-- normalization_checks.json: 88ネットと16再生成CAM形状、BOM/CPL・手ステンシル同一性。
-- repository_normalization.json: 旧名→現行名の対応、未使用ライブラリの削減記録。
-- source_manifest.json: immutable A255元データのハッシュ（現在の命名整理後CAD SHAではない）。
-- 旧版の詳細証跡は固定コミットa1ae938、旧比較コミット9ef6dee/7c716daに保持。現行チェックアウトには旧設計CADは置かない。
+# O版の検証
+
+KiCad 10.0.8でBASIC01とOの両方を検査しました。保存済みの銅箔を使用し、`pcb drc --severity-all --all-track-errors --schematic-parity` と `sch erc --severity-all` を実行しました。両版ともDRC、未結線、回路図整合差、ERCは各0件です。適用ルールと無視項目はネイティブJSONに記載しています。
+
+`schematic.net.xml` はO版の回路図出力です。88ネット・333端子の所属と基板パッドのネット割当を旧版と比較しました。`source_manifest.json` は設計・製造入力の個別SHA-256、`normalization_checks.json` は比較値です。`repository_normalization.json` と `reproduction/normalize_layout.py` は固定名への初回整理の履歴です。

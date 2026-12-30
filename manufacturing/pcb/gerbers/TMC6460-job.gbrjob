@@ -5,17 +5,17 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-28T22:34:07+09:00"
+    "CreationDate": "2026-12-29T16:15:36+09:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "TMC6460_R2_01",
-      "GUID": "544d4336-3436-4305-9f52-325f30312e6b",
+      "Name": "TMC6460",
+      "GUID": "544d4336-3436-4302-9e6b-696361645f70",
       "Revision": "R2-01 RP1 S2"
     },
     "Size": {
-      "X": 30.69,
-      "Y": 40.69
+      "X": 30.05,
+      "Y": 40.05
     },
     "LayerNumber": 6,
     "BoardThickness": 1.6,
@@ -38,8 +38,8 @@
       "PadToTrack": 0.0,
       "TrackToTrack": 0.1,
       "MinLineWidth": 0.13,
-      "TrackToRegion": 0.15,
-      "RegionToRegion": 0.15
+      "TrackToRegion": 0.2,
+      "RegionToRegion": 0.2
     }
   ],
   "FilesAttributes": [

@@ -1,22 +1,23 @@
 {
-  "factory_refs": 69,
-  "native_paste_refs": 71,
-  "removed_refs": [
-    "J1",
-    "L101"
-  ],
-  "removed_openings": 22,
-  "unchanged_factory_ref_geometry": 69,
-  "max_ref_symdiff_mm2": 0.0,
-  "non_f_paste_files_identical": 15,
-  "all_vias": 246,
-  "factory_paste_via_overlaps": 65,
-  "removed_only_native_paste_overlaps": 2,
-  "candidate_fill": 108,
-  "hole_sizes": {
-    "0.2": 81,
-    "0.3": 27
+  "revision": "O",
+  "comparison_with_native": {
+    "factory": 69,
+    "native": 71,
+    "excluded": [
+      "J1",
+      "L101"
+    ],
+    "mismatches": [],
+    "factory_openings": 247,
+    "same": true
   },
-  "source_paste_sha": "777d43af3bd5fb1e29b080ee866cd741c00c0b03b9579981d092b50ca41de5c7",
-  "factory_paste_sha": "923336d5706e7d7c7d8980854855ded651b2eca51361f51b52945abd595601bf"
+  "via_review": {
+    "old_factory": 0.0,
+    "new_factory": 0.0,
+    "new_native": 0.0,
+    "existing_overlaps_unchanged_count": 66,
+    "new_via_overlaps": 0,
+    "moved_via": "c5f9945d-6bc9-41b9-b70d-4a4ac01b79f7"
+  },
+  "front_paste_sha256": "ddbc8b9b91b0595ee583c49e6137f6151dc6f5a5fcf613f2ecd07b80b6914c87"
 }

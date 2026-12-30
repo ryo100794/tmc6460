@@ -1,54 +1,78 @@
 {
-  "native_drc": 0,
-  "erc": 0,
-  "unconnected": 0,
-  "schematic_parity": 0,
-  "net_count": 88,
-  "net_endpoints_identical": true,
-  "regenerated_cam_equal_excluding_only_creation_date_project_name_guid_and_paths": {
-    "TMC6460-B_Cu.gbl": true,
-    "TMC6460-B_Mask.gbs": true,
-    "TMC6460-B_Paste.gbp": true,
-    "TMC6460-B_Silkscreen.gbo": true,
-    "TMC6460-Edge_Cuts.gm1": true,
-    "TMC6460-F_Cu.gtl": true,
-    "TMC6460-F_Mask.gts": true,
-    "TMC6460-F_Paste.gtp": true,
-    "TMC6460-F_Silkscreen.gto": true,
-    "TMC6460-In1_Cu.g1": true,
-    "TMC6460-In2_Cu.g2": true,
-    "TMC6460-In3_Cu.g3": true,
-    "TMC6460-In4_Cu.g4": true,
-    "TMC6460-NPTH.drl": true,
-    "TMC6460-PTH.drl": true,
-    "TMC6460-job.gbrjob": true
+  "revision": "O",
+  "baseline_commit": "1b113db3aafb5112122147bd306e71892ba322fc",
+  "kicad_version": "10.0.8",
+  "drc_unconnected_parity_erc": {
+    "base": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "O": [
+      0,
+      0,
+      0,
+      0
+    ]
   },
-  "original_cam_data_equal_after_file_rename_job_path_update": {
-    "TMC6460-B_Cu.gbl": true,
-    "TMC6460-B_Mask.gbs": true,
-    "TMC6460-B_Paste.gbp": true,
-    "TMC6460-B_Silkscreen.gbo": true,
-    "TMC6460-Edge_Cuts.gm1": true,
-    "TMC6460-F_Cu.gtl": true,
-    "TMC6460-F_Mask.gts": true,
-    "TMC6460-F_Paste.gtp": true,
-    "TMC6460-F_Silkscreen.gto": true,
-    "TMC6460-In1_Cu.g1": true,
-    "TMC6460-In2_Cu.g2": true,
-    "TMC6460-In3_Cu.g3": true,
-    "TMC6460-In4_Cu.g4": true,
-    "TMC6460-NPTH.drl": true,
-    "TMC6460-PTH.drl": true,
-    "TMC6460-job.gbrjob": true
+  "nets": 88,
+  "netlist_nodes": 333,
+  "schematic_terminal_groups_equal": true,
+  "board_pad_assignments_equal": true,
+  "outline_centerline_mm": [
+    30,
+    40
+  ],
+  "mounting_pitch_mm": [
+    26,
+    36
+  ],
+  "mounting_hole_diameter_mm": 2.5,
+  "tracks": 1935,
+  "vias": 246,
+  "changed_placements": [
+    "C310",
+    "D301",
+    "D401",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "JP1",
+    "MH1",
+    "MH2",
+    "MH3",
+    "MH4",
+    "R203"
+  ],
+  "changed_cpl_fields": {
+    "C310": {
+      "Mid X": [
+        "-1.050000",
+        "-0.760000"
+      ]
+    },
+    "D301": {
+      "Mid X": [
+        "10.780000",
+        "10.950000"
+      ]
+    },
+    "D401": {
+      "Mid X": [
+        "22.570000",
+        "22.495000"
+      ]
+    },
+    "R203": {
+      "Mid X": [
+        "-1.530000",
+        "-1.160000"
+      ]
+    }
   },
-  "bom_cpl_bytes_identical": {
-    "bom.csv": true,
-    "cpl.csv": true
-  },
-  "manual_stencil_bytes_identical": {
-    "coupon_manifest.json": true,
-    "QUOTE_REVIEW_ONLY.txt": true,
-    "gerbers/manual_stencil-F_Paste.gtp": true,
-    "gerbers/manual_stencil-Edge_Cuts.gm1": true
-  }
+  "gerber_input_members_equal": 16,
+  "stencil_members_equal": 2,
+  "stencil_openings": 188
 }

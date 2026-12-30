@@ -1,1 +1,4 @@
-QUOTE ONLY / DO NOT FABRICATE. One 100um unframed stencil plate, four U2 and four L101 local coupons, 196 total apertures. Cut 8 separate local profiles per Edge_Cuts; confirm custom cut and pricing. No aperture modification; preserve top orientation. U2/L101 hand assembly only, no factory paste. Require final material/cut approval before ordering.
+O版 手実装用ステンシル
+U2のみ4片、各47開口、計188開口。各片の外形8.20 × 5.99 mm、指定厚0.10 mm。
+gerbers/manual_stencil-F_Paste.gtp が開口、gerbers/manual_stencil-Edge_Cuts.gm1 が4片の貫通カット輪郭。
+配置と個数はcoupon_manifest.jsonに記録。
